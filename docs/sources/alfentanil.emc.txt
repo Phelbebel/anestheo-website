@@ -1,0 +1,225 @@
+DRUG       : alfentanil
+SOURCE     : electronic Medicines Compendium (UK SmPC)
+LABEL      : Alfentanil 5 mg/ml solution for injection
+URL        : https://www.medicines.org.uk/emc/product/6430/smpc
+RETRIEVED  : 2026-12-20
+
+================================================================
+
+Contraindications 
+
+Excipients 
+
+Storage precautions 
+
+Print SmPC information 
+
+Expand All 
+
+1. Name of the medicinal product Alfentanil 5 mg/ml solution for injection 
+
+2. Qualitative and quantitative composition Each 1 ml of Alfentanil 5 mg/ml solution for injection contains:
+Alfentanil hydrochloride hydrate 5.44 mg, equivalent to 5.0 mg alfentanil base 
+Excipient with known effect 
+This medicine contains less than 1 mmol sodium (23 mg) per each 5mg dose, that is to say essentially 'sodium-free'.
+For the full list of excipients, see section 6.1.
+
+3. Pharmaceutical form Solution for Injection
+The product is a clear and colourless solution.
+
+4. Clinical particulars 
+4.1 Therapeutic indications Alfentanil 5 mg/ml solution for injection is a potent opioid analgesic with a very rapid onset of action.
+It is indicated for analgesia and suppression of respiratory activity in mechanically ventilated patients on intensive care and to provide analgesic cover for painful manoeuvres. It will aid compliance with mechanical ventilation, and tolerance of the endotracheal tube. Intravenous bolus doses of Alfentanil (0.5 mg/ml) may be used to provide additional pain relief during brief painful procedures such as physiotherapy, endotracheal suction, etc. Despite being mechanically ventilated, patients may be awake in the presence of adequate analgesia.
+
+
+------------------------------------------------------------
+
+4.2 Posology and method of administration Prior to starting treatment with opioids, a discussion should be held with patients to put in place a strategy for ending treatment with alfentanil in order to minimise the risk of addiction and drug withdrawal syndrome (see section 4.4).
+At the proposed doses, Alfentanil 5 mg/ml solution for injection has no sedative activity. Therefore supplementation with an appropriate hypnotic or sedative agent is recommended. Admixture is not advisable due to the need to individually titrate both agents. 
+Alfentanil given by infusion should only be given in areas where facilities are available to deal with respiratory depression and where continuous monitoring is performed. Alfentanil should only be prescribed by physicians familiar with the use of potent opioids when given by continuous iv infusion.
+Dosage 
+Adults
+Alfentanil 5 mg/ml solution for injection should be diluted with sodium chloride intravenous infusion BP, glucose intravenous infusion BP, or compound sodium lactate intravenous infusion BP (Hartmann's solution). Such dilutions are compatible with plastic bags and giving sets. These dilutions should be used within 24 hours of preparation.
+Once the patient has been intubated, mechanical ventilation can be initiated using the following dosage regimen:
+The recommended initial infusion rate for mechanically ventilated adult patients is 2 mg per hour (equivalent to 0.4 ml per hour) of undiluted Alfentanil 5 mg/ml solution for injection. For a 70 kg patient, this corresponds to approximately 30 micrograms per kilogram per hour.
+More rapid control may initially be gained by using a loading dose. For example, a dose of 5 mg may be given in divided doses over a period of 10 minutes, during which time careful monitoring of blood pressure and heart rate should be performed. If hypotension or bradycardia occurs, the rate of administration should be reduced accordingly and other appropriate measures instituted. 
+The dose to produce the desired effects should then be individually determined and reassessed regularly to ensure that the optimum dose is being used.
+In clinical trials, patient requirements have generally been met with doses of 0.5 to 10 mg alfentanil per hour.
+Additional bolus doses of 0.5 – 1.0 mg alfentanil may be given to provide analgesia during short painful procedures.
+The maximum recommended duration of treatment with alfentanil infusions is 4 days.
+
+------------------------------------------------------------
+
+Paediatric patients 
+Alfentanil 5 mg/ml solution for injection is not recommended for use in children in intensive care. Currently available data are described in section 5.2 but no recommendation on a posology can be made.
+Elderly and debilitated patients 
+The elderly (>65 years of age) and those patients with liver impairment and hypothyroidism will require lower doses. Obese patients may require a dose based on their lean body mass. 
+Present data suggest that clearance of alfentanil is unaltered in renal failure. However, there is an increased free fraction and hence dosage requirements may be less than in the patient with normal renal function.
+Method of administration 
+For intravenous infusion.
+
+
+------------------------------------------------------------
+
+4.3 Contraindications Hypersensitivity to the active substance, to other opioids, or to any of the excipients listed in section 6.1. 
+Obstructive airway disease or respiratory depression if not ventilating.
+Concurrent administration with monoamine oxidase inhibitors or within 2 weeks of their discontinuation.
+Administration in labour or before clamping of the cord during Caesarean section due to the possibility of respiratory depression in the new-born infant.
+
+4.4 Special warnings and precautions for use Warnings :
+
+------------------------------------------------------------
+
+If women take this drug during pregnancy, there is a risk that their newborn infants will experience neonatal withdrawal syndrome.
+Sodium content 
+This medicine contains less than 1 mmol sodium (23 mg) per each 5mg dose, that is to say essentially 'sodium-free'.
+
+4.5 Interaction with other medicinal products and other forms of interaction Drugs modifying the effect of alfentanil 
+
+------------------------------------------------------------
+
+Regular use during pregnancy may cause drug dependence in the foetus, leading to withdrawal symptoms in the neonate.
+
+------------------------------------------------------------
+
+If opioid use is required for a prolonged period in a pregnant woman, advise the patient of the risk of neonatal opioid withdrawal syndrome and ensure that appropriate treatment will be available.
+Labour and Delivery 
+
+------------------------------------------------------------
+
+Administration during labour may depress respiration in the neonate and an antidote for the child should be readily available.
+Breastfeeding 
+Administration to nursing women is not recommended as alfentanil may be secreted in breast milk and may cause respiratory depression in the infant.
+
+4.7 Effects on ability to drive and use machines No studies on the effects of alfentanil on the ability to drive and use machines have been performed. 
+However, where early discharge is envisaged patients should be advised not to drive or operate machinery for at least 24 hours following administration.
+This medicine can impair cognitive function and can affect a patient's ability to drive safely. This class of medicine is in the list of drugs included in regulations under 5a of the Road Traffic Act 1988. When prescribing this medicine, patients should be told: 
+• The medicine is likely to affect your ability to drive 
+• Do not drive until you know how the medicine affects you 
+• It is an offence to drive while under the influence of this medicine 
+• However, you would not be committing an offence (called 'statutory defence') if: 
+o The medicine has been prescribed to treat a medical or dental problem and 
+o You have taken it according to the instructions given by the prescriber or in the information provided with the medicine and 
+o It was not affecting your ability to drive safely 
+
+4.8 Undesirable effects Adverse Reactions 
+
+------------------------------------------------------------
+
+Paediatric population 
+Frequency, type and severity of adverse reactions in children are expected to be the same as in adults, with the exception of the following:
+
+------------------------------------------------------------
+
+Mild to moderate muscle rigidity has been seen frequently in neonates, although the number of neonates included in clinical studies was small. Severe rigidity and jerking can occur less commonly and may be accompanied by transient impaired ventilation, especially with high doses of Alfentanil or with a rapid rate of intravenous injection.
+Reporting of suspected adverse reactions 
+Reporting suspected adverse reactions after authorisation of the medicinal product is important. It allows continued monitoring of the benefit/risk balance of the medicinal product. Healthcare professionals are asked to report any suspected adverse reactions via the Yellow Card Scheme - Website: www.mhra.gov.uk/yellowcard or search for MHRA Yellow Card in the Google Play or Apple App Store.
+
+4.9 Overdose Patients should be informed of the signs and symptoms of overdose and to ensure that family and friends are also aware of these signs and to seek immediate medical help if they occur.
+The manifestations of alfentanil overdose are generally an extension of its pharmacological action, which include the following:
+
+Action 
+
+Bradycardia
+
+Anticholinergics such as atropine or glycopyrrolate.
+
+Hypoventilation or apnoea
+
+O 2 administration, assisted or controlled respiration and an opioid antagonist may be required.
+
+Muscle rigidity
+
+Intravenous neuromuscular blocking agent may be given.
+
+The suggested treatments given above do not preclude the use of other clinically indicated counter measures.
+Body temperature and adequate fluid intake should be maintained and the patient observed for 24 hours. 
+A specific opioid antagonist (e.g. naloxone) should be available to treat respiratory depression.
+
+5. Pharmacological properties 
+5.1 Pharmacodynamic properties Pharmacotherapeutic group: opioid anaesthetics, ATC code: N01AH02 (Alfentanil)
+
+------------------------------------------------------------
+
+Paediatric population 
+The data in children are limited. The values for the pharmacokinetic parameters are shown in the table below. 
+
+------------------------------------------------------------
+
+Pharmacokinetic Parameters of Alfentanil in Paediatric Subjects 
+
+t 1/2β 
+(hr) 
+
+CL 
+
+------------------------------------------------------------
+
+Preterm Neonates (0-27 days) 
+Gestational age 25-40 weeks; n= 68 
+
+0.7-8.8 
+
+0.9-8.4 
+
+0.3-1.2 
+
+
+------------------------------------------------------------
+
+Term Neonates (0-27 days) 
+Gestational age: 35-41 weeks; n= 18 
+
+4.1-5.5 
+
+1.7-3.2 
+
+0.5-0.8 
+
+Infants & Toddlers 
+28 days - 23 months; n= 34 
+
+0.9-1.2 
+
+7.7-13.1 
+
+0.4-1.1 
+
+Children 
+2-11 years; n= 32 
+
+0.7-1.3 
+
+4.7-10.2 
+
+0.2-1.0 
+
+Adolescents 
+12-14 years; n= 3 
+
+1.1-1.9 
+
+5.5-7.4 
+
+0.3-0.6 
+
+
+------------------------------------------------------------
+
+Note: Data for neonates, infants, and children are given as range of mean values. 
+CL = clearance, Vd ss = volume of distribution at steady state, t 1/2β = half-life in the elimination phase. 
+
+Protein binding in newborns is 75% and increases in children to 85%. 
+
+------------------------------------------------------------
+
+Pharmacokinetic information on the use of alfentanil in children is limited. Alfentanil is metabolized by CYP3A4. CYP3A4 activity is low in neonates and increases after birth to reach 30 to 40% of adult levels at 1 month of age. Activity of CYPA4 increases further to 45% at 6 months, 80% at 12 months.
+Hepatic Impairment 
+After administration of a single intravenous dose of 50 microgram/kg, the terminal half-life in cirrhotic patients is significantly longer than in controls. The volume of distribution remains unchanged. The free fraction of alfentanil increases in cirrhotic patients to 18.5% compared with 11.5% in controls. This increase in free fraction together with a reduction in clearance from 3.06 mL/min/kg in controls to 1.60 mL/min/kg in cirrhotic patients will result in a more prolonged and pronounced effect (see Section 4.4.). 
+Renal Impairment 
+The volume of distribution and clearance of the free fraction is similar in renal failure patients and healthy controls. The free fraction of alfentanil in patients with renal failure is increased to 12.4 to 19 % compared with 10.3 to 11% in controls. This may result in an increase in clinical effects of alfentanil (see Section 4.4.).
+
+5.3 Preclinical safety data Preclinical effects observed were only at exposures considered sufficiently in excess of the maximum human exposure indicating little relevance to clinical use.
+
+6. Pharmaceutical particulars 
+6.1 List of excipients Sodium chloride, sodium hydroxide and water for injections

@@ -1,0 +1,87 @@
+DRUG       : glycopyrrolate
+SOURCE     : electronic Medicines Compendium (UK SmPC)
+LABEL      : Glycopyrronium Bromide 200 micrograms/ml Solution for Injection
+URL        : https://www.medicines.org.uk/emc/product/2786/smpc
+RETRIEVED  : 2026-12-20
+
+================================================================
+
+Contraindications 
+
+Excipients 
+
+Storage precautions 
+
+Print SmPC information 
+
+Expand All 
+
+1. Name of the medicinal product Glycopyrronium Bromide 200 micrograms/ml Solution for Injection
+
+2. Qualitative and quantitative composition Each 1ml of injection contains 200 micrograms (0.2mg) of glycopyrronium bromide (glycopyrrolate).
+Each 3ml of injection contains 600 micrograms (0.6mg) of glycopyrronium bromide (glycopyrrolate).
+Excipient with known effect: 
+Sodium Chloride: contains 9 mg per ml
+For the full list of excipients, see section 6.1
+
+3. Pharmaceutical form Solution for injection.
+Clear, colourless, sterile solution.
+
+4. Clinical particulars 
+4.1 Therapeutic indications 1. To protect against the peripheral muscarinic actions of anticholinesterases such as neostigmine and pyridostigmine, used to reverse residual neuromuscular blockade produced by non-depolarising muscle relaxants.
+2. As a pre-operative antimuscarinic agent to reduce salivary tracheobronchial and pharyngeal secretions and to reduce the acidity of the gastric contents.
+3. As a pre-operative or intra-operative antimuscarinic to attenuate or prevent intra-operative bradycardia associated with the use of suxamethonium or due to cardiac vagal reflexes.
+
+
+------------------------------------------------------------
+
+4.2 Posology and method of administration Posology 
+Premedication: 
+Adults and Elderly: 200 to 400 micrograms (0.2mg to 0.4mg) intravenously or intramuscularly before the induction of anaesthesia. Alternatively, a dose of 4 to 5 micrograms/kg (0.004 to 0.005mg/kg) up to a maximum of 400 micrograms (0.4mg) may be used. Larger doses may result in profound and prolonged antisialagogue effect which may be unpleasant for the patient.
+
+------------------------------------------------------------
+
+Paediatric population: 4 to 8 micrograms/kg (0.004 to 0.008mg/kg) up to a maximum of 200 micrograms (0.2mg) intravenously or intramuscularly before the induction of anaesthesia. Larger doses may result in profound and prolonged antisialagogue effect which may be unpleasant for the patient.
+Intra-operative use: 
+Adults and Elderly: A single dose of 200 to 400 micrograms (0.2 to 0.4mg) by intravenous injection should be used. Alternatively, a single dose of 4 to 5 micrograms/kg (0.004 to 0.005mg/kg) up to a maximum of 400 micrograms (0.4mg) may be used. This dose may be repeated if necessary.
+
+------------------------------------------------------------
+
+Paediatric population: A single dose of 200 micrograms (0.2mg) by intravenous injection should be used. Alternatively, a single dose of 4 to 8 micrograms/kg (0.004 to 0.008mg/kg) up to a maximum of 200 micrograms (0.2mg) may be used. This dose may be repeated if necessary.
+Reversal of residual non-depolarising neuromuscular block: 
+Adults and Elderly: 200 micrograms (0.2mg) intravenously per 1000 micrograms (1mg) neostigmine or the equivalent dose of pyridostigmine. Alternatively, a dose of 10 to 15 micrograms/kg (0.01 to 0.015mg/kg) intravenously with 50 micrograms/kg (0.05mg/kg) neostigmine or equivalent dose of pyridostigmine. Glycopyrrolate Injection may be administered simultaneously from the same syringe with the anticholinesterase; greater cardiovascular stability results from this method of administration.
+
+------------------------------------------------------------
+
+Paediatric population: 10 micrograms/kg (0.01mg/kg) intravenously with 50 micrograms/kg (0.05mg/kg) neostigmine or the equivalent dose of pyridostigmine. Glycopyrrolate Injection may be administered simultaneously from the same syringe with the anticholinesterase; greater cardiovascular stability results from this method of administration.
+Method of administration: 
+Glycopyrrolate Injection is for intravenous or intramuscular injection.
+
+
+------------------------------------------------------------
+
+4.3 Contraindications Hypersensitivity to the active substance or to any of the excipients listed in section 6.1.
+In common with other antimuscarinic drugs caution is advised in patients with prostatic hypertrophy, paralytic ileus, pyloric stenosis and closed angle glaucoma. Quaternary ammonium compounds in large dose have been shown to block the nicotinic muscle end plate receptors. This must be evaluated prior to its administration in patients with myasthenia gravis.
+Anticholinesterase-antimuscarinic combinations such as neostigmine plus glycopyrronium should be avoided in patients with a prolonged QT interval.
+
+4.4 Special warnings and precautions for use Antimuscarinics should be used with caution (due to increased risk of side effects) in Down's syndrome, in children and in the elderly.
+Extreme caution is advised in patients with gastro-oesophageal reflux disease, diarrhoea, ulcerative colitis, acute myocardial infarction, thyrotoxicosis, coronary artery disease, cardiac dysarythmias, hypertension, congestive heart failure conditions characterised by tachycardia (including hyperthyroidism, cardiac insufficiency, cardiac surgery) because of the increase in heart rate produced by their administration, coronary artery disease and cardiac arrhythmias, pyrexia (due to inhibition of sweating), pregnancy and breast feeding.. As glycopyrrolate inhibits sweating, patients with increased temperature (especially children) should be observed closely.
+Because of prolongation of renal elimination, repeated or large doses of Glycopyrronium Bromide should be avoided in patients with uraemia.
+
+Anticholinergic drugs can cause ventricular arrhythmias when administered during inhalation anaesthesia especially in association with the halogenated hydrocarbons.
+Unlike atropine, glycopyrrolate is a quaternary ammonium compound and does not cross the blood-brain barrier. It is therefore less likely to cause postoperative confusion which is a particular concern in the elderly patients. Compared to atropine, glycopyrrolate has reduced cardiovascular and ocular effects.
+This medicine contains less than 1 mmol sodium (23 mg) per 2 ml, that is to say essentially 'sodium-free'.
+
+4.5 Interaction with other medicinal products and other forms of interaction Many drugs have antimuscarinic effects; concomitant use of two or more of such drugs can increase side-effects such as dry mouth, urine retention and constipation. Concomitant use can also lead to confusion in the elderly. 
+Anticholinergic agents may delay absorption of other medication given concomitantly. 
+Concurrent administration of anticholingergics and corticosteroids may result in increased intraocular pressure. 
+Concurrent use of antocholinergic agents with slow-dissolving tablets of digoxin may cause increased serum digoxin levels. 
+Ritodrine: tachycardia
+There is increased risk of antimuscarinic side effects in patients taking drugs with antimuscarinic effects such as MAOIs, amantadine, clozapine, tricyclic antidepressants, disopyramaide, antihistamines, pethidine, phenothiazines (increased antimuscarinic side effects of phenothiazines but reduced plasma concentrations) and nefopam. 
+Domperidone/Metoclopramide: antagonism of effect on gastro-intestinal activity Ketoconazole: reduced absorption of ketoconazole 
+Levodopa: absorption of levodopa possibly reduced 
+Memantine: effects possibly enhanced by memantine
+Nitrates: possibly reduced effect of sublingual nitrates (failure to dissolve under the tongue owing to dry mouth) 
+Parasympathomimetics: antagonism of effect
+
+4.6 Fertility, pregnancy and lactation Pregnancy 
