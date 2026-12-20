@@ -19,21 +19,25 @@
      WHEN A DEPLOY CHANGES ANY LOCALLY CACHED LIVE TOOLS DEPENDENCY, ADVANCE
      THIS TOKEN — one value, the same on every local asset below. Third-party
      CDN URLs are not ours to version and are left alone. -->
-<script src="/supabase.js?v=2026.09.25-01"></script>
-<script src="/auth.js?v=2026.09.25-01"></script>
-<script src="/navbar.js?v=2026.09.25-01"></script>
-<script src="/clinical-index.js?v=2026.09.25-01"></script>
-<script src="/clinical-search.js?v=2026.09.25-01"></script>
-<script src="/procedures.js?v=2026.09.25-01"></script>
-<script src="/growth-reference.js?v=2026.09.25-01"></script>
-<script src="/new-patient.js?v=2026.09.25-01"></script>
-<script src="/induction-catalog.js?v=2026.09.25-01"></script>
-<script src="/induction.js?v=2026.09.25-01"></script>
-<script src="/evidence-api.js?v=2026.09.25-01"></script>
-<script src="/evidence-drawer.js?v=2026.09.25-01"></script>
-<link rel="stylesheet" href="/styles.css?v=2026.09.25-01">
-<link rel="stylesheet" href="/new-patient.css?v=2026.09.25-01">
-<link rel="stylesheet" href="/live-tools.css?v=2026.09.25-01">
+<script src="/supabase.js?v=2026.12.20-01"></script>
+<script src="/auth.js?v=2026.12.20-01"></script>
+<script src="/navbar.js?v=2026.12.20-01"></script>
+<!-- Loaded BEFORE clinical-index.js. The classifier, the input validator and
+     the infusion arithmetic hold no dose and no drug, so nothing downstream
+     can be made to depend on a clinical record that has not been reviewed. -->
+<script src="/pediatric-engine.js?v=2026.12.20-01"></script>
+<script src="/clinical-index.js?v=2026.12.20-01"></script>
+<script src="/clinical-search.js?v=2026.12.20-01"></script>
+<script src="/procedures.js?v=2026.12.20-01"></script>
+<script src="/growth-reference.js?v=2026.12.20-01"></script>
+<script src="/new-patient.js?v=2026.12.20-01"></script>
+<script src="/induction-catalog.js?v=2026.12.20-01"></script>
+<script src="/induction.js?v=2026.12.20-01"></script>
+<script src="/evidence-api.js?v=2026.12.20-01"></script>
+<script src="/evidence-drawer.js?v=2026.12.20-01"></script>
+<link rel="stylesheet" href="/styles.css?v=2026.12.20-01">
+<link rel="stylesheet" href="/new-patient.css?v=2026.12.20-01">
+<link rel="stylesheet" href="/live-tools.css?v=2026.12.20-01">
 <style>
 *,*::before,*::after{box-sizing:border-box;}
 /* clip, NOT hidden. overflow-x:hidden computes overflow-y to auto, which makes
@@ -892,6 +896,49 @@ table.dtab-red .dtab-dose{width:18%;}
 .proc-state.need{color:var(--accent);}
 .proc-state.bad{color:#f0c674;}
 .proc-state.free{color:var(--hint);font-weight:600;}
+/* ── PATIENT INPUT VALIDATION ──────────────────────────────────────────
+   Two severities, two colours, and the error is the louder one: it is the
+   only one of the pair that has stopped a number from being shown. Both
+   sit immediately below Patient Setup and OUTSIDE it, so that folding the
+   form away when the case goes live does not take the message with it. */
+#pt-validation:not(:empty){margin:0 0 10px;}
+.ptv{display:flex;gap:9px;align-items:flex-start;margin-top:8px;padding:9px 11px;
+  border-radius:var(--radius-sm);font-size:12px;line-height:1.5;}
+.ptv:first-child{margin-top:0;}
+.ptv-ic{flex:0 0 auto;font-size:13px;line-height:1.35;}
+.ptv-l{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:4px;}
+.ptv-err{background:rgba(214,96,96,.12);border:1px solid rgba(214,96,96,.42);color:#F0A9A9;}
+.ptv-warn{background:rgba(240,198,116,.10);border:1px solid rgba(240,198,116,.34);color:#E8C98A;}
+
+/* ── TCI MODEL AVAILABILITY ────────────────────────────────────────────
+   A list, not a table: each row is a model and a sentence about it, and the
+   sentence is the point. The status chip is colour-coded on the same scale
+   the rest of the page uses — teal for available, amber for something the
+   clinician can act on, grey for something they cannot. */
+/* rgba literals rather than tokens here, matching .panel directly above:
+   --panel-2 and --line-soft do not exist, and an undefined custom property
+   is dropped silently, leaving a transparent box with no divider that still
+   passes every functional test. tools/check-tokens.js catches exactly this
+   and caught it here. */
+.tciMwrap{margin-top:14px;border:1px solid var(--line);border-radius:var(--radius-md);
+  padding:13px 14px;background:rgba(255,255,255,.03);}
+.tciMwrap-h{font-size:10.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;
+  color:var(--ink-3);margin-bottom:4px;}
+.tciMwrap-s{font-size:12px;color:var(--hint);line-height:1.5;margin-bottom:10px;}
+.tciM{padding:10px 0;border-top:1px solid rgba(255,255,255,.07);}
+.tciM:first-of-type{border-top:0;}
+.tciM-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+.tciM-n{font-size:13px;font-weight:700;color:var(--ink);}
+.tciM-d{font-size:10.5px;color:var(--hint);text-transform:uppercase;letter-spacing:.06em;}
+.tciM-s{margin-left:auto;font-size:10px;font-weight:800;letter-spacing:.06em;
+  text-transform:uppercase;padding:2px 8px;border-radius:999px;border:1px solid transparent;}
+.tciM-ok{background:rgba(47,168,140,.16);border-color:rgba(47,168,140,.46);color:#7ECFC0;}
+.tciM-need{background:rgba(240,198,116,.12);border-color:rgba(240,198,116,.40);color:#E8C98A;}
+.tciM-out{background:rgba(255,255,255,.05);border-color:var(--line);color:var(--ink-3);}
+.tciM-unver{background:rgba(255,255,255,.05);border-color:var(--line);color:var(--ink-3);}
+.tciM-w{font-size:12px;color:var(--ink-2);line-height:1.55;margin-top:5px;}
+.tciM-note{font-size:11.5px;color:var(--ink-3);line-height:1.5;margin-top:3px;}
+.tciM-r{font-size:10.5px;color:var(--hint);margin-top:4px;}
 .proc-act{margin-top:9px;}
 .proc-confirm{min-height:34px;padding:0 14px;background:rgba(47,168,140,.16);
   border:1px solid rgba(47,168,140,.46);color:#7ECFC0;border-radius:var(--radius-sm);
@@ -3140,6 +3187,22 @@ body .nb-search-wrap{display:none !important;}
               >Create patient record</button></div></div>
     </section>
 
+    <!-- ── INPUT VALIDATION ───────────────────────────────────────────────
+         OUTSIDE #acc-patient, deliberately and after a bug.
+
+         It was inside the Patient Setup body, directly under the fields it
+         describes, which is where it belongs on a form. But Patient Setup is
+         folded away by `#app.case-live:not(.pt-open) #acc-patient` the moment
+         age and weight are both present — so the panel went to display:none
+         while still holding the message, and a clinician who typed an
+         impossible height saw nothing at all. A warning rendered into a
+         collapsed container is not a warning.
+
+         So it sits here instead, as a sibling: adjacent to the form while the
+         form is open, and still on screen after it folds. Empty unless
+         something is actually wrong, so a correct patient sees nothing. -->
+    <div id="pt-validation" role="status" aria-live="polite"></div>
+
     <details class="cw-acc">
       <summary><span class="cw-acc-chev">&#9656;</span><span class="cw-acc-t">Laboratory Results</span><span class="cw-acc-sub" id="acc-lab-sub">Not entered</span></summary>
       <div class="cw-acc-body"><div class="input-bar">
@@ -3425,6 +3488,102 @@ function pedsAirwayValues(ageYears, wt){
            igel:(igelForWeight(wt) + '').split(' ')[0] };
 }
 
+/* ── THE VALIDATION BANNER ───────────────────────────────────────────────
+   Silent when the patient is plausible. A clinician entering a normal child
+   must not be made to read anything.
+
+   ERRORS AND WARNINGS ARE VISUALLY DIFFERENT because they mean different
+   things to the person reading them. An error has already stopped a
+   calculation and the number they wanted is not on screen; a warning has
+   stopped nothing and the numbers below it are live. Rendering both in the
+   same amber box would make the second look like the first, and a clinician
+   who learns that the box can be ignored will ignore it when it cannot.
+
+   Messages come from the engine, never from here, so the wording is testable
+   without a browser and cannot drift between this page and any other. */
+/* ── TCI MODEL AVAILABILITY, FOR THIS PATIENT ────────────────────────────
+   One row per pharmacokinetic model, each saying whether it may be used on
+   the patient currently loaded and, when it may not, exactly why. The four
+   states come from PediatricEngine.tciEligibility() and are deliberately
+   distinguishable, because they lead to different actions:
+
+     in-population      usable
+     parameters-missing the clinician can fix this — enter the height
+     outside-population nothing can fix this for this patient
+     unverified-bounds  WE have not finished; it is not about the patient
+
+   With no patient loaded the panel states the models and their populations
+   without a verdict, because a reference should still read as a reference. */
+/* THE PATIENT IS PASSED IN, NOT READ FROM A GLOBAL.
+   The first version of this read window.patientContext, which compute()
+   does not assign until AFTER the panel markup has been built — so the
+   panel rendered against the PREVIOUS case's context, and on the first
+   render against null, printing "No patient loaded" underneath a loaded
+   patient. A panel that describes the patient before last is worse than one
+   that describes nobody. Everything it needs is in compute()'s own scope at
+   the point of the call, so it is handed over explicitly. */
+function tciModelPanel(p){
+  var PE = window.PediatricEngine; if(!PE) return '';
+  var patient = p || null;
+  var havePatient = !!(patient && patient.age && patient.age.value != null);
+  function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g, function(c){
+    return ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;' })[c]; }); }
+
+  var STATE_LABEL = {
+    'in-population':'Available', 'parameters-missing':'Needs more data',
+    'outside-population':'Outside validated population',
+    'unverified-bounds':'Not verified', 'unknown-model':'Unknown' };
+  var STATE_CLASS = {
+    'in-population':'ok', 'parameters-missing':'need',
+    'outside-population':'out', 'unverified-bounds':'unver', 'unknown-model':'out' };
+
+  var rows = PE.TCI_MODELS.map(function(m){
+    var verdict = havePatient ? PE.tciEligibility(m.id, patient) : null;
+    var state = verdict ? verdict.state : null;
+    /* THE VERDICT AND THE DESCRIPTION ARE BOTH KEPT. An earlier cut showed
+       the verdict INSTEAD of the model's note once a patient was loaded, so
+       the moment the panel became patient-specific it stopped saying that
+       Marsh is an adult model and Kataria was derived in children — the two
+       facts a clinician most wants when a verdict says no. The verdict is
+       about this patient; the note is about the model; neither substitutes
+       for the other. */
+    return '<div class="tciM">' +
+      '<div class="tciM-h"><span class="tciM-n">'+esc(m.label)+'</span>' +
+        '<span class="tciM-d">'+esc(m.drug)+'</span>' +
+        (state ? '<span class="tciM-s tciM-'+STATE_CLASS[state]+'">'+
+                 esc(STATE_LABEL[state])+'</span>' : '') +
+      '</div>' +
+      (verdict && verdict.reason
+         ? '<div class="tciM-w">'+esc(verdict.reason)+'</div>' : '') +
+      (m.note ? '<div class="tciM-note">'+esc(m.note)+'</div>' : '') +
+      '<div class="tciM-r">Requires: '+esc(m.requires.join(', '))+
+        ' &middot; Targeting: '+esc(m.targeting.join(', '))+'</div>' +
+    '</div>';
+  }).join('');
+
+  return '<div class="tciMwrap">' +
+    '<div class="tciMwrap-h">Pharmacokinetic models' +
+      (havePatient ? ' &mdash; for this patient' : '') + '</div>' +
+    (havePatient ? '' :
+      '<div class="tciMwrap-s">No patient loaded. Enter an age and a weight to see ' +
+      'which models are validated for them.</div>') +
+    rows + '</div>';
+}
+
+function renderInputValidation(v){
+  var host = ge('pt-validation'); if(!host) return;
+  if(!v || (!v.errors.length && !v.warnings.length)){ host.innerHTML=''; return; }
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){
+    return ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;' })[c]; }); }
+  function line(cls, icon, items){
+    if(!items.length) return '';
+    return '<div class="ptv ptv-'+cls+'"><span class="ptv-ic" aria-hidden="true">'+icon+'</span>'+
+      '<ul class="ptv-l">'+items.map(function(i){
+        return '<li>'+esc(i.message)+'</li>'; }).join('')+'</ul></div>';
+  }
+  host.innerHTML = line('err','&#9888;', v.errors) + line('warn','&#8505;', v.warnings);
+}
+
 function compute(){
   saveInputs();
   obConfirmSync();          /* a confirmation is only for the procedure it named */
@@ -3452,7 +3611,40 @@ function compute(){
 
      Nothing is defaulted, estimated or inferred to fill the gap. A missing
      height stays missing and takes only its own derivations with it. */
-  var caseReady = caseReadyFrom(age, wt);
+  /* ── INPUT VALIDATION, BEFORE ANY ARITHMETIC ──────────────────────────
+     caseReadyFrom() asks only whether age and weight are present and
+     positive. It accepted a height of 15 cm on a two-month-old and fed it
+     into body-surface-area, because it never looked at the height at all.
+
+     PediatricEngine.validatePatient() asks whether the values could describe
+     a patient. Its verdict is applied the way this function already treats a
+     missing value — each bad field takes its own derivations with it, and
+     nothing else:
+
+       bad AGE or WEIGHT   nothing may be calculated. Every dose on this page
+                           is a rate times the weight and a band chosen by
+                           the age, so there is no partial answer.
+       bad HEIGHT          height-derived values are suppressed; dose
+                           arithmetic continues on age and weight, exactly as
+                           it does when no height was entered at all.
+       WARNINGS            change nothing. They are shown and the page works.
+
+     The engine is loaded ahead of this file, but compute() runs on input and
+     a missing script must not take the page down, so the call is guarded and
+     the previous behaviour is the fallback. */
+  var VP = (window.PediatricEngine && window.PediatricEngine.validatePatient)
+    ? window.PediatricEngine.validatePatient({
+        age:(ageC ? { value:ageC.value, unit:ageC.unit } : null),
+        weightKg:wt, heightCm:ht })
+    : { ok:true, errors:[], warnings:[], issues:[] };
+  var vBad = {};
+  for (var vi = 0; vi < VP.errors.length; vi++) vBad[VP.errors[vi].field] = true;
+  renderInputValidation(VP);
+  /* A height that cannot be true is treated as a height that is not there.
+     ht is used by every anthropometric derivation below and by nothing else. */
+  if (vBad.height) ht = null;
+
+  var caseReady = caseReadyFrom(age, wt) && !vBad.age && !vBad.weight;
   var fullAnthro = caseReady && !!sex && ht != null;
   if(!caseReady){
     window.patientContext = buildPatientContext({
@@ -4142,7 +4334,27 @@ function compute(){
       'Target concentrations, and the model-specific values that go with ' +
       'them, are not held as reviewed clinical records here, so none is ' +
       'shown. The reviewed bolus and infusion records for propofol and ' +
-      'remifentanil are in the drug reference and are unchanged.</div></div>';
+      'remifentanil are in the drug reference and are unchanged.</div></div>' +
+    /* ── WHICH MODEL, FOR THIS PATIENT ────────────────────────────────
+       The target gap above is about the NUMBERS. This is about the MODEL,
+       and they are separate questions: "we hold no reviewed target" does
+       not tell a clinician with a three-kilogram infant that Marsh and
+       Schnider were never derived in anyone their patient's size.
+
+       That fact used to live as prose in the reference panel below —
+       "Schnider / Marsh not validated <16 y" — a hardcoded clinical claim
+       inside a UI string, shown identically to every patient. It is now
+       resolved per patient from the model registry in pediatric-engine.js,
+       where each model's validated population and required covariates are
+       recorded in one place and can be verified against its source paper.
+
+       NO MODEL IS OFFERED UNTIL ITS BOUNDS ARE VERIFIED. Every entry in
+       that registry is currently `verified:false`, so this panel reports
+       them all as unavailable and says why. That is the honest state: we
+       know which paper each bound should come from and we have not yet
+       checked one against it. */
+    tciModelPanel({ age:(ageC ? { value:ageC.value, unit:ageC.unit } : null),
+                    weightKg:wt, heightCm:ht, sex:sex }) ;
   var tivaHelpers='';
 
   // VASOPRESSORS / INOTROPES
