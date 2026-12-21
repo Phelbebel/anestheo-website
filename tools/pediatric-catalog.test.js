@@ -530,6 +530,113 @@ R.GAPS.forEach(function(g){
      overlapping.map(r => r.id).join(', '));
 });
 
+/* ─── 8 · THE APPROVAL LEDGER ────────────────────────────────────────── */
+section('8  The approval ledger');
+
+/* The shipped ledger must be empty. If this ever fails, something approved a
+   record without a person doing it, which is the single thing the brief
+   forbids outright. */
+(function(){
+  const A = require(path.join(ROOT, 'pediatric-approvals.js')) &&
+            global.PediatricApprovals;
+  ok(!!A, 'the approval ledger file loads');
+  ok(Array.isArray(A.DECISIONS), 'the ledger holds a decisions array');
+  ok(A.DECISIONS.length === 0,
+     'the shipped ledger is empty: no record has been clinically approved',
+     JSON.stringify(A.DECISIONS));
+  const cov = R.coverage();
+  ok((cov[R.STATUS.APPROVED] || 0) === 0, 'no record is clinician approved');
+  ok((cov[R.STATUS.PUBLISHED] || 0) === 0, 'no record is published');
+  ok(cov.actionable === 0, 'nothing is actionable in production');
+  R.RECORDS.forEach(function(r){
+    ok(r.approval == null, r.id + ' carries no approval');
+  });
+})();
+
+/* The ledger refuses what it must refuse. These run against a throwaway
+   record so the catalogue is not touched. */
+(function(){
+  const probe = {
+    id:'__probe__', drug:'__probe__', group:'nmb',
+    indication:'probe', route:'IV',
+    eligibility:{ minAge:{ value:1, unit:'y' } },
+    dose:{ value:1, unit:'mg/kg', basis:'per-kg' },
+    evidence:{ source:'probe', url:'https://example.invalid/x',
+               excerpt:'probe', retrieved:'2026-12-21' },
+    status:R.STATUS.VERIFIED, approval:null
+  };
+  R.RECORDS.push(probe);
+  const fp = R.fingerprint(probe);
+  const today = '2026-12-21';
+
+  function refused(d, what){
+    const res = R.applyDecision(d);
+    ok(res.applied === false, what, res.why || 'it was applied');
+    return res;
+  }
+  refused({ id:'__nope__', decision:'approve', by:'Dr X', date:today, fingerprint:fp },
+          'a decision naming no existing record is refused');
+  refused({ id:'__probe__', decision:'approve', date:today, fingerprint:fp },
+          'an unsigned approval is refused');
+  refused({ id:'__probe__', decision:'approve', by:'Dr X', fingerprint:fp },
+          'an undated approval is refused');
+  refused({ id:'__probe__', decision:'approve', by:'Dr X', date:today },
+          'an approval with no fingerprint is refused');
+  refused({ id:'__probe__', decision:'approve', by:'Dr X', date:today,
+            fingerprint:'deadbeef' },
+          'an approval citing the wrong fingerprint is refused');
+  refused({ id:'__probe__', decision:'bless', by:'Dr X', date:today, fingerprint:fp },
+          'an unknown decision verb is refused');
+  refused({ id:'__probe__', decision:'publish', by:'Dr X', date:today, fingerprint:fp },
+          'a record that is not approved cannot be published');
+
+  /* A signed, dated, matching approval applies. */
+  let res = R.applyDecision({ id:'__probe__', decision:'approve', by:'Dr X',
+                              date:today, fingerprint:fp });
+  ok(res.applied === true, 'a signed, dated, matching approval applies', res.why);
+  eq(probe.status, R.STATUS.APPROVED, 'the record is now clinician approved');
+  ok(R.isActionable(probe) === false,
+     'approval alone does not make a record actionable');
+
+  /* THE PROPERTY THAT MATTERS. An approved record that is then edited must
+     lose the approval next time the ledger is applied, so an automated edit
+     cannot inherit a clinician's signature. */
+  probe.dose = { value:2, unit:'mg/kg', basis:'per-kg' };
+  ok(R.fingerprint(probe) !== fp,
+     'editing the dose changes the fingerprint');
+  res = R.applyDecision({ id:'__probe__', decision:'approve', by:'Dr X',
+                          date:today, fingerprint:fp });
+  ok(res.applied === false && res.stale === true,
+     'the approval no longer applies once the record has been edited', res.why);
+
+  /* A note is outside the fingerprint on purpose: fixing wording must not
+     void an approval, while any clinical field must. */
+  probe.dose = { value:1, unit:'mg/kg', basis:'per-kg' };
+  eq(R.fingerprint(probe), fp, 'restoring the dose restores the fingerprint');
+  probe.dose.note = 'a wording change a reviewer did not approve as a number';
+  eq(R.fingerprint(probe), fp, 'a note is outside the fingerprint');
+  const warned = (probe.warnings || []).slice();
+  probe.warnings = ['a new clinical warning'];
+  ok(R.fingerprint(probe) !== fp, 'a changed warning IS inside the fingerprint');
+  probe.warnings = warned;
+
+  /* Publication is a second, separately signed act. */
+  res = R.applyDecision({ id:'__probe__', decision:'publish', by:'Dr X',
+                          date:today, fingerprint:R.fingerprint(probe) });
+  ok(res.applied === true, 'an approved record can then be published', res.why);
+  ok(R.isActionable(probe) === true, 'a published record is actionable');
+
+  /* Rejection and correction both drop it back out of production. */
+  R.applyDecision({ id:'__probe__', decision:'reject', by:'Dr X', date:today,
+                    note:'wrong', fingerprint:R.fingerprint(probe) });
+  ok(R.isActionable(probe) === false, 'a rejected record is no longer actionable');
+  ok(probe.approval == null, 'a rejected record carries no approval');
+
+  R.RECORDS.pop();
+  eq(R.RECORDS.length, 42, 'the probe record is removed again');
+  eq(R.coverage().actionable, 0, 'the catalogue is still entirely unpublished');
+})();
+
 /* ─── RESULT ─────────────────────────────────────────────────────────── */
 console.log('\n' + '-'.repeat(68));
 if (fail){

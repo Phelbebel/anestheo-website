@@ -1,12 +1,14 @@
 /* ============================================================================
    ANESTHEO — PEDIATRIC CLINICAL RECORDS: LIFECYCLE, SCHEMA AND ELIGIBILITY
    ----------------------------------------------------------------------------
-   The governed store for pediatric dosing. Three things live here and
+   The governed store for pediatric dosing. Four things live here and
    nothing else:
 
      1  THE LIFECYCLE   five states, and which of them may reach a clinician
      2  THE SCHEMA      what a record must carry to be well formed
      3  ELIGIBILITY     per-medication age criteria, not a global Boolean
+     4  THE LEDGER      how a clinician's decision reaches a record, and why a
+                        decision stops applying once the record is edited
 
    ── WHY A SECOND STORE AND NOT MORE ROWS IN clinical-index.js ────────────
    clinical-index.js holds the shipped adult formulary behind a gate that has
@@ -371,7 +373,124 @@ function coverage(){
   var c = { total:RECORDS.length };
   STATUS_ORDER.forEach(function(s){ c[s] = byStatus(s).length; });
   c.actionable = RECORDS.filter(isActionable).length;
+  c.rejected = RECORDS.filter(function(r){ return !!r.rejected; }).length;
+  c.corrections = RECORDS.filter(function(r){ return !!r.correction; }).length;
   return c;
+}
+
+/* ── 4 · THE APPROVAL LEDGER ──────────────────────────────────────────────
+   A record is approved by a decision written in pediatric-approvals.js, which
+   is a human-authored file and the ONLY route from evidence-verified to
+   clinician-approved. Nothing in the catalogue can approve itself.
+
+   WHY A DECISION CARRIES A FINGERPRINT. A clinician approves a record as it
+   read on the day they read it. If the record is afterwards edited, by anyone
+   or anything, the approval must not carry over to the new text, or an edit
+   would inherit a human signature it never had. Each decision therefore names
+   the fingerprint of the record it was made against, and a decision whose
+   fingerprint no longer matches does not apply: the record stays unapproved
+   and the mismatch is reported. This is the mechanism that keeps an
+   automatically written record from ever being marked clinician approved.
+
+   The fingerprint covers the clinically material fields and the citation.
+   Prose that a reviewer did not approve as a number, such as a note, is
+   outside it on purpose: fixing a typo in a note should not void an approval,
+   while changing a dose, an age bound, a warning or a source must.          */
+var MATERIAL = ['drug','indication','route','eligibility','dose','supplemental',
+                'cumulative','maxSingle','rate','infusion','dilution','neonatal',
+                'contraindications','warnings','regulatory'];
+
+function stable(v){
+  if (v === null || v === undefined) return 'null';
+  if (Array.isArray(v)) return '[' + v.map(stable).join(',') + ']';
+  if (typeof v === 'object'){
+    return '{' + Object.keys(v).sort().filter(function(k){
+      return k !== 'note' && k !== 'derived';
+    }).map(function(k){ return k + ':' + stable(v[k]); }).join(',') + '}';
+  }
+  return String(v);
+}
+/* FNV-1a, 32 bit, hex. Not a security hash and not used as one: it detects
+   accidental drift between a decision and the record it was made against. */
+function hash(s){
+  var h = 0x811c9dc5, i;
+  for (i = 0; i < s.length; i++){
+    h ^= s.charCodeAt(i);
+    h = (h + ((h << 1) + (h << 4) + (h << 7) + (h << 8) + (h << 24))) >>> 0;
+  }
+  return ('0000000' + h.toString(16)).slice(-8);
+}
+function fingerprint(rec){
+  var e = rec.evidence || {};
+  var parts = MATERIAL.map(function(k){ return k + '=' + stable(rec[k]); });
+  parts.push('evidence=' + stable({ url:e.url, excerpt:e.excerpt, file:e.file }));
+  return hash(parts.join('\n'));
+}
+
+var DECISIONS = ['approve', 'reject', 'correct', 'publish'];
+
+/* Applies one decision and says what happened. Never throws: a malformed or
+   stale decision is reported, not obeyed. */
+function applyDecision(d){
+  var i, rec = null;
+  if (!d || !d.id) return { id:null, applied:false, why:'decision names no record' };
+  for (i = 0; i < RECORDS.length; i++)
+    if (RECORDS[i].id === d.id){ rec = RECORDS[i]; break; }
+  if (!rec) return { id:d.id, applied:false, why:'no record has this id' };
+  if (DECISIONS.indexOf(d.decision) < 0)
+    return { id:d.id, applied:false, why:'unknown decision: ' + d.decision };
+  if (!d.by)   return { id:d.id, applied:false, why:'decision names no clinician' };
+  if (!d.date) return { id:d.id, applied:false, why:'decision carries no date' };
+
+  var fp = fingerprint(rec);
+  if (!d.fingerprint)
+    return { id:d.id, applied:false, why:'decision carries no fingerprint; the ' +
+             'record now fingerprints as ' + fp };
+  if (d.fingerprint !== fp)
+    return { id:d.id, applied:false, stale:true,
+             why:'the record has changed since it was reviewed: decision cites ' +
+                 d.fingerprint + ', record is now ' + fp };
+
+  if (d.decision === 'approve'){
+    rec.status = STATUS.APPROVED;
+    rec.approval = { by:d.by, date:d.date, note:d.note || null, fingerprint:fp };
+    return { id:d.id, applied:true, status:rec.status };
+  }
+  if (d.decision === 'publish'){
+    /* Publication is a second act. A record may only be published from
+       approved, and only by a decision that is itself signed. */
+    if (rec.status !== STATUS.APPROVED && !(rec.approval && rec.approval.by))
+      return { id:d.id, applied:false,
+               why:'cannot publish a record that is not clinician approved' };
+    rec.status = STATUS.PUBLISHED;
+    rec.published = { by:d.by, date:d.date, fingerprint:fp };
+    return { id:d.id, applied:true, status:rec.status };
+  }
+  if (d.decision === 'reject'){
+    /* Rejection is not a lifecycle state: it is a terminal mark on a record
+       that stays in the file so the reason survives. It is never actionable
+       and the review table shows it as rejected rather than hiding it. */
+    rec.rejected = { by:d.by, date:d.date, reason:d.note || null, fingerprint:fp };
+    rec.approval = null;
+    if (rec.status === STATUS.APPROVED || rec.status === STATUS.PUBLISHED)
+      rec.status = STATUS.VERIFIED;
+    return { id:d.id, applied:true, status:rec.status, rejected:true };
+  }
+  /* correct */
+  rec.correction = { by:d.by, date:d.date, asked:d.note || null, fingerprint:fp };
+  rec.approval = null;
+  if (rec.status === STATUS.APPROVED || rec.status === STATUS.PUBLISHED)
+    rec.status = STATUS.VERIFIED;
+  return { id:d.id, applied:true, status:rec.status, correction:true };
+}
+
+function applyDecisions(list){
+  var results = (list || []).map(applyDecision);
+  return {
+    results:results,
+    applied:results.filter(function(r){ return r.applied; }).length,
+    refused:results.filter(function(r){ return !r.applied; })
+  };
 }
 
 global.PediatricRecords = {
@@ -382,6 +501,8 @@ global.PediatricRecords = {
   maturityEligibility:maturityEligibility, recordEligibility:recordEligibility,
   LEGACY_ADULT_FROM_YEARS:LEGACY_ADULT_FROM_YEARS,
   RECORDS:RECORDS, all:all, byStatus:byStatus, forDrug:forDrug,
-  actionableFor:actionableFor, reviewableFor:reviewableFor, coverage:coverage
+  actionableFor:actionableFor, reviewableFor:reviewableFor, coverage:coverage,
+  MATERIAL:MATERIAL, fingerprint:fingerprint, DECISIONS:DECISIONS,
+  applyDecision:applyDecision, applyDecisions:applyDecisions
 };
 })(typeof window !== 'undefined' ? window : this);
