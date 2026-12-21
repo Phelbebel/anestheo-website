@@ -125,6 +125,19 @@ function validateRecord(rec){
       out.push('status ' + rec.status + ' requires approval.date');
   }
 
+  /* EVERY RECORD MUST ANSWER THE NEONATAL QUESTION EXPLICITLY. An omission
+     is read as 'not-stated', which withholds, so forgetting it is safe; the
+     complaint is here so it is also visible. */
+  var elig = rec.eligibility || {};
+  if (rec.eligibility != null){
+    if (elig.neonates == null)
+      out.push('eligibility.neonates is required: say covered, excluded or ' +
+               'not-stated');
+    else if (['covered','excluded','not-stated'].indexOf(elig.neonates) < 0)
+      out.push('eligibility.neonates must be covered, excluded or not-stated, ' +
+               'not ' + elig.neonates);
+  }
+
   /* A record must give a number somewhere. Which field it is in depends on the
      route, so the requirement is on the pair, not on either one. */
   if (rec.dose == null && rec.infusion == null)
@@ -300,14 +313,84 @@ function maturityEligibility(el, patient, PE){
    and is false for everything that is not published, however well it fits.
    Both are reported, because a reviewer needs to see that a record would
    have matched, and a clinician must not be shown it until it is live.     */
+/* ── THE NEONATE IS NOT AN UNSTATED DEFAULT ───────────────────────────────
+   A record whose source says "children" with no lower age does NOT thereby
+   cover a neonate. The coverage report made this concrete: with no such
+   rule, a 28-week preterm neonate matched three ketamine records and two
+   alfentanil records, because the Ketalar SmPC gives one range for "adults,
+   elderly and children" without a lower bound and Rapifen says "older
+   children" without saying older than what. Neither label was making a
+   statement about a 1 kg preterm infant, and silently reading one into it is
+   exactly the kind of assumption the whole exercise exists to prevent.
+
+   So every record states `eligibility.neonates` explicitly:
+
+     'covered'    the source gives a dose that applies to a neonate
+     'excluded'   the source states neonates are excluded or not recommended
+     'not-stated' the source says nothing either way
+
+   A neonate is eligible only for 'covered'. The other two are withheld with
+   different reasons, because "the label says no" and "the label is silent"
+   are different facts and the reviewer must be able to tell them apart. A
+   record that omits the field is treated as 'not-stated' and the schema
+   check complains, so the omission is visible rather than permissive.      */
+function neonatalEligibility(el, patient, PE){
+  var cls = PE.classify(patient || {});
+  if (!cls.ageKnown) return { eligible:true };
+  /* The engine's own neonatal flag, the first 28 days, plus anyone still
+     premature: a baby born at 28 weeks is not out of the neonatal question
+     at 6 weeks of life because the calendar says so. */
+  var isNeonate = cls.neonatal === true || cls.premature === true;
+  if (!isNeonate) return { eligible:true };
+  var state = el.neonates || 'not-stated';
+  if (state === 'covered') return { eligible:true };
+  if (state === 'excluded')
+    return { eligible:false, code:'neonate-excluded',
+             reason:'The source states that this record does not apply to ' +
+                    'neonates.' };
+  return { eligible:false, code:'neonate-not-stated',
+           reason:'The source gives no dose for a neonate and does not say ' +
+                  'this record applies to one. A dose stated for "children" ' +
+                  'is not extended downwards here.' };
+}
+
+/* ── A PEDIATRIC RECORD IS NOT AN ADULT RECORD ────────────────────────────
+   A record with no stated upper age would otherwise apply to an 80-year-old,
+   which made the coverage report show twenty-one "pediatric" records
+   matching an adult. Adults are served by clinical-index.js, which this work
+   does not touch. The ceiling is the clinical owner's own classification
+   boundary, 18 years, and a record may state its own maxAge above it if a
+   source ever warrants that.                                               */
+var PEDIATRIC_CEILING_YEARS = 18;
+function pediatricCeiling(el, patient, PE){
+  if (el.maxAge) return { eligible:true };         /* it states its own */
+  var age = PE.normAge(patient && patient.age);
+  if (!age) return { eligible:true };
+  var c = PE.compareAge(age, { value:PEDIATRIC_CEILING_YEARS, unit:'years' });
+  if (c === 1 || c === 0)
+    return { eligible:false, code:'above-pediatric-ceiling',
+             reason:'This is a pediatric record and the patient is ' +
+                    PEDIATRIC_CEILING_YEARS + ' years or older. Adult dosing ' +
+                    'comes from the shipped formulary, not from here.' };
+  return { eligible:true };
+}
+
 function recordEligibility(rec, patient){
   var PE = global.PediatricEngine;
   if (!PE) return { eligible:false, actionable:false, code:'engine-missing',
                     reason:'The pediatric engine is not loaded.' };
   var el = (rec && rec.eligibility) || {};
-  var chain = [ageEligibility(el, patient, PE),
+  /* The neonatal question is asked FIRST, because for a neonate it is the
+     most informative answer. A record with a lower bound of 1 month and a
+     source that excludes neonates would otherwise report `below-min-age`,
+     which is true but tells a reviewer reading a neonatal report less than
+     `neonate-excluded` does. Every other gate still runs for everyone else;
+     for a non-neonate this stage is a no-op. */
+  var chain = [neonatalEligibility(el, patient, PE),
+               ageEligibility(el, patient, PE),
                weightEligibility(el, patient),
-               maturityEligibility(el, patient, PE)];
+               maturityEligibility(el, patient, PE),
+               pediatricCeiling(el, patient, PE)];
   for (var i = 0; i < chain.length; i++){
     if (!chain[i].eligible)
       return { eligible:false, actionable:false, code:chain[i].code,

@@ -128,7 +128,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | midazolam.sedation.iv.6mo-5y |
-| **Fingerprint** | b6a706dc |
+| **Fingerprint** | b8f8010b |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -159,7 +159,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | midazolam.sedation.iv.6-12y |
-| **Fingerprint** | 8065c2f9 |
+| **Fingerprint** | 5a2edbae |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -190,7 +190,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | midazolam.sedation.iv.12-16y |
-| **Fingerprint** | 4d6f567e |
+| **Fingerprint** | 9f9e9efb |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -221,7 +221,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | midazolam.premed.im |
-| **Fingerprint** | 2048ca1a |
+| **Fingerprint** | 6ede68a1 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -252,7 +252,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | midazolam.sedation.infusion.preterm |
-| **Fingerprint** | 3f1fd73d |
+| **Fingerprint** | 594da296 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -283,7 +283,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | midazolam.sedation.infusion.term-to-6mo |
-| **Fingerprint** | bd6a7cb9 |
+| **Fingerprint** | b7cf2e62 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -314,7 +314,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | midazolam.sedation.infusion.over-6mo |
-| **Fingerprint** | f8973eae |
+| **Fingerprint** | 31ea365b |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -345,7 +345,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | lidocaine.injection-pain.iv |
-| **Fingerprint** | 1f399905 |
+| **Fingerprint** | a8d5abb0 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -376,7 +376,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | atropine.premed.iv |
-| **Fingerprint** | cc5c1cd9 |
+| **Fingerprint** | 3d68c018 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -407,7 +407,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | atropine.reversal.iv |
-| **Fingerprint** | 55b86913 |
+| **Fingerprint** | 145eeade |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -438,7 +438,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | atropine.bradycardia.iv |
-| **Fingerprint** | a25f4c54 |
+| **Fingerprint** | fad20621 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -469,7 +469,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | glycopyrrolate.premed |
-| **Fingerprint** | a3b5de77 |
+| **Fingerprint** | e6caab9a |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -500,7 +500,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | glycopyrrolate.intraop |
-| **Fingerprint** | 6fcc6145 |
+| **Fingerprint** | 2e7c97aa |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -531,7 +531,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | glycopyrrolate.reversal |
-| **Fingerprint** | 953b9720 |
+| **Fingerprint** | ff9ce993 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -564,7 +564,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | fentanyl.intraop.2-11y |
-| **Fingerprint** | 9ab3d39c |
+| **Fingerprint** | 6d67906d |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -595,7 +595,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | fentanyl.intraop.12-17y |
-| **Fingerprint** | 901c73bb |
+| **Fingerprint** | 58c17ad6 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -626,7 +626,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | remifentanil.maintenance.1-12y |
-| **Fingerprint** | 62279527 |
+| **Fingerprint** | 03363086 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -657,7 +657,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | remifentanil.maintenance.birth-2mo |
-| **Fingerprint** | eff19267 |
+| **Fingerprint** | 152a26b6 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -688,7 +688,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | alfentanil.induction.bolus |
-| **Fingerprint** | a1df4dad |
+| **Fingerprint** | 7f726035 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -719,7 +719,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | alfentanil.maintenance.infusion |
-| **Fingerprint** | 8759bb3a |
+| **Fingerprint** | 73836fbc |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -752,7 +752,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | propofol.induction.1mo-3y |
-| **Fingerprint** | 9861a203 |
+| **Fingerprint** | 70d54a8c |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -783,7 +783,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | propofol.induction.over-3y |
-| **Fingerprint** | 20aa4513 |
+| **Fingerprint** | c17bc0fc |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -814,7 +814,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | propofol.maintenance.infusion |
-| **Fingerprint** | 85329227 |
+| **Fingerprint** | 697e68cc |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -845,7 +845,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | propofol.procedural-sedation |
-| **Fingerprint** | b654e36b |
+| **Fingerprint** | d619408a |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -876,7 +876,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | etomidate.induction.uk |
-| **Fingerprint** | fb5f1400 |
+| **Fingerprint** | 24a32def |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -907,7 +907,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | etomidate.induction.us |
-| **Fingerprint** | 1ffb3496 |
+| **Fingerprint** | 3f2e4973 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -938,7 +938,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | ketamine.induction.iv |
-| **Fingerprint** | 137caeae |
+| **Fingerprint** | bed3edf8 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -969,7 +969,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | ketamine.induction.im |
-| **Fingerprint** | 3899b31e |
+| **Fingerprint** | faf6f218 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1000,7 +1000,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | ketamine.maintenance.infusion |
-| **Fingerprint** | aba942e0 |
+| **Fingerprint** | 9a52b124 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1031,7 +1031,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | dexmedetomidine.procedural.1mo-2y |
-| **Fingerprint** | aa38c002 |
+| **Fingerprint** | 858dd463 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1062,7 +1062,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | dexmedetomidine.procedural.2-18y |
-| **Fingerprint** | 57493fe0 |
+| **Fingerprint** | 9c6e6ca1 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1095,7 +1095,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | rocuronium.intubation.routine |
-| **Fingerprint** | 300465d5 |
+| **Fingerprint** | 6058c7d6 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1126,7 +1126,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | rocuronium.maintenance.bolus |
-| **Fingerprint** | 277f5874 |
+| **Fingerprint** | 2312d171 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1157,7 +1157,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | rocuronium.maintenance.infusion |
-| **Fingerprint** | ece47a3e |
+| **Fingerprint** | 62aeb243 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1188,7 +1188,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | atracurium.intubation |
-| **Fingerprint** | a1b5151f |
+| **Fingerprint** | 11b35136 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1219,7 +1219,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | atracurium.maintenance.infusion |
-| **Fingerprint** | 37a95655 |
+| **Fingerprint** | 4e18407e |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1250,7 +1250,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | mivacurium.intubation.2-6mo |
-| **Fingerprint** | f771db66 |
+| **Fingerprint** | 7b07d6d5 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1281,7 +1281,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | mivacurium.intubation.7mo-12y |
-| **Fingerprint** | bd58c3e2 |
+| **Fingerprint** | d66f57c9 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1312,7 +1312,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | mivacurium.maintenance |
-| **Fingerprint** | 60462761 |
+| **Fingerprint** | 91140f5a |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1343,7 +1343,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | suxamethonium.intubation.iv.infant |
-| **Fingerprint** | 2c531511 |
+| **Fingerprint** | 6c658928 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1374,7 +1374,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | suxamethonium.intubation.iv.child |
-| **Fingerprint** | 3a6bd522 |
+| **Fingerprint** | f5b3e0fb |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1405,7 +1405,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | suxamethonium.intubation.im |
-| **Fingerprint** | dfabc2f4 |
+| **Fingerprint** | a99aebc9 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 

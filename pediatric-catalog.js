@@ -210,7 +210,7 @@ rec({
   drugLabel:'Midazolam',
   indication:'Sedation, anxiolysis and amnesia before or during a procedure',
   route:'IV',
-  eligibility:{ minAge:mo(6), maxAge:y(5), note:'From 6 months to under 6 years.' },
+  eligibility:{ neonates:'excluded', minAge:mo(6), maxAge:y(5), note:'From 6 months to under 6 years.' },
   dose:{ min:0.05, max:0.1, unit:'mg/kg', basis:'per-kg',
          note:'Initial dose. Titrate in small increments, allowing 2 to 5 ' +
               'minutes between doses to assess effect.' },
@@ -249,7 +249,7 @@ rec({
   drugLabel:'Midazolam',
   indication:'Sedation, anxiolysis and amnesia before or during a procedure',
   route:'IV',
-  eligibility:{ minAge:y(6), maxAge:y(12),
+  eligibility:{ neonates:'excluded', minAge:y(6), maxAge:y(12),
     note:'From 6 years. Both labels print this band as "6 to 12 years" and the ' +
          'next as "12 to 16 years", so twelve itself falls in both and this ' +
          'record deliberately reproduces that rather than inventing a cut. A ' +
@@ -283,7 +283,7 @@ rec({
   drugLabel:'Midazolam',
   indication:'Sedation, anxiolysis and amnesia before or during a procedure',
   route:'IV',
-  eligibility:{ minAge:y(12), maxAge:y(16), note:'Dosed as an adult from 12 years.' },
+  eligibility:{ neonates:'excluded', minAge:y(12), maxAge:y(16), note:'Dosed as an adult from 12 years.' },
   dose:{ min:1, max:2.5, unit:'mg', basis:'total',
          note:'Adult regimen. The initial dose may be as little as 1 mg and should ' +
               'not exceed 2.5 mg in a healthy patient; titrate.' },
@@ -313,7 +313,7 @@ rec({
   drugLabel:'Midazolam',
   indication:'Premedication by intramuscular injection before anaesthesia',
   route:'IM',
-  eligibility:{ minAge:mo(6),
+  eligibility:{ neonates:'excluded', minAge:mo(6),
     note:'The US label gives this dose for pediatric patients generally; the ' +
          '6-month floor is carried over from the same label\u2019s position on ' +
          'sedation below 6 months.' },
@@ -357,7 +357,7 @@ rec({
   indication:'Continuous sedation of an intubated and ventilated neonate born before ' +
              '32 weeks gestation',
   route:'IV infusion',
-  eligibility:{ maxAge:mo(6),
+  eligibility:{ neonates:'covered', maxAge:mo(6),
     note:'Neonates born before 32 weeks gestational age. Requires a gestational age ' +
          'to evaluate.', maxGestationWeeks:32 },
   dose:null,
@@ -396,7 +396,7 @@ rec({
   indication:'Continuous sedation of an intubated and ventilated neonate born at or ' +
              'after 32 weeks gestation, or an infant up to 6 months',
   route:'IV infusion',
-  eligibility:{ maxAge:mo(6), minGestationWeeks:32,
+  eligibility:{ neonates:'covered', maxAge:mo(6), minGestationWeeks:32,
     note:'From 32 weeks gestational age at birth, to 6 months postnatal.' },
   dose:null, cumulative:null, maxSingle:null,
   rate:'No intravenous loading dose. Higher rate over the first hours, then reassess.',
@@ -427,7 +427,7 @@ rec({
   drugLabel:'Midazolam',
   indication:'Continuous sedation of an intubated and ventilated child over 6 months',
   route:'IV infusion',
-  eligibility:{ minAge:mo(6) },
+  eligibility:{ neonates:'excluded', minAge:mo(6) },
   dose:{ min:0.05, max:0.2, unit:'mg/kg', basis:'per-kg',
          note:'Loading dose, given slowly over 2 to 3 minutes.' },
   cumulative:null, maxSingle:null,
@@ -462,7 +462,7 @@ rec({
   drugLabel:'Lidocaine (intravenous)',
   indication:'Prevention of pain on injection of another medicine',
   route:'IV',
-  eligibility:{ minAge:y(12),
+  eligibility:{ neonates:'excluded', minAge:y(12),
     note:'From 12 years, dosed as an adult. Intravenous use below 12 years is ' +
          'forbidden by the SmPC.' },
   dose:{ min:10, max:40, unit:'mg', basis:'total',
@@ -508,7 +508,7 @@ rec({
   indication:'Premedication to prevent vagal reactions at intubation and during ' +
              'surgical manipulation',
   route:'IV',
-  eligibility:{ minWeightKg:3,
+  eligibility:{ neonates:'covered', minWeightKg:3,
     note:'From birth, with a body weight above 3 kg. The weight limit comes from the ' +
          'pre-filled syringe\u2019s minimum deliverable volume, not from the drug.' },
   dose:{ min:0.01, max:0.02, unit:'mg/kg', basis:'per-kg' },
@@ -557,7 +557,7 @@ rec({
   indication:'Limiting the muscarinic effects of neostigmine when reversing ' +
              'non-depolarising neuromuscular blockade',
   route:'IV',
-  eligibility:{ minWeightKg:3, note:'From birth, above 3 kg with this presentation.' },
+  eligibility:{ neonates:'covered', minWeightKg:3, note:'From birth, above 3 kg with this presentation.' },
   dose:{ value:0.02, unit:'mg/kg', basis:'per-kg' },
   cumulative:null,
   maxSingle:{ value:0.6, unit:'mg', note:'The SmPC\u2019s general pediatric maximum.' },
@@ -581,7 +581,7 @@ rec({
   indication:'Haemodynamically compromising bradycardia, atrioventricular block, or ' +
              'cardiopulmonary resuscitation',
   route:'IV',
-  eligibility:{ minWeightKg:3, note:'From birth, above 3 kg with this presentation.' },
+  eligibility:{ neonates:'covered', minWeightKg:3, note:'From birth, above 3 kg with this presentation.' },
   dose:{ value:0.02, unit:'mg/kg', basis:'per-kg', note:'Single dose.' },
   cumulative:null,
   maxSingle:{ value:0.6, unit:'mg' },
@@ -616,7 +616,7 @@ rec({
   indication:'Premedication to reduce secretions and block vagal reflexes before ' +
              'induction',
   route:'IV or IM',
-  eligibility:{ note:'No lower age limit is stated in the UK SmPC. The US label gives ' +
+  eligibility:{ neonates:'covered', note:'No lower age limit is stated in the UK SmPC. The US label gives ' +
                      'a separate figure for patients under 2 years.' },
   dose:{ min:4, max:8, unit:'mcg/kg', basis:'per-kg',
          note:'UK SmPC: 4 to 8 micrograms/kg. The US label gives 0.004 mg/kg (4 ' +
@@ -658,7 +658,7 @@ rec({
   drugLabel:'Glycopyrrolate',
   indication:'Intraoperative treatment of a vagal reaction or excessive secretions',
   route:'IV',
-  eligibility:{ note:'No lower age limit stated.' },
+  eligibility:{ neonates:'covered', note:'No lower age limit stated.' },
   dose:{ min:4, max:8, unit:'mcg/kg', basis:'per-kg',
          note:'UK: a single dose of 200 micrograms, or 4 to 8 micrograms/kg to a maximum ' +
               'of 200 micrograms. US: 0.004 mg/kg, not to exceed 0.1 mg in a single dose.' },
@@ -690,7 +690,7 @@ rec({
   indication:'Reversal of non-depolarising neuromuscular blockade, given with ' +
              'neostigmine',
   route:'IV',
-  eligibility:{ note:'No lower age limit stated.' },
+  eligibility:{ neonates:'covered', note:'No lower age limit stated.' },
   dose:{ value:10, unit:'mcg/kg', basis:'per-kg',
          note:'Given with neostigmine 50 micrograms/kg, or an equivalent dose of ' +
               'pyridostigmine.' },
@@ -726,7 +726,7 @@ rec({
   indication:'Analgesia during anaesthesia, with spontaneous respiration or assisted ' +
              'ventilation',
   route:'IV',
-  eligibility:{ minAge:y(2), maxAge:y(11), note:'From 2 years to under 12 years.' },
+  eligibility:{ neonates:'excluded', minAge:y(2), maxAge:y(11), note:'From 2 years to under 12 years.' },
   dose:{ min:1, max:3, unit:'mcg/kg', basis:'per-kg', note:'Initial dose.' },
   supplemental:{ min:1, max:1.25, unit:'mcg/kg', basis:'per-kg' },
   cumulative:null, maxSingle:null,
@@ -763,7 +763,7 @@ rec({
   drugLabel:'Fentanyl',
   indication:'Analgesia during anaesthesia',
   route:'IV',
-  eligibility:{ minAge:y(12), maxAge:y(17), note:'Dosed as an adult from 12 years.' },
+  eligibility:{ neonates:'excluded', minAge:y(12), maxAge:y(17), note:'Dosed as an adult from 12 years.' },
   dose:{ min:50, max:200, unit:'mcg', basis:'total',
          note:'Adult regimen with spontaneous respiration: 50 to 200 micrograms ' +
               'initially, 50 micrograms supplemental. With assisted ventilation the ' +
@@ -809,7 +809,7 @@ rec({
   indication:'Analgesic component for maintenance of general anaesthesia, with a ' +
              'volatile agent and nitrous oxide',
   route:'IV infusion',
-  eligibility:{ minAge:y(1), maxAge:y(12), note:'From 1 year to 12 years.' },
+  eligibility:{ neonates:'excluded', minAge:y(1), maxAge:y(12), note:'From 1 year to 12 years.' },
   dose:{ value:1, unit:'mcg/kg', basis:'per-kg',
          note:'Supplemental bolus. Give over not less than 30 seconds.' },
   cumulative:null, maxSingle:null,
@@ -859,7 +859,7 @@ rec({
   indication:'Analgesic component for maintenance of general anaesthesia with nitrous ' +
              'oxide 70%, from birth to 2 months',
   route:'IV infusion',
-  eligibility:{ maxAge:mo(2), termOnly:true, minWeightKg:2.5,
+  eligibility:{ neonates:'covered', maxAge:mo(2), termOnly:true, minWeightKg:2.5,
     note:'Birth to under 2 months. The supporting bolus data are in full-term patients ' +
          'weighing at least 2500 g, so the record carries both a term requirement and ' +
          'a weight floor.' },
@@ -921,7 +921,7 @@ rec({
   indication:'Bolus analgesia for induction of anaesthesia, supplementing propofol or ' +
              'an inhalational agent',
   route:'IV',
-  eligibility:{ note:'The SmPC gives this dose for "older children" and does not say ' +
+  eligibility:{ neonates:'not-stated', note:'The SmPC gives this dose for "older children" and does not say ' +
                      'where that band begins. No lower bound is asserted here. It also ' +
                      'states the wide variability in response makes dosing ' +
                      'recommendations difficult for younger children.' },
@@ -965,7 +965,7 @@ rec({
   drugLabel:'Alfentanil',
   indication:'Infusion to maintain analgesia during surgery in children',
   route:'IV infusion',
-  eligibility:{ note:'Stated for children, with no age bound given. Clearance differs ' +
+  eligibility:{ neonates:'not-stated', note:'Stated for children, with no age bound given. Clearance differs ' +
                      'by band: possibly higher in infants and toddlers 28 days to 23 ' +
                      'months, slightly higher in children 2 to 11 years, adult-like in ' +
                      'adolescents.' },
@@ -1010,7 +1010,7 @@ rec({
   drugLabel:'Propofol',
   indication:'Induction of general anaesthesia',
   route:'IV',
-  eligibility:{ minAge:mo(1), maxAge:yUnder(3),
+  eligibility:{ neonates:'excluded', minAge:mo(1), maxAge:yUnder(3),
     note:'From 1 month to under 3 years, per the UK SmPC. The upper bound is ' +
          'exclusive so it does not overlap the 3-years-and-over record. The US ' +
          'label does not recommend propofol for induction below 3 years.' },
@@ -1053,7 +1053,7 @@ rec({
   drugLabel:'Propofol',
   indication:'Induction of general anaesthesia',
   route:'IV',
-  eligibility:{ minAge:y(3), maxAge:y(16),
+  eligibility:{ neonates:'excluded', minAge:y(3), maxAge:y(16),
     note:'From 3 years to 16 years. Both labels cover this band.' },
   dose:{ min:2.5, max:3.5, unit:'mg/kg', basis:'per-kg',
          note:'US figure for ASA-PS I or II. Younger patients within the band may need ' +
@@ -1087,7 +1087,7 @@ rec({
   drugLabel:'Propofol',
   indication:'Maintenance of general anaesthesia by infusion or repeated bolus',
   route:'IV infusion',
-  eligibility:{ minAge:mo(2), maxAge:y(16),
+  eligibility:{ neonates:'excluded', minAge:mo(2), maxAge:y(16),
     note:'From 2 months per the US label; the UK SmPC says over 1 month. The stricter ' +
          'floor is used here and the UK position is recorded in the note.' },
   dose:{ min:1, max:4, unit:'mg/kg', basis:'per-kg',
@@ -1136,7 +1136,7 @@ rec({
   drugLabel:'Propofol',
   indication:'Sedation for a diagnostic or surgical procedure',
   route:'IV',
-  eligibility:{ minAge:mo(1),
+  eligibility:{ neonates:'excluded', minAge:mo(1),
     note:'Over 1 month per the UK SmPC. The US label does NOT support this: safety, ' +
          'effectiveness and dosing guidelines for monitored anaesthesia care sedation ' +
          'have not been established in children and it is not recommended.' },
@@ -1181,7 +1181,7 @@ rec({
   drugLabel:'Etomidate',
   indication:'Induction of general anaesthesia',
   route:'IV',
-  eligibility:{ minAge:mo(6),
+  eligibility:{ neonates:'excluded', minAge:mo(6),
     note:'From 6 months, per the UK SmPC indication for infants and toddlers older than ' +
          '6 months, children and adolescents.' },
   dose:{ min:0.3, max:0.39, unit:'mg/kg', basis:'per-kg', derived:['max'],
@@ -1229,7 +1229,7 @@ rec({
   drugLabel:'Etomidate',
   indication:'Induction of general anaesthesia',
   route:'IV',
-  eligibility:{ minAge:y(10),
+  eligibility:{ neonates:'excluded', minAge:y(10),
     note:'From 10 years, per the US label. Below 10 years the US label states there are ' +
          'inadequate data and such use is not recommended.' },
   dose:{ min:0.2, max:0.6, unit:'mg/kg', basis:'per-kg',
@@ -1272,7 +1272,7 @@ rec({
   drugLabel:'Ketamine',
   indication:'Induction of anaesthesia by intermittent intravenous injection',
   route:'IV',
-  eligibility:{ note:'The Ketalar SmPC gives one dose range for adults, the elderly and ' +
+  eligibility:{ neonates:'not-stated', note:'The Ketalar SmPC gives one dose range for adults, the elderly and ' +
                      'children, with no lower age bound stated. No age bound is asserted ' +
                      'here. The US label considers safety and effectiveness below ' +
                      '16 years unestablished.' },
@@ -1327,7 +1327,7 @@ rec({
   drugLabel:'Ketamine',
   indication:'Induction of anaesthesia by intramuscular injection',
   route:'IM',
-  eligibility:{ note:'Same single dose range for adults, the elderly and children. No ' +
+  eligibility:{ neonates:'not-stated', note:'Same single dose range for adults, the elderly and children. No ' +
                      'lower age bound stated.' },
   dose:{ min:6.5, max:13, unit:'mg/kg', basis:'per-kg',
          note:'10 mg/kg usually gives 12 to 25 minutes of surgical anaesthesia, with ' +
@@ -1365,7 +1365,7 @@ rec({
   drugLabel:'Ketamine',
   indication:'Maintenance of anaesthesia by continuous infusion',
   route:'IV infusion',
-  eligibility:{ note:'Same single dose range for adults, the elderly and children.' },
+  eligibility:{ neonates:'not-stated', note:'Same single dose range for adults, the elderly and children.' },
   dose:{ min:0.5, max:2, unit:'mg/kg', basis:'per-kg',
          note:'Total induction dose given as an infusion.' },
   cumulative:null, maxSingle:null,
@@ -1405,7 +1405,7 @@ rec({
   indication:'Sedation of a non-intubated patient before and during a non-invasive ' +
              'procedure',
   route:'IV infusion',
-  eligibility:{ minAge:mo(1), maxAge:y(2),
+  eligibility:{ neonates:'excluded', minAge:mo(1), maxAge:y(2),
     note:'From 1 month to under 2 years, per the US label.' },
   dose:{ value:1.5, unit:'mcg/kg', basis:'per-kg',
          note:'Loading infusion. Consider a reduction if clinically indicated.' },
@@ -1454,7 +1454,7 @@ rec({
   indication:'Sedation of a non-intubated patient before and during a non-invasive ' +
              'procedure',
   route:'IV infusion',
-  eligibility:{ minAge:y(2), maxAge:yUnder(18),
+  eligibility:{ neonates:'excluded', minAge:y(2), maxAge:yUnder(18),
     note:'From 2 years to under 18 years, per the US label. The upper bound is ' +
          'exclusive: an eighteen-year-old is outside it.' },
   dose:{ value:2, unit:'mcg/kg', basis:'per-kg', note:'Loading infusion.' },
@@ -1499,7 +1499,7 @@ rec({
   drugLabel:'Rocuronium',
   indication:'Tracheal intubation during routine sequence induction of anaesthesia',
   route:'IV',
-  eligibility:{ maxAge:y(17), termOnly:true,
+  eligibility:{ neonates:'covered', maxAge:y(17), termOnly:true,
     note:'Term neonates (0 to 27 days), infants (28 days to 2 months), toddlers (3 to ' +
          '23 months), children (2 to 11 years) and adolescents (12 to 17 years). The ' +
          'licence says term neonates, so a preterm neonate is outside it.' },
@@ -1545,7 +1545,7 @@ rec({
   drugLabel:'Rocuronium',
   indication:'Maintenance of neuromuscular block by intermittent bolus',
   route:'IV',
-  eligibility:{ maxAge:y(17), termOnly:true, note:'Term neonate to 17 years.' },
+  eligibility:{ neonates:'covered', maxAge:y(17), termOnly:true, note:'Term neonate to 17 years.' },
   dose:{ value:0.15, unit:'mg/kg', basis:'per-kg',
          note:'Reduced to 0.075 to 0.1 mg/kg under long-term inhalational anaesthesia.' },
   cumulative:null, maxSingle:null,
@@ -1569,7 +1569,7 @@ rec({
   drugLabel:'Rocuronium',
   indication:'Maintenance of neuromuscular block by continuous infusion',
   route:'IV infusion',
-  eligibility:{ maxAge:y(17), termOnly:true,
+  eligibility:{ neonates:'covered', maxAge:y(17), termOnly:true,
     note:'Term neonate to 17 years. Rates are the same as for adults in every band ' +
          'except children 2 to 11 years, who may need higher rates.' },
   dose:{ value:0.6, unit:'mg/kg', basis:'per-kg', note:'Loading dose before the infusion.' },
@@ -1610,7 +1610,7 @@ rec({
   drugLabel:'Atracurium',
   indication:'Tracheal intubation and skeletal muscle relaxation during surgery',
   route:'IV',
-  eligibility:{ minAge:mo(1),
+  eligibility:{ neonates:'excluded', minAge:mo(1),
     note:'Over 1 month, at the adult dose. The US label gives 0.3 to 0.4 mg/kg as the ' +
          'initial dose for infants of 1 month to 2 years under halothane.' },
   dose:{ min:0.3, max:0.6, unit:'mg/kg', basis:'per-kg',
@@ -1661,7 +1661,7 @@ rec({
   indication:'Maintenance of neuromuscular block by continuous infusion during long ' +
              'surgery',
   route:'IV infusion',
-  eligibility:{ minAge:y(2),
+  eligibility:{ neonates:'excluded', minAge:y(2),
     note:'The US label gives continuous infusion for adults and pediatric patients aged ' +
          '2 or more years. The UK SmPC gives the same rates without an age restriction ' +
          'beyond its general 1-month floor, so the stricter US floor is used here.' },
@@ -1700,7 +1700,7 @@ rec({
   drugLabel:'Mivacurium',
   indication:'Tracheal intubation and skeletal muscle relaxation',
   route:'IV',
-  eligibility:{ minAge:mo(2), maxAge:mo(6), note:'From 2 months to 6 months.' },
+  eligibility:{ neonates:'excluded', minAge:mo(2), maxAge:mo(6), note:'From 2 months to 6 months.' },
   dose:{ value:0.15, unit:'mg/kg', basis:'per-kg',
          note:'ED95 in this band is about 0.07 mg/kg. Maximum block in about 1.4 ' +
               'minutes; clinically effective block about 9 minutes.' },
@@ -1743,7 +1743,7 @@ rec({
   drugLabel:'Mivacurium',
   indication:'Tracheal intubation and skeletal muscle relaxation',
   route:'IV',
-  eligibility:{ minAge:mo(7), maxAge:y(12), note:'From 7 months to 12 years.' },
+  eligibility:{ neonates:'excluded', minAge:mo(7), maxAge:y(12), note:'From 7 months to 12 years.' },
   dose:{ value:0.2, unit:'mg/kg', basis:'per-kg',
          note:'ED95 in this band is about 0.1 mg/kg. Maximum block in about 1.7 ' +
               'minutes; clinically effective block about 9 minutes.' },
@@ -1772,7 +1772,7 @@ rec({
   drugLabel:'Mivacurium',
   indication:'Maintenance of neuromuscular block by bolus or infusion',
   route:'IV or IV infusion',
-  eligibility:{ minAge:mo(2), maxAge:y(12), note:'From 2 months to 12 years.' },
+  eligibility:{ neonates:'excluded', minAge:mo(2), maxAge:y(12), note:'From 2 months to 12 years.' },
   dose:{ value:0.1, unit:'mg/kg', basis:'per-kg',
          note:'Maintenance bolus, giving 6 to 9 minutes of clinically effective block. ' +
               'Infants and children generally need more frequent maintenance doses and ' +
@@ -1816,7 +1816,7 @@ rec({
   drugLabel:'Suxamethonium',
   indication:'Tracheal intubation, in a neonate or infant',
   route:'IV',
-  eligibility:{ maxAge:y(1),
+  eligibility:{ neonates:'covered', maxAge:y(1),
     note:'The UK SmPC says "neonates and infants" and the US label says "infants and ' +
          'other small pediatric patients", neither giving a boundary. One year is used ' +
          'here as the engine\u2019s own infant boundary, and the boundary itself needs a ' +
@@ -1871,7 +1871,7 @@ rec({
   drugLabel:'Suxamethonium',
   indication:'Tracheal intubation, in an older child or adolescent',
   route:'IV',
-  eligibility:{ minAge:y(1),
+  eligibility:{ neonates:'excluded', minAge:y(1),
     note:'"Older children" in both labels, with no boundary given. One year is used here ' +
          'as a provisional lower bound and needs a clinical decision.' },
   dose:{ value:1, unit:'mg/kg', basis:'per-kg' },
@@ -1904,7 +1904,7 @@ rec({
   drugLabel:'Suxamethonium',
   indication:'Tracheal intubation where no suitable vein is accessible',
   route:'IM',
-  eligibility:{ note:'Infants and older children. The UK SmPC gives up to 4 to 5 mg/kg ' +
+  eligibility:{ neonates:'covered', note:'Infants and older children. The UK SmPC gives up to 4 to 5 mg/kg ' +
                      'for infants and up to 4 mg/kg for older children; the US label ' +
                      'gives up to 3 to 4 mg/kg for infants, older children or adults. ' +
                      'The labels differ at the top of the range.' },

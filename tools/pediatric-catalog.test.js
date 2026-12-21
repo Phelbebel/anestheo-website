@@ -185,6 +185,72 @@ function elig(id, patient){
 }
 function code(id, patient){ return elig(id, patient).code; }
 
+/* ── THE NEONATE IS NOT A DEFAULT ───────────────────────────────────────
+   Every record declares whether its source covers a neonate, and a neonate
+   gets only the records that say so. The coverage report is what found this:
+   before the rule, a 28-week preterm matched three ketamine records and two
+   alfentanil records, because the Ketalar SmPC gives one range for "adults,
+   elderly and children" with no lower age and Rapifen says "older children"
+   without saying older than what. Neither label was talking about a 1 kg
+   preterm infant. */
+(function(){
+  const neonate  = { age:{value:3,unit:'days'}, weightKg:3.4, gestationWeeks:40 };
+  const preterm  = { age:{value:2,unit:'days'}, weightKg:1.0, gestationWeeks:28 };
+  /* A baby born at 28 weeks is still the neonatal question at 6 weeks of
+     life: calendar age alone must not take them out of it. */
+  const exPreterm = { age:{value:6,unit:'weeks'}, weightKg:1.6, gestationWeeks:28 };
+  const infant   = { age:{value:6,unit:'months'}, weightKg:7 };
+
+  R.RECORDS.forEach(function(r){
+    ok(['covered','excluded','not-stated'].indexOf(r.eligibility.neonates) >= 0,
+       r.id + ' declares whether its source covers a neonate',
+       String(r.eligibility.neonates));
+  });
+
+  /* A source that is silent withholds, and says it is silent. "The label
+     says no" and "the label says nothing" are different facts. */
+  eq(code('ketamine.induction.iv', neonate), 'neonate-not-stated',
+     'ketamine withholds from a neonate because its label gives no neonatal dose');
+  eq(code('alfentanil.induction.bolus', neonate), 'neonate-not-stated',
+     'alfentanil withholds from a neonate: "older children" names no boundary');
+  eq(code('propofol.induction.1mo-3y', neonate), 'neonate-excluded',
+     'propofol says neonates are excluded, which is a different statement');
+  eq(code('ketamine.induction.iv', infant), null,
+     'the neonatal rule does not touch a 6-month-old');
+  eq(code('ketamine.induction.iv', exPreterm), 'neonate-not-stated',
+     'a 28-week baby at 6 weeks of life is still inside the neonatal rule');
+
+  /* And the records whose sources DO cover a neonate still reach one. */
+  eq(code('suxamethonium.intubation.iv.infant', neonate), null,
+     'suxamethonium reaches a term neonate, at twice the older-child dose');
+  eq(code('midazolam.sedation.infusion.preterm', preterm), null,
+     'the preterm midazolam infusion reaches a 28-week neonate');
+  eq(code('rocuronium.intubation.routine', preterm), 'preterm-excluded',
+     'rocuronium is for term neonates and refuses a preterm one');
+  eq(code('atropine.premed.iv', preterm), 'below-min-weight',
+     'atropine refuses a 1 kg patient on the syringe-volume limit');
+})();
+
+/* ── A PEDIATRIC RECORD IS NOT AN ADULT RECORD ──────────────────────────
+   A record with no stated upper age would otherwise apply to an 80-year-old.
+   The coverage report showed twenty-one of them doing exactly that. */
+(function(){
+  const adult = { age:{value:35,unit:'years'}, weightKg:75 };
+  const old   = { age:{value:80,unit:'years'}, weightKg:68 };
+  const just18 = { age:{value:18,unit:'years'}, weightKg:65 };
+  const under18 = { age:{value:17,unit:'years'}, weightKg:65 };
+  [adult, old, just18].forEach(function(p){
+    const n = R.RECORDS.filter(function(r){
+      return R.recordEligibility(r, p).eligible; }).length;
+    eq(n, 0, 'no pediatric record applies at ' + p.age.value + ' years');
+  });
+  ok(R.RECORDS.filter(function(r){
+       return R.recordEligibility(r, under18).eligible; }).length > 0,
+     'records still apply at 17 years');
+  eq(code('ketamine.induction.iv', adult), 'above-pediatric-ceiling',
+     'an unbounded record is refused above the pediatric ceiling');
+})();
+
 /* Age bounds, at the boundary and either side of it. */
 eq(code('fentanyl.intraop.2-11y', { age:{value:23,unit:'months'}, weightKg:11 }),
    'below-min-age', 'fentanyl 2-11y refuses a 23-month-old');
