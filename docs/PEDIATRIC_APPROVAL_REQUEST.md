@@ -19,19 +19,49 @@ Nothing here is live. Verified against the loaded store on
 | Decisions in the approval ledger | 0 |
 | TCI models | 7, of which **0 verified** and **0 usable for any patient** |
 
-Three independent things keep this content out of production, and all three
-are in force:
+### What changed since the last version of this sheet
+
+**The records are now connected to Live Tools.** Until this revision,
+`engine.html` loaded `pediatric-engine.js` and nothing else, so every
+paediatric drug card read *"Pediatric dose not reviewed"* while these 42
+records sat in a file the application never fetched. That was the substance
+of your report that you saw no paediatric doses, and it was correct. The
+bridge is `pediatric-resolve.js`; how it works is in
+`docs/PEDIATRIC_INTEGRATION.md`.
+
+So one of the three guards described here previously — *"no production page
+loads the record store"* — is **deliberately gone**, because it was the thing
+preventing the application from ever working. The remaining guards are
+tighter than it was, and they are what now stand between a draft record and a
+clinician:
 
 1. `isActionable()` returns true only for `published`, and no record is even
-   `clinician-approved`, let alone published.
-2. **No production page loads the record store.** `pediatric-records.js`,
-   `pediatric-catalog.js`, `pediatric-tci.js` and `pediatric-approvals.js`
-   are loaded by exactly one file in the repository — `docs/pediatric-review.html`,
-   your reviewer's worksheet. `engine.html` loads only `pediatric-engine.js`.
-3. `pediatric-engine.js`, the one file production does load, **contains no
-   dose for any drug at any age.** It holds classification, validation and
-   unit arithmetic. `tools/pediatric-engine.test.js` asserts this
-   structurally, so a dose cannot be added to it without failing the suite.
+   `clinician-approved`, let alone published. **Every dose on this branch is
+   gated on your signature in `pediatric-approvals.js` and on nothing else.**
+   On production today, zero records are actionable, so zero paediatric doses
+   are rendered and the only visible change is that a withheld card now says
+   *which* reason applies instead of one flat sentence.
+2. The draft preview — the mode in which an evidence-verified record renders
+   as a number — is gated on the **hostname**, not on a flag, a cookie or a
+   query parameter: `localhost`, `127.0.0.1`, `::1`, `0.0.0.0` and `file:`
+   only. There is no input that turns it on at anestheo.com, because the
+   check never reads one. `tools/pediatric-integration.test.js` asserts this
+   against five simulated public hostnames **with the flag set**, including
+   two lookalikes (`evil-localhost.example.com`, `127.0.0.1.nip.io`).
+3. Where the preview does run, every drafted number carries
+   `DRAFT · NOT APPROVED` in text on the card, in the row's accessible name,
+   and in a `data-ped-draft` attribute, and a non-dismissible banner sits
+   across the top of the page. The banner is raised by the same predicate
+   that releases the doses, so a page showing draft numbers cannot fail to be
+   showing the banner.
+4. `pediatric-engine.js` still **contains no dose for any drug at any age**,
+   and `tools/pediatric-engine.test.js` still asserts it structurally.
+5. A reviewed dose from the existing formulary is **never displaced by a
+   draft**. Where `clinical-index.js` already answers with a number — which
+   is what every adult patient and every 16- and 17-year-old gets, and what a
+   3–16-year-old gets for propofol, rocuronium, fentanyl and glycopyrrolate —
+   that answer stands untouched. A paediatric record overrides it only once
+   you have published it.
 
 ---
 
@@ -50,19 +80,32 @@ It is unlinked from every page on the site, it carries
 `Disallow: /docs/` to `robots.txt`. **None of that is access control.** Anyone
 with the URL can open it.
 
-I have not changed the deployment, because excluding a directory from your
-deploy is your call and not a thing to do quietly inside a clinical audit.
-Your options, roughly in order of strength:
+**This revision adds a rule that actually refuses the request.** `netlify.toml`
+at the repository root now returns a forced 404 for `/docs/*` and sets
+`X-Robots-Tag: noindex, nofollow, noarchive` and `Cache-Control: no-store` on
+anything served from under it. The file contains no `[build]` section, so the
+publish directory and build command stay exactly as your site has them today
+and merging it changes nothing about how the application is built or served.
 
-- exclude `docs/` from the Netlify publish directory;
-- move the reviewer page out of the deployed tree entirely and open it from a
-  local checkout;
-- accept it as is, on the grounds that every record on the page is labelled
-  *evidence-verified · not clinician approved* in the page's own chrome.
+**Two things you still have to confirm, because I cannot:**
 
-**My recommendation: do not merge until this is settled**, because it is the
-only item in this audit where unapproved clinical content could become
-publicly readable.
+- **That the site is served by Netlify.** I inferred it; the repository has
+  never carried a deploy config of any kind. If the host is something else,
+  the file is inert and the equivalent rule has to be written for that host.
+- **Whether a 404 at the edge is enough for you**, or whether `docs/` should
+  be excluded from the publish directory outright. The stronger option is the
+  publish-directory exclusion, and it is a setting only you can change.
+
+This also now covers `docs/pediatric-screenshots/`, which shows draft doses
+rendered on the workstation.
+
+**Separately, and worth stating plainly:** `pediatric-catalog.js` itself is now
+served publicly, because the application loads it. Anyone can fetch that file
+and read the 42 records. They are inert — nothing renders them without your
+approval, and every one carries `status: 'evidence-verified'` in its own data
+— but the *text* of the draft records is readable by anyone who looks for it.
+That is unavoidable for a static application that has to ship the data it
+uses, and you should know it rather than discover it.
 
 ---
 
@@ -137,9 +180,50 @@ for convenience; each is a band the sources do not cover.
 
 ---
 
+## 3d · Four band boundaries that only became visible once the records were on the cards
+
+Connecting the records to a drug card asks a question a review table never
+asks: **for this exact patient, which single record is the answer?** Sweeping
+every whole age from birth to eighteen through the resolver found four places
+where two records both claim the same patient, and file order was deciding
+between them. None of these is a dose error in a record; each is a boundary
+the sources leave open.
+
+**The application now refuses to choose.** Where two records of the same route
+both cover a patient with different doses, the card withholds and says
+*"Overlapping pediatric records — your decision needed"*, and the drug
+reference lists every overlapping record with its own number so you can
+settle it. **Publishing one record of a pair makes the overlap disappear by
+itself**, because only published records are candidates in production — so
+these resolve through the ledger, not through code.
+
+| Where | The two records | What each gives | Your decision |
+|---|---|---|---|
+| **Suxamethonium at exactly 12 months** | `…iv.infant` (birth–1 y inclusive) and `…iv.child` (from 1 y) | **2 mg/kg** vs **1 mg/kg** | The most consequential of the four: catalogue order was handing a one-year-old *twice* the older-child dose. Neither label gives a boundary — the infant record's own note says so. Where does the infant dose stop? |
+| **Midazolam at exactly 12 years** | `…iv.6-12y` and `…iv.12-16y` | 0.025–0.05 mg/kg vs 1–2.5 mg total | Both labels name 12 in both bands. For a 40 kg twelve-year-old the two come out within 0.5 mg of each other, so the clinical cost is small, but the ambiguity is real. |
+| **Etomidate from 10 years up** | `…induction.uk` and `…induction.us` | 0.3–0.39 mg/kg vs 0.2–0.6 mg/kg | This is §2's UK/US conflict reaching a card. From 10 years both records apply. Approving exactly one of them resolves it; approving both leaves every patient ≥ 10 y withheld. |
+| **Dexmedetomidine at exactly 2 years** | `…procedural.1mo-2y` and `…procedural.2-18y` | 1.5 mcg/kg vs 2 mcg/kg | **Already corrected** — see §4, change 4. The younger record's note said "to under 2 years" while its bound was written inclusive. |
+
+### Three more bounds whose note and whose code disagree
+
+These are the same class of defect as the dexmedetomidine one, but correcting
+them would **widen** who gets a dose, which is a clinical act and not mine to
+take. They are listed for your decision and left as they are:
+
+| Record | Note says | Bound says | Consequence today |
+|---|---|---|---|
+| `midazolam.sedation.iv.6mo-5y` | "to under 6 years" | max 5 years, inclusive | A 5½-year-old matches neither this record nor the 6–12 y one |
+| `fentanyl.intraop.2-11y` | "to under 12 years" | max 11 years, inclusive | An 11½-year-old matches neither this nor the 12–17 y record |
+| `remifentanil.maintenance.birth-2mo` | "to under 2 months" | max 2 months, inclusive | Minor: the next record starts at 1 year, so there is a deliberate gap there anyway |
+
+Whole-year and whole-month ages are unaffected; only the fractional ages in
+between fall through. Say the word and each is a one-line bound change.
+
+---
+
 ## 4 · Clinical assertions I changed, and why
 
-Two, both documented here because the standing instruction is not to change an
+Four. All documented here because the standing instruction is not to change an
 established clinical assertion without stating the reason and the evidence.
 
 **1. Suxamethonium: the 150 mg maximum single dose was removed from both
@@ -157,6 +241,28 @@ mg/kg and separately says that under 15 years a supplement of up to 30% of
 the normal dose is sometimes needed. 0.39 is that arithmetic. The record
 carries `derived: ['max']` so the table shows it as a calculation rather than
 as a quotation, and the note states it in those words.
+
+**3. Rocuronium's `termOnly` gate now applies only while the patient is a
+neonate.** The gate was asked unconditionally, so it demanded a gestational
+age at birth for *every* patient up to seventeen — and since the patient form
+does not collect one, the answer was always *"Enter the gestational age at
+birth"*. The only reviewed paediatric intubating dose in the set for a
+school-age child was unreachable, for a question nobody was being asked. The
+record's own licence reads *"term neonates (0 to 27 days), infants (28 days
+to 2 months), toddlers, children and adolescents"*: the word **term**
+qualifies the neonatal band and the bands above it carry no such qualifier.
+A 28-week preterm neonate is still excluded by name, and a neonate with no
+gestational age stated is still refused rather than assumed to be term.
+*No dose, age bound or source changed. This is an eligibility gate
+correction, in `pediatric-records.js`.*
+
+**4. Dexmedetomidine `…procedural.1mo-2y` upper bound made exclusive.** Its
+own note read *"From 1 month to under 2 years, per the US label"* while the
+bound was written inclusive, so a patient aged exactly 2 matched both this
+record and `…procedural.2-18y`, and the younger band won on file order. A
+two-year-old was being offered **1.5 mcg/kg** where the US label gives
+**2 mcg/kg** from 2 years. The bound is now what the note and the label
+already said. *This change only ever narrows the record.*
 
 Nothing else in the 42 records asserts a figure that is not quoted verbatim
 from its own source. `tools/pediatric-catalog.test.js` traces **118 asserted

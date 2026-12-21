@@ -2482,6 +2482,24 @@ html.lt-immersive body{padding-top:0 !important;}
   font-weight:800;color:var(--accent,#7ECFC0);}
 .tb-c.on .tb-c-n{padding-right:12px;}
 
+/* ── A DRAFT PEDIATRIC DOSE IS MARKED WHERE THE NUMBER IS ────────────────
+   This appears only on a private test host, and only for a pediatric record
+   the clinical owner has not yet approved. It is amber, not accent, so it
+   cannot be mistaken for the reviewed-dose colour the rest of the card uses,
+   and it sits directly under the amount rather than in a corner badge: the
+   point is that nobody can read the number without reading this.
+
+   The card also carries data-ped-draft, so an automated check can assert the
+   marker is present wherever a draft number is, rather than trusting a hue.
+   On production neither the class nor the attribute is ever emitted. */
+.tb-c-draft{font-size:8px;font-weight:850;letter-spacing:.06em;line-height:1.15;
+  margin-top:2px;color:#E8B13B;text-transform:uppercase;white-space:nowrap;
+  overflow:hidden;text-overflow:ellipsis;}
+.tb-c[data-ped-draft]{border-color:rgba(232,177,59,.42);
+  background:linear-gradient(180deg,rgba(232,177,59,.05),rgba(232,177,59,.02));}
+.tb-c[data-ped-draft] .tb-c-a{color:#F0CB7E;}
+.tb-c[data-ped-draft]:hover{background:rgba(232,177,59,.08);}
+
 /* A CARD WITH NO REVIEWED DOSE IS QUIETER — it keeps its place, its name and
    its class edge, and it stops competing with the numbers beside it. */
 .tb-c.cov{background:rgba(255,255,255,.014);border-color:rgba(255,255,255,.055);}

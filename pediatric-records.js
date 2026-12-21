@@ -285,7 +285,27 @@ function maturityEligibility(el, patient, PE){
                       el.maxGestationWeeks + ' weeks gestation.' };
   }
 
-  if (el.termOnly === true){
+  /* ── termOnly IS A STATEMENT ABOUT NEONATES, AND ONLY ABOUT NEONATES ────
+     THIS GATE USED TO WITHHOLD ROCURONIUM FROM A SIX-YEAR-OLD. Its licence
+     reads "term neonates (0 to 27 days), infants (28 days to 2 months),
+     toddlers, children and adolescents": the word "term" qualifies the
+     neonatal band, and the bands above it carry no such qualifier. Asked
+     unconditionally, the gate demanded a gestational age at birth for every
+     patient up to seventeen, and since the patient form does not collect one
+     the answer was always "Enter the gestational age at birth" — so the only
+     reviewed pediatric intubating dose in the set for a school-age child was
+     unreachable, for a question nobody was being asked.
+
+     The gate now runs while the patient is a NEONATE, which is the band the
+     distinction belongs to and the only band where the source draws it. A
+     28-week preterm neonate is still excluded by name, and a term-looking
+     neonate with no gestational age stated is still refused rather than
+     assumed to be term. Past the neonatal period, gestational age at birth
+     is not a bar this record's own words place on the dose.
+
+     NO DOSE, AGE BOUND OR SOURCE CHANGES. This is an eligibility gate
+     correction; the arithmetic and the records are untouched.             */
+  if (el.termOnly === true && cls.neonatal === true){
     if (cls.premature === null)
       return { eligible:false, code:'gestation-required',
                reason:'This record applies to term infants. Enter the gestational age at birth.' };

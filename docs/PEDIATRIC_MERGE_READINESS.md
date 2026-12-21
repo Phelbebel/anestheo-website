@@ -10,9 +10,58 @@
 | Files changed | 154 — of which **60 are cache-token-only** and 43 are retrieved source documents |
 | Release stamp | `2026.12.20-01` → `2026.12.21-01` |
 
-**Verdict: NOT READY TO MERGE.** One item blocks it, and it is not a code
-defect — see §7. Everything in the audit brief is otherwise done, and the
-reported defect is fixed, tested and pushed.
+**Verdict: NOT READY TO MERGE** — by your instruction, pending your clinical
+review. See §0 for what changed after this report was first written, and §10
+for the current verdict.
+
+---
+
+## 0 · Revision — the records are now connected to the cards
+
+*Added after the clinical owner reported seeing no paediatric doses at all.
+That report was correct and this section is the correction.*
+
+Everything below §1 describes the pre-merge safety audit and still stands.
+What it did **not** cover, because it was not a defect anyone had named, is
+that the 42 evidence-verified records had never been wired to a drug card.
+`engine.html` loaded `pediatric-engine.js` — which holds no dose for any drug
+at any age, on purpose — and nothing else, so every paediatric card fell
+through to the legacy formulary and printed one flat sentence. The engine and
+the validation layer were delivered; the application was not.
+
+That is fixed. The bridge is `pediatric-resolve.js`; the whole design, the
+coverage by age group, the eight documented gaps and the 24 drugs with no
+record at all are in **`docs/PEDIATRIC_INTEGRATION.md`**. The clinical
+decisions it surfaced are in **`docs/PEDIATRIC_APPROVAL_REQUEST.md`**.
+Screenshots of all seven paediatric age groups, in both the private preview
+and production, are in **`docs/pediatric-screenshots/`**.
+
+Three things from this revision belong in a safety report:
+
+1. **A rocuronium eligibility gate was withholding the only reviewed
+   paediatric intubating dose from every child up to seventeen.** `termOnly`
+   was asked unconditionally, so it demanded a gestational age at birth that
+   the patient form does not collect. It now runs only while the patient is a
+   neonate, which is the band its own licence draws the distinction in.
+   *No dose, bound or source changed.*
+2. **Catalogue order was deciding between overlapping records.** At exactly
+   twelve months a child was being handed **2 mg/kg** of suxamethonium rather
+   than the older-child **1 mg/kg**, because the infant record is written
+   first in the file. The application now withholds and names the conflict
+   instead of choosing. Four such overlaps exist; all four are listed for
+   your decision and all four resolve themselves once you publish one record
+   of each pair.
+3. **`induction.js` and the drug reference were still multiplying by the
+   typed weight, not the validated one.** The audit routed the emergency
+   surfaces through `patientValidity()` but left these two reading
+   `anthropometrics.weight` directly. Both now read `weightUsable`, and the
+   integration suite asserts that a 500 kg eight-year-old produces no
+   paediatric arithmetic.
+
+A new suite, `tools/pediatric-integration.test.js`, carries **179
+assertions**, and three mutation probes confirm it fails when the code is
+wrong. The §4 test table below is superseded by §8 of
+`docs/PEDIATRIC_INTEGRATION.md`.
 
 ---
 
@@ -362,13 +411,24 @@ Full detail in **`docs/PEDIATRIC_APPROVAL_REQUEST.md`**.
 | **Actionable** | **0** |
 | TCI models | 7 — **0 verified, 0 usable for any patient** |
 
-Three independent barriers, all in force: `isActionable()` requires
-`published`; **no production page loads the record store** (only
-`docs/pediatric-review.html` does — `engine.html` loads only
-`pediatric-engine.js`); and `pediatric-engine.js` **contains no dose for any
-drug at any age**, asserted structurally by its own suite.
+*Revised — see §0.* `engine.html` now **does** load the record store, because
+that is what makes the application work. The barrier that mattered was never
+"the data is unreachable": it is that `isActionable()` requires `published`,
+and publishing requires your signature. In force now:
 
-### ⛔ THE MERGE BLOCKER
+- `isActionable()` returns true only for `published`; zero records are;
+- the draft preview is gated on the **hostname** — localhost, 127.0.0.1,
+  ::1, 0.0.0.0 and file: only, matched exactly, never by suffix — and the
+  suite asserts it is refused on five public hostnames *with the opt-in flag
+  set*;
+- every drafted number carries `DRAFT · NOT APPROVED` in text, in the
+  accessible name and in an attribute, under a banner raised by the same
+  predicate that releases the doses;
+- a reviewed dose from the legacy formulary is never displaced by a draft;
+- `pediatric-engine.js` still **contains no dose for any drug at any age**,
+  asserted structurally by its own suite.
+
+### ⛔ THE MERGE BLOCKER — now mitigated, not closed
 
 **`docs/pediatric-review.html` would be reachable at a public URL after
 merge.** The site deploys from the repository root with no build step and no
@@ -380,11 +440,25 @@ than renders. This is the first page under it that *renders* — and it renders
 It is unlinked, it carries `noindex, nofollow`, and this branch adds
 `Disallow: /docs/` to `robots.txt`. **None of that is access control.**
 
-I have not changed the deployment: excluding a directory from your publish
-target is your call, not something to do quietly inside a clinical audit.
-Options are in the approval request. **This is the only item in the audit
-where unapproved clinical content could become publicly readable, and it is
-why the verdict is NOT READY.**
+**This revision adds a rule that refuses the request.** `netlify.toml` now
+returns a forced 404 for `/docs/*` and sets `X-Robots-Tag: noindex, nofollow,
+noarchive` and `Cache-Control: no-store` on anything served from under it. It
+carries no `[build]` section, so the publish directory and build command stay
+as your site has them and merging it changes nothing about how the
+application is built or served. It also covers `docs/pediatric-screenshots/`.
+
+**Two things you must confirm, because I cannot:** that the site is served by
+Netlify — I inferred it, and the repository has never carried a deploy config
+of any kind, so if the host is something else the file is inert — and whether
+a 404 at the edge is sufficient, or whether `docs/` should be excluded from
+the publish directory outright. The exclusion is stronger and only you can
+set it.
+
+Separately: **`pediatric-catalog.js` is now served publicly**, because the
+application loads it. The records are inert — nothing renders them without
+your approval — but their text is readable by anyone who fetches the file.
+That is unavoidable for a static application that ships the data it uses, and
+you should know it rather than discover it.
 
 ### Decisions that need a clinician
 
@@ -467,9 +541,28 @@ probe confirming the check fires.
 
 ## 10 · Verdict
 
-**NOT READY TO MERGE** — on §7's deployment decision alone.
+**DO NOT MERGE** — by your instruction, until you have reviewed the clinical
+records and verified the implementation yourself. Nothing here is a reason to
+merge; it is a statement of what is and is not ready.
 
-Every engineering item in the brief is complete:
+**The engineering is complete and tested.** The application now does what was
+asked: paediatric records reach the drug cards, age-specific and
+weight-specific doses are calculated and displayed, production shows nothing
+unapproved, the draft preview cannot be reached from a public host, every
+drafted dose is marked, the adult board is untouched, and the design is
+unchanged.
+
+**Three things need your decision before this is safe to release:**
+
+1. **The deployment question** (§7). `netlify.toml` now 404s `/docs/*`, but I
+   inferred the host and only you can confirm it, or exclude the folder from
+   the publish target outright.
+2. **The clinical records themselves.** 42 records, 0 approved. Nothing
+   renders until you sign. `docs/PEDIATRIC_APPROVAL_REQUEST.md`.
+3. **Four band overlaps and three inclusive-bound questions** (approval
+   request §3d), the sharpest being where the suxamethonium infant dose stops.
+
+Every engineering item in the original audit brief is complete:
 
 - the reported validation inconsistency is fixed at its architectural root,
   with one source of truth consulted by every patient-dependent surface

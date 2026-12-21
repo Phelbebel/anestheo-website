@@ -2479,12 +2479,32 @@ async function openEngine(b, viewport) {
       t('paediatric: propofol shows its REVIEWED PAEDIATRIC record',
         r.prop && !r.prop.coverage && /2\.5–3\.5\s*mg\/kg TBW/.test(r.prop.rule) &&
         /38–53/.test(r.prop.amount), r.prop);
+      /* ── THE COVERAGE STRING IS NO LONGER ONE STRING ──────────────────
+         These two assertions used to require the exact words "Pediatric
+         dose not reviewed", which was the single sentence clinical-index.js
+         had for every pediatric withholding. The pediatric record store now
+         answers instead and says WHICH reason applies — the source excludes
+         neonates, the patient is below the reviewed age range, the record is
+         evidence-verified and awaiting approval, two reviewed bands overlap.
+         Pinning the literal text would now assert that the application must
+         keep saying less than it knows.
+
+         WHAT THE ASSERTION PROTECTS IS UNCHANGED AND IS NOW STRICTER: the
+         tile keeps its place, its class colour and its badge; the dose and
+         the amount are gone; the row cannot be added to a plan; and the
+         coverage line carries NO DIGITS, so no figure can leak through the
+         withheld path in any wording. */
+      const noNumber = c => !!c && !!c.coverage.trim() && !/\d/.test(c.coverage);
       t('paediatric: ketamine keeps its tile and loses its number',
-        r.ket && r.ket.name === 'Ketamine' && r.ket.coverage === 'Pediatric dose not reviewed' &&
-        r.ket.amount === '' && r.ket.add === false, r.ket);
+        r.ket && r.ket.name === 'Ketamine' && noNumber(r.ket) &&
+        r.ket.rule === '' && r.ket.amount === '' && r.ket.add === false, r.ket);
+      t('...and the coverage line says WHICH reason, not a generic one',
+        r.ket && r.ket.coverage !== 'Pediatric dose not reviewed' &&
+        r.ket.coverage.length > 12, r.ket && r.ket.coverage);
       t('...with its class colour and badge intact', !!r.ket.colour && r.ket.badge, r.ket.colour);
       t('paediatric: suxamethonium likewise — no boundary in the label, so no number',
-        r.sux && r.sux.coverage === 'Pediatric dose not reviewed' && r.sux.add === false);
+        noNumber(r.sux) && r.sux.rule === '' && r.sux.amount === '' && r.sux.add === false,
+        r.sux);
       t('paediatric: remifentanil likewise', r.remi && !!r.remi.coverage);
       t('...and no withheld row collapses or stretches the table',
         Math.min(...r.heights) >= 30 && Math.max(...r.heights) <= 90,

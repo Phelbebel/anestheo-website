@@ -1405,8 +1405,18 @@ rec({
   indication:'Sedation of a non-intubated patient before and during a non-invasive ' +
              'procedure',
   route:'IV infusion',
-  eligibility:{ neonates:'excluded', minAge:mo(1), maxAge:y(2),
-    note:'From 1 month to under 2 years, per the US label.' },
+  /* THE UPPER BOUND IS EXCLUSIVE, AND IT WAS NOT. This record's own note
+     said "to under 2 years" while its bound was written inclusive, so a
+     patient aged exactly 2 matched BOTH this record and the 2-to-under-18
+     one. Catalogue order decided, and it decided wrongly: a two-year-old was
+     offered this band's 1.5 micrograms/kg loading dose when the US label
+     gives 2 micrograms/kg from 2 years. The bound is now what the note and
+     the label already said. No dose, source or other bound is changed, and
+     the correction only ever NARROWS this record. */
+  eligibility:{ neonates:'excluded', minAge:mo(1),
+    maxAge:{ value:2, unit:'years', inclusive:false },
+    note:'From 1 month to under 2 years, per the US label. The upper bound is ' +
+         'exclusive so it does not overlap the 2-years-and-over record.' },
   dose:{ value:1.5, unit:'mcg/kg', basis:'per-kg',
          note:'Loading infusion. Consider a reduction if clinically indicated.' },
   cumulative:null, maxSingle:null,
