@@ -1,0 +1,14 @@
+MODEL: paedfusor
+DRUG: propofol
+PMID: 15941735
+URL: https://pubmed.ncbi.nlm.nih.gov/15941735/
+DOI: 10.1093/bja/aei567
+CITATION: PubMed PMID 15941735: Absalom A, Kenny G. 'Paedfusor' pharmacokinetic data set. British journal of anaesthesia 2005;95(1):110.
+RETRIEVED: 2026-12-21
+WHY THIS PAPER: The published parameter set itself.
+
+==== ABSTRACT (PubMed, verbatim) ====
+[PubMed holds no abstract for this record. The population must be read from the full text.]
+
+==== COHORT PHRASES FOUND IN THE ABSTRACT ====
+[The abstract states no age or weight range. The validated population cannot be taken from it.]

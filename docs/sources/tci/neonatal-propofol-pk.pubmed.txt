@@ -1,0 +1,26 @@
+MODEL: neonatal-propofol-pk
+DRUG: propofol
+PMID: 17965417
+URL: https://pubmed.ncbi.nlm.nih.gov/17965417/
+DOI: 10.1093/bja/aem294
+CITATION: PubMed PMID 17965417: Allegaert K, Peeters MY, Verbesselt R, Tibboel D, Naulaers G, de Hoon JN et al.. Inter-individual variability in propofol pharmacokinetics in preterm and term neonates. British journal of anaesthesia 2007;99(6):864-70.
+RETRIEVED: 2026-12-21
+WHY THIS PAPER: Propofol kinetics in preterm and term neonates, which is the evidence behind leaving the neonatal gap open.
+
+==== ABSTRACT (PubMed, verbatim) ====
+BACKGROUND: To document covariates which contribute to inter-individual variability in propofol pharmacokinetics in preterm and term neonates.
+
+METHODS: Population pharmacokinetics were estimated (non-linear mixed effect modelling) based on the arterial blood samples collected in (pre)term neonates after i.v. bolus administration of propofol (3 mg kg(-1), 10 s). Covariate analysis included postmenstrual age (PMA), postnatal age (PNA), gestational age, weight, and serum creatinine.
+
+RESULTS: Two hundred and thirty-five arterial concentration-time points were collected in 25 neonates. Median weight was 2930 (range 680-4030) g, PMA 38 (27-43) weeks, and PNA 8 (1-25) days. In a three-compartment model, PMA was the most predictive covariate for clearance (P<0.001) when parameterized as [CL(std).(PMA/38)(11.5)]. Standardized propofol clearance (CL(std)) at 38 weeks PMA was 0.029 litre min(-1). The addition of a fixed value in neonates with a PNA of >/=10 days further improved the model (P<0.001) and resulted in the equation [CL(std).(PMA/38)(11.5) +0.03] for neonates >/=10 days. Values for central volume (1.32 litre), peripheral volume 1 (15.4 litre), and peripheral volume 2 (1.29 litre) were not significantly influenced by any of the covariates (P>0.001).
+
+CONCLUSIONS: PMA and PNA contribute to the inter-individual variability of propofol clearance with very fast maturation of clearance in neonatal life. This implicates that preterm neonates and neonates in the first week of postnatal life are at an increased risk for accumulation during either intermittent bolus or continuous administration of propofol.
+
+==== COHORT PHRASES FOUND IN THE ABSTRACT ====
+- postmenstrual age (PMA), postnatal age (PNA), gestational age, weight, and se
+- neonates
+- neonates after i
+- neonates with a PNA of >/=10 days further improved the mod
+- neonates >/=10 days
+- neonatal life
+- neonates and neonates in the first week of postnatal life

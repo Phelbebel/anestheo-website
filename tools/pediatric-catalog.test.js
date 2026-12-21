@@ -637,6 +637,179 @@ section('8  The approval ledger');
   eq(R.coverage().actionable, 0, 'the catalogue is still entirely unpublished');
 })();
 
+/* ─── 9 · THE TIVA AND TCI REVIEW ────────────────────────────────────── */
+section('9  TIVA and TCI review');
+
+require(path.join(ROOT, 'pediatric-tci.js'));
+
+(function(){
+  const T = R.TCI_RECORDS;
+  ok(Array.isArray(T) && T.length >= 10, 'the TCI catalogue loads',
+     T ? T.length + ' records' : 'none');
+
+  /* THE INVARIANT THE BRIEF ASKED FOR IN WORDS. Not one target
+     concentration, for any model, at any age. Checked structurally against
+     the file's own text, so a number cannot be added in a field the schema
+     does not know about. */
+  const tciSrc = fs.readFileSync(path.join(ROOT, 'pediatric-tci.js'), 'utf8');
+  /* Two things make a target concentration: a field that holds one, or a
+     concentration written near the words that make it a target. Bare
+     concentrations are NOT flagged, because the file legitimately discusses
+     dilutions - the remifentanil record's whole point is that the pediatric
+     bag is 20 to 25 micrograms/ml against 50 for adults, which is a
+     statement about what is hanging, not about what to aim for. */
+  const flat = tciSrc.replace(/\s*\+\s*\n\s*'/g, '').replace(/\s+/g, ' ');
+  const field = /\b(target|targetRange|targetCe|targetConc\w*|ce50|cet|ceTarget)\s*:/i;
+  const nearby =
+    /(target|effect[- ]site concentration|plasma concentration of|aim for|titrat\w+ to)[^.]{0,80}\d+(\.\d+)?\s*(mcg|ng|micrograms?)\s*\/\s*m[lL]\b|\d+(\.\d+)?\s*(mcg|ng|micrograms?)\s*\/\s*m[lL]\b[^.]{0,40}\btarget/i;
+  ok(!field.test(flat), 'pediatric-tci.js has no target concentration field',
+     (flat.match(field) || [''])[0]);
+  ok(!nearby.test(flat), 'pediatric-tci.js names no concentration as a target',
+     (flat.match(nearby) || [''])[0]);
+  T.forEach(function(r){
+    ok(r.target == null && r.targetRange == null,
+       r.id + ' carries no target concentration');
+  });
+
+  /* Nothing is approved and nothing is usable. */
+  T.forEach(function(r){
+    eq(r.status, R.STATUS.VERIFIED, r.id + ' is evidence verified, no further');
+    ok(r.approval == null, r.id + ' carries no approval');
+    ok(R.isActionable(r) === false, r.id + ' is not actionable');
+  });
+
+  /* Every model names its own validated population, its pump limitations,
+     and what it would take to settle it. A record that says a model is
+     unusable without saying what is missing is not reviewable. */
+  T.forEach(function(r){
+    ok(!!r.validatedPopulation && r.validatedPopulation.length > 40,
+       r.id + ' states the population it was validated in');
+    ok(!!r.verdict, r.id + ' states a verdict');
+    ok(!!r.pumpLimitations, r.id + ' states its pump limitations');
+    ok(!!r.needed, r.id + ' says what would settle it');
+    ok(Array.isArray(r.warnings) && r.warnings.length > 0,
+       r.id + ' carries at least one warning');
+    ok(['validated', 'outside-validation', 'unverified'].indexOf(r.pediatricUse) >= 0,
+       r.id + ' classifies its pediatric use', r.pediatricUse);
+  });
+
+  /* The six models the brief named are each evaluated individually. */
+  ['marsh', 'schnider', 'kataria', 'paedfusor', 'minto'].forEach(function(n){
+    ok(T.some(function(r){ return r.id === 'tci.' + n; }),
+       n + ' is evaluated as its own record');
+  });
+  ok(T.filter(function(r){ return /eleveld/.test(r.id); }).length === 2,
+     'Eleveld is evaluated separately for propofol and for remifentanil');
+
+  /* An adult-derived model must not be classified as validated in children.
+     This is the assertion that would have caught the original table, which
+     called Schnider a model "from 16 years". */
+  ['tci.schnider', 'tci.minto'].forEach(function(id){
+    const r = T.filter(function(x){ return x.id === id; })[0];
+    eq(r.pediatricUse, 'outside-validation',
+       id + ' is marked as outside its validated population for children');
+    ok(r.ageFromYears == null && r.ageFromDays == null && r.ageFromPMAWeeks == null,
+       id + ' claims no pediatric lower bound');
+  });
+
+  /* A manual infusion record must point at the drug records that hold the
+     numbers, and those records must exist. The first draft of this file
+     named six record ids that did not exist, which would have left the TIVA
+     panel linking to nothing. */
+  const ids = {};
+  R.RECORDS.forEach(function(r){ ids[r.id] = true; });
+  let refs = 0;
+  T.filter(function(r){ return r.kind === 'manual-infusion'; }).forEach(function(r){
+    ok(Array.isArray(r.usesRecords) && r.usesRecords.length > 0,
+       r.id + ' names the dose records it uses');
+    ok(r.evidence === null && !!r.evidenceNote,
+       r.id + ' restates no dose of its own');
+    (r.usesRecords || []).forEach(function(x){
+      refs++;
+      ok(ids[x] === true, r.id + ' references an existing record: ' + x);
+    });
+  });
+  ok(refs >= 10, 'the manual infusion records reference the catalogue',
+     refs + ' references');
+
+  /* Citations into the retrieved abstracts are verbatim, the same rule the
+     drug excerpts follow. */
+  let tciChecked = 0;
+  T.forEach(function(r){
+    [r.evidence, r.corroboration].forEach(function(e){
+      if (!e) return;
+      ok(!!e.pmid && e.url.indexOf(e.pmid) >= 0,
+         r.id + ': the url contains the PMID it cites');
+      const b = body(e.file);
+      if (!ok(b !== null, r.id + ': ' + e.file + ' exists on disk')) return;
+      e.excerpt.split(/\s*\.\.\.\s*/).forEach(function(frag){
+        const f = norm(frag);
+        if (f.length < 25) return;
+        tciChecked++;
+        ok(b.indexOf(f) >= 0, r.id + ': excerpt appears in ' +
+           e.file.split('/').pop(), f.slice(0, 110));
+      });
+    });
+  });
+  ok(tciChecked >= 10, 'enough TCI excerpt fragments were checked',
+     'checked ' + tciChecked);
+
+  /* Gaps, including the one that matters most: no target concentrations. */
+  ok(Array.isArray(R.TCI_GAPS) && R.TCI_GAPS.length >= 3, 'TCI gaps are recorded');
+  ok(R.TCI_GAPS.some(function(g){ return /target concentration/i.test(g.topic); }),
+     'the absence of target concentrations is recorded as a gap');
+
+  /* The engine still offers no model to anybody, which is the live
+     behaviour the records have not changed. */
+  const PE = global.PediatricEngine;
+  const infant = { age:{ value:2, unit:'mo' }, weightKg:3, heightCm:58, sex:'m' };
+  const teen = { age:{ value:16, unit:'y' }, weightKg:60, heightCm:170, sex:'f' };
+  [infant, teen].forEach(function(p){
+    PE.TCI_MODELS.forEach(function(m){
+      ok(PE.tciEligibility(m.id, p).usable === false,
+         m.id + ' is offered to nobody while it is unverified');
+    });
+  });
+  /* A model record goes through the SAME ledger as a dose record, and its
+     fingerprint must cover what is material to a model. Fingerprinting it
+     against the dose fields would hash fifteen nulls and let a verdict be
+     rewritten under a standing approval. */
+  (function(){
+    const m = T.filter(function(x){ return x.id === 'tci.kataria'; })[0];
+    const fp = R.fingerprint(m);
+    const today = '2026-12-21';
+    let res = R.applyDecision({ id:'tci.kataria', decision:'approve',
+                                by:'Dr X', date:today, fingerprint:'deadbeef' });
+    ok(res.applied === false, 'a model approval with a wrong fingerprint is refused');
+
+    const keep = m.verdict;
+    m.verdict = 'NOW OFFERED TO EVERYONE.';
+    ok(R.fingerprint(m) !== fp, 'changing a model verdict changes its fingerprint');
+    m.verdict = keep;
+    const kp = m.validatedPopulation;
+    m.validatedPopulation = 'children of any age';
+    ok(R.fingerprint(m) !== fp,
+       'changing a model validated population changes its fingerprint');
+    m.validatedPopulation = kp;
+    eq(R.fingerprint(m), fp, 'restoring both restores the fingerprint');
+
+    res = R.applyDecision({ id:'tci.kataria', decision:'approve', by:'Dr X',
+                            date:today, fingerprint:fp });
+    ok(res.applied === true, 'a model can be approved through the same ledger',
+       res.why);
+    ok(R.isActionable(m) === false,
+       'an approved model is still not actionable until it is published');
+    /* Put it back: the shipped catalogue is unapproved. */
+    m.status = R.STATUS.VERIFIED; m.approval = null;
+    ok(T.every(function(r){ return r.approval == null; }),
+       'the TIVA catalogue is left unapproved');
+  })();
+
+  console.log('     ' + T.length + ' TIVA and TCI records, ' + tciChecked +
+              ' abstract fragments verified, 0 target concentrations, ' +
+              '0 models offered');
+})();
+
 /* ─── RESULT ─────────────────────────────────────────────────────────── */
 console.log('\n' + '-'.repeat(68));
 if (fail){

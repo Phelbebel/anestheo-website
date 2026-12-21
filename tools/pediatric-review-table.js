@@ -24,6 +24,7 @@ global.window = global;
 require(path.join(ROOT, 'pediatric-engine.js'));
 require(path.join(ROOT, 'pediatric-records.js'));
 require(path.join(ROOT, 'pediatric-catalog.js'));
+require(path.join(ROOT, 'pediatric-tci.js'));
 require(path.join(ROOT, 'pediatric-approvals.js'));
 
 const R = global.PediatricRecords;
@@ -245,6 +246,83 @@ function markdown(){
       out.push('');
     });
   });
+
+  /* ── THE SEPARATE TIVA AND TCI REVIEW ─────────────────────────────────
+     Kept apart from the dose records because the question is a different
+     one. A dose record asks "is this number right for this child"; a model
+     record asks "was this model ever built on a child at all". */
+  out.push('## Pediatric TIVA and TCI review');
+  out.push('');
+  out.push('**No target concentration appears anywhere in this application,');
+  out.push('for any model, at any age.** A target is the number that decides how');
+  out.push('much drug a child receives under TCI, and no retrieved source states a');
+  out.push('pediatric target this application has verified. An unverified target');
+  out.push('would read on screen as a recommendation, so there is none. The tests');
+  out.push('assert the file contains no such number.');
+  out.push('');
+  out.push('Every model below is offered to nobody today. The table is the');
+  out.push('evidence for deciding which, if any, should be.');
+  out.push('');
+  out.push('| Model | Drug | Validated population | Pediatric use | Offered today |');
+  out.push('| --- | --- | --- | --- | --- |');
+  (R.TCI_RECORDS || []).filter(function(r){ return r.kind === 'tci-model'; })
+    .forEach(function(r){
+      out.push('| **' + r.label + '** | ' + r.drug + ' | ' +
+               r.validatedPopulation.replace(/\|/g, '\\|') + ' | ' +
+               r.pediatricUse + ' | no |');
+    });
+  out.push('');
+  (R.TCI_RECORDS || []).forEach(function(r){
+    out.push('### `' + r.id + '` — ' + r.label);
+    out.push('');
+    out.push('| Field | Value |');
+    out.push('| --- | --- |');
+    const rows = [
+      ['Kind', r.kind === 'tci-model' ? 'Pharmacokinetic model'
+                                      : 'Manual (non-TCI) infusion'],
+      ['Drug', r.drug],
+      ['Validated population', r.validatedPopulation],
+      ['Pediatric use', r.pediatricUse],
+      ['Verdict', r.verdict],
+      ['Targeting methods', (r.targeting || []).join(', ') || 'not applicable'],
+      ['Required covariates', (r.requires || []).join(', ') || 'not applicable'],
+      ['Dose records used', (r.usesRecords || []).map(function(x){
+        return '`' + x + '`'; }).join(', ') || 'not applicable'],
+      ['Pump implementation limits', r.pumpLimitations],
+      ['Clinical warnings', (r.warnings || []).join('<br>· ')],
+      ['What would settle it', r.needed],
+      ['Target concentration', 'NONE. Not stated for any age.'],
+      ['Evidence', r.evidence ? r.evidence.source : (r.evidenceNote || 'none')],
+      ['Source link', r.evidence ? r.evidence.url : 'see the dose records'],
+      ['Supporting excerpt', r.evidence ? r.evidence.excerpt : 'see the dose records'],
+      ['Corroborating source', r.corroboration
+          ? r.corroboration.source + ' — ' + r.corroboration.url : 'none'],
+      ['Corroborating excerpt', r.corroboration ? r.corroboration.excerpt : 'none'],
+      ['Evidence verification', R.STATUS_LABEL[r.status] || r.status],
+      ['Clinical approval status', clinicalStatus(r)],
+      ['Record id', r.id],
+      ['Fingerprint', R.fingerprint(r)]
+    ];
+    rows.forEach(function(f){
+      out.push('| **' + f[0] + '** | ' + String(f[1]).replace(/\|/g, '\\|') + ' |');
+    });
+    out.push('');
+    out.push('- [ ] approve  - [ ] reject  - [ ] correct');
+    out.push('');
+  });
+
+  out.push('### What is deliberately absent from the TIVA review');
+  out.push('');
+  (R.TCI_GAPS || []).forEach(function(g){
+    out.push('#### ' + g.topic);
+    out.push('');
+    out.push('- **Missing:** ' + g.whatIsMissing);
+    out.push('- **What the sources say:** ' + g.whatTheSourcesSay);
+    out.push('- **Why it matters:** ' + g.whyThisMatters);
+    out.push('- **Needed to close it:** ' + g.needed);
+    out.push('');
+  });
+
   return out.join('\n') + '\n';
 }
 
@@ -287,8 +365,12 @@ function applyReport(){
   rep.refused.forEach(function(x){
     lines.push('  REFUSED  ' + (x.id || '(no id)') + ': ' + x.why);
   });
-  const cov = R.coverage();
+  const tci = (R.TCI_RECORDS || []);
   lines.push('');
+  lines.push('TIVA and TCI: ' + tci.length + ' records, ' +
+             tci.filter(function(r){ return !!r.approval; }).length +
+             ' approved, 0 target concentrations.');
+  const cov = R.coverage();
   lines.push('Records: ' + cov.total +
              ', clinician approved: ' + (cov['clinician-approved'] || 0) +
              ', published: ' + (cov.published || 0) +

@@ -128,7 +128,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | midazolam.sedation.iv.6mo-5y |
-| **Fingerprint** | e9103b75 |
+| **Fingerprint** | b6a706dc |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -159,7 +159,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | midazolam.sedation.iv.6-12y |
-| **Fingerprint** | a41a3dab |
+| **Fingerprint** | 8065c2f9 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -190,7 +190,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | midazolam.sedation.iv.12-16y |
-| **Fingerprint** | 7c4a9705 |
+| **Fingerprint** | 4d6f567e |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -221,7 +221,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | midazolam.premed.im |
-| **Fingerprint** | c5718f4a |
+| **Fingerprint** | 2048ca1a |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -252,7 +252,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | midazolam.sedation.infusion.preterm |
-| **Fingerprint** | 58471136 |
+| **Fingerprint** | 3f1fd73d |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -283,7 +283,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | midazolam.sedation.infusion.term-to-6mo |
-| **Fingerprint** | 265b8272 |
+| **Fingerprint** | bd6a7cb9 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -314,7 +314,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | midazolam.sedation.infusion.over-6mo |
-| **Fingerprint** | 9527685d |
+| **Fingerprint** | f8973eae |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -345,7 +345,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | lidocaine.injection-pain.iv |
-| **Fingerprint** | 3357437e |
+| **Fingerprint** | 1f399905 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -376,7 +376,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | atropine.premed.iv |
-| **Fingerprint** | 7dc8887b |
+| **Fingerprint** | cc5c1cd9 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -407,7 +407,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | atropine.reversal.iv |
-| **Fingerprint** | 8f210c64 |
+| **Fingerprint** | 55b86913 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -438,7 +438,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | atropine.bradycardia.iv |
-| **Fingerprint** | 6b0fc483 |
+| **Fingerprint** | a25f4c54 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -469,7 +469,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | glycopyrrolate.premed |
-| **Fingerprint** | e36633d1 |
+| **Fingerprint** | a3b5de77 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -500,7 +500,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | glycopyrrolate.intraop |
-| **Fingerprint** | a20637b1 |
+| **Fingerprint** | 6fcc6145 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -531,7 +531,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | glycopyrrolate.reversal |
-| **Fingerprint** | ff495dbf |
+| **Fingerprint** | 953b9720 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -564,7 +564,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | fentanyl.intraop.2-11y |
-| **Fingerprint** | 0a24d6eb |
+| **Fingerprint** | 9ab3d39c |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -595,7 +595,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | fentanyl.intraop.12-17y |
-| **Fingerprint** | 7b1095f8 |
+| **Fingerprint** | 901c73bb |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -626,7 +626,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | remifentanil.maintenance.1-12y |
-| **Fingerprint** | 7ee663e3 |
+| **Fingerprint** | 62279527 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -657,7 +657,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | remifentanil.maintenance.birth-2mo |
-| **Fingerprint** | f73d6960 |
+| **Fingerprint** | eff19267 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -688,7 +688,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | alfentanil.induction.bolus |
-| **Fingerprint** | fabba722 |
+| **Fingerprint** | a1df4dad |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -719,7 +719,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | alfentanil.maintenance.infusion |
-| **Fingerprint** | cdd7b099 |
+| **Fingerprint** | 8759bb3a |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -752,7 +752,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | propofol.induction.1mo-3y |
-| **Fingerprint** | 5a533f04 |
+| **Fingerprint** | 9861a203 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -783,7 +783,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | propofol.induction.over-3y |
-| **Fingerprint** | 032be9de |
+| **Fingerprint** | 20aa4513 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -814,7 +814,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | propofol.maintenance.infusion |
-| **Fingerprint** | 6fd85203 |
+| **Fingerprint** | 85329227 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -845,7 +845,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | propofol.procedural-sedation |
-| **Fingerprint** | 627067a4 |
+| **Fingerprint** | b654e36b |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -876,7 +876,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | etomidate.induction.uk |
-| **Fingerprint** | c6dbf45f |
+| **Fingerprint** | fb5f1400 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -907,7 +907,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | etomidate.induction.us |
-| **Fingerprint** | 0cc90805 |
+| **Fingerprint** | 1ffb3496 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -938,7 +938,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | ketamine.induction.iv |
-| **Fingerprint** | da253a72 |
+| **Fingerprint** | 137caeae |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -969,7 +969,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | ketamine.induction.im |
-| **Fingerprint** | 3ae8d2d3 |
+| **Fingerprint** | 3899b31e |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1000,7 +1000,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | ketamine.maintenance.infusion |
-| **Fingerprint** | 0df198ff |
+| **Fingerprint** | aba942e0 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1031,7 +1031,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | dexmedetomidine.procedural.1mo-2y |
-| **Fingerprint** | da8e7ecc |
+| **Fingerprint** | aa38c002 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1062,7 +1062,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | dexmedetomidine.procedural.2-18y |
-| **Fingerprint** | c6a5066e |
+| **Fingerprint** | 57493fe0 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1095,7 +1095,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | rocuronium.intubation.routine |
-| **Fingerprint** | 8a90e8ee |
+| **Fingerprint** | 300465d5 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1126,7 +1126,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | rocuronium.maintenance.bolus |
-| **Fingerprint** | a08b7063 |
+| **Fingerprint** | 277f5874 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1157,7 +1157,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | rocuronium.maintenance.infusion |
-| **Fingerprint** | 383876cd |
+| **Fingerprint** | ece47a3e |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1188,7 +1188,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | atracurium.intubation |
-| **Fingerprint** | a5cb12bc |
+| **Fingerprint** | a1b5151f |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1219,7 +1219,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | atracurium.maintenance.infusion |
-| **Fingerprint** | db545276 |
+| **Fingerprint** | 37a95655 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1250,7 +1250,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | mivacurium.intubation.2-6mo |
-| **Fingerprint** | dc55fbf5 |
+| **Fingerprint** | f771db66 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1281,7 +1281,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | mivacurium.intubation.7mo-12y |
-| **Fingerprint** | 5a6c5981 |
+| **Fingerprint** | bd58c3e2 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1312,7 +1312,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | mivacurium.maintenance |
-| **Fingerprint** | d452af7a |
+| **Fingerprint** | 60462761 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1343,7 +1343,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | suxamethonium.intubation.iv.infant |
-| **Fingerprint** | e78dbe91 |
+| **Fingerprint** | 2c531511 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1374,7 +1374,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | suxamethonium.intubation.iv.child |
-| **Fingerprint** | c51e78ee |
+| **Fingerprint** | 3a6bd522 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1405,7 +1405,388 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | suxamethonium.intubation.im |
-| **Fingerprint** | 0d425d4a |
+| **Fingerprint** | dfabc2f4 |
 
 - [ ] approve  - [ ] reject  - [ ] correct
+
+## Pediatric TIVA and TCI review
+
+**No target concentration appears anywhere in this application,
+for any model, at any age.** A target is the number that decides how
+much drug a child receives under TCI, and no retrieved source states a
+pediatric target this application has verified. An unverified target
+would read on screen as a recommendation, so there is none. The tests
+assert the file contains no such number.
+
+Every model below is offered to nobody today. The table is the
+evidence for deciding which, if any, should be.
+
+| Model | Drug | Validated population | Pediatric use | Offered today |
+| --- | --- | --- | --- | --- |
+| **Marsh** | propofol | The paper the parameter set is named after derived it in 30 children, 20 then 10. The abstract gives no age range for them, so the lower and upper bounds of the derivation cohort are not known from the source this application holds. | unverified | no |
+| **Schnider** | propofol | Adults. The pharmacokinetic derivation studied 24 healthy volunteers aged 26 to 81 years; the companion pharmacodynamic paper evaluated healthy volunteers aged 25 to 81 years. No child was studied in either. | outside-validation | no |
+| **Kataria** | propofol | 53 healthy unpremedicated children aged 3 to 11 years. The paper states the age range explicitly. | validated | no |
+| **Paedfusor** | propofol | The parameter set itself was published as a one-page data set with no abstract, so the population is not stated in the source retrieved here. The prospective accuracy study of the same system studied 29 children aged 1 to 15 years undergoing cardiac surgery or cardiac catheterisation. | validated | no |
+| **Eleveld (propofol)** | propofol | 1033 individuals pooled from 30 published studies. The age range was from 27 weeks post-menstrual age to 88 years and the weight range was 0.68 to 160 kg. Predictive performance was measured separately in young children, children, adults, elderly and high-BMI individuals. | validated | no |
+| **Minto** | remifentanil | 65 healthy adults aged 20 to 85 years. No child was studied. | outside-validation | no |
+| **Eleveld (remifentanil)** | remifentanil | 131 individuals pooled from three published studies of adults and children. The age range was 5 days to 85 years, the weight range 2.5 to 106 kg and the height range 49 to 193 cm. | validated | no |
+
+### `tci.marsh` — Marsh
+
+| Field | Value |
+| --- | --- |
+| **Kind** | Pharmacokinetic model |
+| **Drug** | propofol |
+| **Validated population** | The paper the parameter set is named after derived it in 30 children, 20 then 10. The abstract gives no age range for them, so the lower and upper bounds of the derivation cohort are not known from the source this application holds. |
+| **Pediatric use** | unverified |
+| **Verdict** | NOT OFFERED. The name covers two different things. Marsh 1991 derived new constants in children because the adult model in the pump overpredicted in them; the Marsh set implemented in commercial pumps is the adult Diprifusor set. Until the reviewer says which of the two this application would be running, and the pump in use is identified, no age claim can be made either way. |
+| **Targeting methods** | plasma, effect-site |
+| **Required covariates** | weight |
+| **Dose records used** | not applicable |
+| **Pump implementation limits** | Weight is the only covariate, so two children of the same weight and very different ages receive the same predicted profile. Several pumps implement a modified Marsh with a different ke0, which changes effect-site targeting without changing the model name shown on screen. |
+| **Clinical warnings** | A model offered under a name whose parameter set is ambiguous is worse than no model: the screen gives no sign of which one is running. |
+| **What would settle it** | The full text of Marsh 1991 for the age range of the 30 children, and the make and software version of the pumps this practice uses, since the parameter set and the ke0 differ between them. |
+| **Target concentration** | NONE. Not stated for any age. |
+| **Evidence** | PubMed PMID 1859758: Marsh B, White M, Morton N, Kenny GN. Pharmacokinetic model driven infusion of propofol in children. British journal of anaesthesia 1991;67(1):41-8. |
+| **Source link** | https://pubmed.ncbi.nlm.nih.gov/1859758/ |
+| **Supporting excerpt** | A computer controlled infusion device for propofol was used to induce and maintain general anaesthesia in 20 children undergoing minor surgical procedures. The device was programmed with an adult pharmacokinetic model for propofol. During and after anaesthesia, blood samples were taken for measurement of propofol concentrations and it was found that the values obtained were systematically overpredicted by the delivery system algorithm. New pharmacokinetic microconstants were derived from our data which reflected more accurately the elimination and distribution of propofol in a prospective study involving another 10 children. |
+| **Corroborating source** | none |
+| **Corroborating excerpt** | none |
+| **Evidence verification** | Evidence verified |
+| **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
+| **Record id** | tci.marsh |
+| **Fingerprint** | ccd6311f |
+
+- [ ] approve  - [ ] reject  - [ ] correct
+
+### `tci.schnider` — Schnider
+
+| Field | Value |
+| --- | --- |
+| **Kind** | Pharmacokinetic model |
+| **Drug** | propofol |
+| **Validated population** | Adults. The pharmacokinetic derivation studied 24 healthy volunteers aged 26 to 81 years; the companion pharmacodynamic paper evaluated healthy volunteers aged 25 to 81 years. No child was studied in either. |
+| **Pediatric use** | outside-validation |
+| **Verdict** | NOT OFFERED TO ANY CHILD. The model was derived in adults only. This is not a gap in the evidence that further reading could close: there is no pediatric cohort in the derivation at all. |
+| **Targeting methods** | plasma, effect-site |
+| **Required covariates** | weight, height, age, sex |
+| **Dose records used** | not applicable |
+| **Pump implementation limits** | Lean body mass is computed by the James equation, which behaves erratically at the extremes of body habitus and can invert at high BMI. Height and sex are mandatory, so the model cannot run at all on a patient whose height is unrecorded. |
+| **Clinical warnings** | Age is a covariate of this model, which can make it appear to be age aware. It adjusts within the adult range it was built from; it does not extend to children. |
+| **What would settle it** | Nothing. The question is settled by the derivation cohort. |
+| **Target concentration** | NONE. Not stated for any age. |
+| **Evidence** | PubMed PMID 9605675: Schnider TW, Minto CF, Gambus PL, Andresen C, Goodale DB, Shafer SL et al.. The influence of method of administration and covariates on the pharmacokinetics of propofol in adult volunteers. Anesthesiology 1998;88(5):1170-82. |
+| **Source link** | https://pubmed.ncbi.nlm.nih.gov/9605675/ |
+| **Supporting excerpt** | Twenty-four healthy volunteers aged 26-81 yr were given a bolus dose of propofol, followed 1 h later by a 60-min infusion. |
+| **Corroborating source** | PubMed PMID 10360845: Schnider TW, Minto CF, Shafer SL, Gambus PL, Andresen C, Goodale DB et al.. The influence of age on propofol pharmacodynamics. Anesthesiology 1999;90(6):1502-16. — https://pubmed.ncbi.nlm.nih.gov/10360845/ |
+| **Corroborating excerpt** | The authors evaluated healthy volunteers aged 25-81 yr. |
+| **Evidence verification** | Evidence verified |
+| **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
+| **Record id** | tci.schnider |
+| **Fingerprint** | 7afb749b |
+
+- [ ] approve  - [ ] reject  - [ ] correct
+
+### `tci.kataria` — Kataria
+
+| Field | Value |
+| --- | --- |
+| **Kind** | Pharmacokinetic model |
+| **Drug** | propofol |
+| **Validated population** | 53 healthy unpremedicated children aged 3 to 11 years. The paper states the age range explicitly. |
+| **Pediatric use** | validated |
+| **Verdict** | A GENUINE PEDIATRIC MODEL, WITHIN ITS OWN RANGE. Offering it to a child of 3 to 11 years is supported by its derivation. Offering it below 3 years is not, and the 2-month-old this whole exercise began with is far outside it. Whether it is offered at all is the reviewer’s decision; the evidence supports the range and nothing beyond it. |
+| **Targeting methods** | plasma |
+| **Required covariates** | weight, age |
+| **Dose records used** | not applicable |
+| **Pump implementation limits** | Plasma targeting only. The paper reports no effect-site rate constant, so a pump offering effect-site targeting under this name is using a ke0 from somewhere else, which the screen will not say. |
+| **Clinical warnings** | The children studied were healthy and unpremedicated. The model says nothing about a child who is shocked, septic or has a cardiac shunt.<br>· Weight-proportional parameters mean a markedly underweight or overweight child is outside the body habitus the model was fitted on, even when the age is inside the range. |
+| **What would settle it** | A decision on whether this application offers plasma-target TCI at all, and on which pumps. The age range itself needs nothing further. |
+| **Target concentration** | NONE. Not stated for any age. |
+| **Evidence** | PubMed PMID 8291699: Kataria BK, Ved SA, Nicodemus HF, Hoy GR, Lea D, Dubois MY et al.. The pharmacokinetics of propofol in children using three different data analysis approaches. Anesthesiology 1994;80(1):104-22. |
+| **Source link** | https://pubmed.ncbi.nlm.nih.gov/8291699/ |
+| **Supporting excerpt** | We studied 53 healthy, unpremedicated children (28 boys and 25 girls) ranging from 3 to 11 yr of age. ... The pharmacokinetics of propofol in children are well described by a standard three-compartment pharmacokinetic model. Weight-adjusting the volumes and clearances significantly improved the accuracy of the pharmacokinetics. |
+| **Corroborating source** | none |
+| **Corroborating excerpt** | none |
+| **Evidence verification** | Evidence verified |
+| **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
+| **Record id** | tci.kataria |
+| **Fingerprint** | d1d41490 |
+
+- [ ] approve  - [ ] reject  - [ ] correct
+
+### `tci.paedfusor` — Paedfusor
+
+| Field | Value |
+| --- | --- |
+| **Kind** | Pharmacokinetic model |
+| **Drug** | propofol |
+| **Validated population** | The parameter set itself was published as a one-page data set with no abstract, so the population is not stated in the source retrieved here. The prospective accuracy study of the same system studied 29 children aged 1 to 15 years undergoing cardiac surgery or cardiac catheterisation. |
+| **Pediatric use** | validated |
+| **Verdict** | A GENUINE PEDIATRIC MODEL, AND THE ONLY ONE HERE VALIDATED PROSPECTIVELY IN CHILDREN. The published accuracy, a median performance error of 4.1% and a median absolute performance error of 9.7%, is within accepted limits and better than the adult Diprifusor. The bounds carried here are the validation cohort’s, 1 to 15 years, not the data set’s own, which the retrieved source does not state. |
+| **Targeting methods** | plasma |
+| **Required covariates** | weight, age |
+| **Dose records used** | not applicable |
+| **Pump implementation limits** | Implemented in the Graseby 3500 in the study. A pump that offers "Paedfusor" is not necessarily running the same data set or the same weight bounds, and some implementations refuse below a weight floor the screen does not explain. |
+| **Clinical warnings** | The validation cohort was children having cardiac surgery or cardiac catheterisation. That is a population with altered haemodynamics, which cuts both ways: it is a demanding test, and it is not a general surgical population.<br>· Nothing here supports use below 1 year, and nothing supports use in a neonate. |
+| **What would settle it** | The full text of the 2005 data set for the age and weight range the parameters themselves were fitted to, and the bounds the practice’s own pumps enforce. The lower bound matters: 1 year is a validation cohort minimum, not a demonstration that the model fails below it, and the two must not be confused. |
+| **Target concentration** | NONE. Not stated for any age. |
+| **Evidence** | PubMed PMID 14504151: Absalom A, Amutike D, Lal A, White M, Kenny GN. Accuracy of the 'Paedfusor' in children undergoing cardiac surgery or catheterization. British journal of anaesthesia 2003;91(4):507-13. |
+| **Source link** | https://pubmed.ncbi.nlm.nih.gov/14504151/ |
+| **Supporting excerpt** | A prototype paediatric propofol target-controlled infusion (TCI) system, the ‘Paedfusor’ has been developed. ... Twenty-nine children aged 1-15 yr were investigated. ... The predictive indices of median performance error (MDPE), and median absolute performance error (MDAPE) of the Paedfusor system were found to be 4.1% and 9.7%, respectively and the median value for wobble was 8.3%. These values are much better than those found with the adult ‘Diprifusor’ system. ... The Paedfusor performance was found to be within the accepted limits for use as a TCI system. |
+| **Corroborating source** | PubMed PMID 15941735: Absalom A, Kenny G. 'Paedfusor' pharmacokinetic data set. British journal of anaesthesia 2005;95(1):110. — https://pubmed.ncbi.nlm.nih.gov/15941735/ |
+| **Corroborating excerpt** | [PubMed holds no abstract for this record. The population must be read from the full text.] |
+| **Evidence verification** | Evidence verified |
+| **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
+| **Record id** | tci.paedfusor |
+| **Fingerprint** | c1cd06e1 |
+
+- [ ] approve  - [ ] reject  - [ ] correct
+
+### `tci.eleveld-propofol` — Eleveld (propofol)
+
+| Field | Value |
+| --- | --- |
+| **Kind** | Pharmacokinetic model |
+| **Drug** | propofol |
+| **Validated population** | 1033 individuals pooled from 30 published studies. The age range was from 27 weeks post-menstrual age to 88 years and the weight range was 0.68 to 160 kg. Predictive performance was measured separately in young children, children, adults, elderly and high-BMI individuals. |
+| **Pediatric use** | validated |
+| **Verdict** | THE ONLY MODEL HERE WHOSE DERIVATION REACHES THE PREMATURE NEONATE. Its range covers every patient this cockpit sees. That is a strong claim and it rests on pooled data rather than on a prospective pediatric validation, so it is the model most worth the reviewer’s attention and not one to adopt on the strength of its range alone. |
+| **Targeting methods** | plasma, effect-site |
+| **Required covariates** | weight, height, age, sex |
+| **Dose records used** | not applicable |
+| **Pump implementation limits** | Needs height and sex as well as weight and age, and post-menstrual age for the youngest patients, which the cockpit does not currently collect for every patient. Not implemented on every pump, and an installed base of older pumps will not offer it at all. |
+| **Clinical warnings** | A wide derivation range is not the same as validation at every point inside it. The 27-week figure is the youngest individual in a pooled data set, not a demonstration of accuracy at 27 weeks.<br>· Running it without post-menstrual age in a neonate silently substitutes a default, which is exactly the kind of unannounced assumption the rest of this work exists to prevent. |
+| **What would settle it** | A decision on whether post-menstrual age becomes a collected field, since without it the model cannot be run correctly in a neonate, and a list of the pumps in use that implement it. |
+| **Target concentration** | NONE. Not stated for any age. |
+| **Evidence** | PubMed PMID 29661412: Eleveld DJ, Colin P, Absalom AR, Struys MMRF. Pharmacokinetic-pharmacodynamic model for propofol for broad application in anaesthesia and sedation. British journal of anaesthesia 2018;120(5):942-959. |
+| **Source link** | https://pubmed.ncbi.nlm.nih.gov/29661412/ |
+| **Supporting excerpt** | Propofol PK data were obtained from 30 previously published studies, five of which also contained BIS observations. ... Overall, 15 433 propofol concentration and 28 639 BIS observations from 1033 individuals (672 males and 361 females) were analysed. The age range was from 27 weeks PMA to 88 yr, and the weight range was 0.68-160 kg. The final model uses age, PMA, weight, height, sex, and presence/absence of concomitant anaesthetic drugs as covariates. |
+| **Corroborating source** | none |
+| **Corroborating excerpt** | none |
+| **Evidence verification** | Evidence verified |
+| **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
+| **Record id** | tci.eleveld-propofol |
+| **Fingerprint** | 6eb7897a |
+
+- [ ] approve  - [ ] reject  - [ ] correct
+
+### `tci.minto` — Minto
+
+| Field | Value |
+| --- | --- |
+| **Kind** | Pharmacokinetic model |
+| **Drug** | remifentanil |
+| **Validated population** | 65 healthy adults aged 20 to 85 years. No child was studied. |
+| **Pediatric use** | outside-validation |
+| **Verdict** | NOT OFFERED TO ANY CHILD. An adult derivation, and the UK remifentanil SmPC separately states that target-controlled infusion is not recommended in children. Two independent reasons, pointing the same way. |
+| **Targeting methods** | plasma, effect-site |
+| **Required covariates** | weight, height, age, sex |
+| **Dose records used** | not applicable |
+| **Pump implementation limits** | Lean body mass by the James equation, with the same failure at extremes of habitus as Schnider. Height and sex are mandatory. |
+| **Clinical warnings** | Age and sex covariates can make this model look as though it adapts to a child. It adapts within the adult range it was built from. |
+| **What would settle it** | Nothing. The question is settled by the derivation cohort. |
+| **Target concentration** | NONE. Not stated for any age. |
+| **Evidence** | PubMed PMID 9009935: Minto CF, Schnider TW, Egan TD, Youngs E, Lemmens HJ, Gambus PL et al.. Influence of age and gender on the pharmacokinetics and pharmacodynamics of remifentanil. I. Model development. Anesthesiology 1997;86(1):10-23. |
+| **Source link** | https://pubmed.ncbi.nlm.nih.gov/9009935/ |
+| **Supporting excerpt** | Sixty-five healthy adults (38 men and 27 women) ages 20 to 85 y received remifentanil by constant-rate infusion |
+| **Corroborating source** | none |
+| **Corroborating excerpt** | none |
+| **Evidence verification** | Evidence verified |
+| **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
+| **Record id** | tci.minto |
+| **Fingerprint** | 3dc7ce43 |
+
+- [ ] approve  - [ ] reject  - [ ] correct
+
+### `tci.eleveld-remifentanil` — Eleveld (remifentanil)
+
+| Field | Value |
+| --- | --- |
+| **Kind** | Pharmacokinetic model |
+| **Drug** | remifentanil |
+| **Validated population** | 131 individuals pooled from three published studies of adults and children. The age range was 5 days to 85 years, the weight range 2.5 to 106 kg and the height range 49 to 193 cm. |
+| **Pediatric use** | validated |
+| **Verdict** | THE ONLY REMIFENTANIL MODEL HERE WITH CHILDREN IN IT, AND THE DERIVATION REACHES THE NEONATE. 131 individuals is a small pooled set for a range that wide, and the pharmacodynamic data came from adults only, so the concentration-effect half of the model is not pediatric at all. That distinction belongs in front of the reviewer. |
+| **Targeting methods** | plasma, effect-site |
+| **Required covariates** | weight, height, age, sex |
+| **Dose records used** | not applicable |
+| **Pump implementation limits** | Not implemented on every pump. Where it is absent the alternative offered is Minto, which is adult only, so a pump that lacks this model has no pediatric remifentanil TCI rather than a lesser one. |
+| **Clinical warnings** | Pharmacodynamic data came from adults only: the model predicts a concentration in a child, and predicts its effect from adults.<br>· The UK SmPC states that target-controlled infusion of remifentanil is not recommended in children, which is a regulatory position this evidence does not override. |
+| **What would settle it** | A decision on whether remifentanil TCI is offered to children at all, given that the UK label says it is not recommended in them, and the full text for how many of the 131 individuals were children and how young. |
+| **Target concentration** | NONE. Not stated for any age. |
+| **Evidence** | PubMed PMID 28509794: Eleveld DJ, Proost JH, Vereecke H, Absalom AR, Olofsen E, Vuyk J et al.. An Allometric Model of Remifentanil Pharmacokinetics and Pharmacodynamics. Anesthesiology 2017;126(6):1005-1018. |
+| **Source link** | https://pubmed.ncbi.nlm.nih.gov/28509794/ |
+| **Supporting excerpt** | Remifentanil pharmacokinetic data were obtained from three previously published studies of adults and children, one of which also contained pharmacodynamic data from adults. ... Overall, 2,634 remifentanil arterial concentration and 3,989 spectral-edge frequency observations from 131 individuals (55 male, 76 female) were analyzed. Age range was 5 days to 85 yr, weight range was 2.5 to 106 kg, and height range was 49 to 193 cm. |
+| **Corroborating source** | none |
+| **Corroborating excerpt** | none |
+| **Evidence verification** | Evidence verified |
+| **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
+| **Record id** | tci.eleveld-remifentanil |
+| **Fingerprint** | 83b99ac7 |
+
+- [ ] approve  - [ ] reject  - [ ] correct
+
+### `tiva.propofol.manual` — Propofol, by hand
+
+| Field | Value |
+| --- | --- |
+| **Kind** | Manual (non-TCI) infusion |
+| **Drug** | propofol |
+| **Validated population** | The dose records cover maintenance from 2 months and induction from 1 month, each on its own label. There is no record below 1 month and that is deliberate. |
+| **Pediatric use** | validated |
+| **Verdict** | THE PRACTICAL ROUTE FOR PEDIATRIC TIVA, AND THE ONE TO IMPLEMENT FIRST. It needs no model, no height, no sex and no pump that supports TCI. The numbers are on the labels and the labels agree closely enough for the disagreement to be shown rather than averaged. |
+| **Targeting methods** | not applicable |
+| **Required covariates** | not applicable |
+| **Dose records used** | `propofol.maintenance.infusion`, `propofol.induction.1mo-3y`, `propofol.induction.over-3y` |
+| **Pump implementation limits** | A syringe pump set in mg/kg/h on a 10 mg/ml emulsion delivers a very small volume per hour in a small child: 9 mg/kg/h in a 3 kg infant is 2.7 ml/h. Below roughly 1 ml/h many pumps deliver in visible pulses rather than continuously, and the first flow after a line change can be delayed by minutes. A 5 mg/ml dilution is a local decision; this application does not assume one. |
+| **Clinical warnings** | Propofol infusion syndrome. The UK label puts the risk above 4 mg/kg/h beyond 48 hours and the US label above 5 mg/kg/h; the maintenance ranges on both labels sit ABOVE that figure, so a theatre-length infusion and an intensive-care-length infusion are different clinical situations at the same rate.<br>· No dose below 1 month. Both labels decline to give one and the pharmacokinetic reason is in the corroborating paper: clearance matures very fast across the neonatal weeks, so a preterm neonate and a two-week-old term neonate are not the same patient. |
+| **What would settle it** | The practice’s standard propofol concentration for small children, and the minimum reliable rate of the pumps in use, so the volume warning has a real threshold rather than an invented one. |
+| **Target concentration** | NONE. Not stated for any age. |
+| **Evidence** | The doses and their citations live on the records named in `usesRecords`. This record adds the infusion-specific review and cites the neonatal pharmacokinetic evidence below for why the gap stays open. |
+| **Source link** | see the dose records |
+| **Supporting excerpt** | see the dose records |
+| **Corroborating source** | PubMed PMID 17965417: Allegaert K, Peeters MY, Verbesselt R, Tibboel D, Naulaers G, de Hoon JN et al.. Inter-individual variability in propofol pharmacokinetics in preterm and term neonates. British journal of anaesthesia 2007;99(6):864-70. — https://pubmed.ncbi.nlm.nih.gov/17965417/ |
+| **Corroborating excerpt** | Two hundred and thirty-five arterial concentration-time points were collected in 25 neonates. Median weight was 2930 (range 680-4030) g, PMA 38 (27-43) weeks, and PNA 8 (1-25) days. ... PMA and PNA contribute to the inter-individual variability of propofol clearance with very fast maturation of clearance in neonatal life. This implicates that preterm neonates and neonates in the first week of postnatal life are at an increased risk for accumulation during either intermittent bolus or continuous administration of propofol. |
+| **Evidence verification** | Evidence verified |
+| **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
+| **Record id** | tiva.propofol.manual |
+| **Fingerprint** | d9920d46 |
+
+- [ ] approve  - [ ] reject  - [ ] correct
+
+### `tiva.remifentanil.manual` — Remifentanil, by hand
+
+| Field | Value |
+| --- | --- |
+| **Kind** | Manual (non-TCI) infusion |
+| **Drug** | remifentanil |
+| **Validated population** | The two jurisdictions disagree more sharply here than anywhere else in this catalogue. The US label is approved from birth and gives an infusion for neonates under 2 months; the UK SmPC says remifentanil is not recommended below 1 year. Both records carry their own label and the disagreement is shown, not resolved. |
+| **Pediatric use** | validated |
+| **Verdict** | IMPLEMENTABLE BY HAND, AND THE JURISDICTION QUESTION IS THE REVIEWER’S. Manual infusion sidesteps the TCI question entirely: the UK position against TCI in children says nothing against a hand-run infusion at the rates the same label gives. |
+| **Targeting methods** | not applicable |
+| **Required covariates** | not applicable |
+| **Dose records used** | `remifentanil.maintenance.1-12y`, `remifentanil.maintenance.birth-2mo` |
+| **Pump implementation limits** | The dilution differs by age on the UK label, 20 to 25 micrograms/ml for children of 1 year and above against 50 for adults, so the same rate in ml/h is a different dose depending on which bag is hanging. This is the single most dangerous thing in pediatric TIVA that a pump will not catch, and the application must show the concentration it is assuming or show none. |
+| **Clinical warnings** | Bradycardia and hypotension, more so with a bolus. The US neonatal data came from infants pretreated with atropine.<br>· No residual analgesia at all when the infusion stops. In a child this is minutes, and the next analgesic has to be running before it does.<br>· A concentration error of two and a half times is available here by hanging an adult bag. The volume the pump shows will look ordinary. |
+| **What would settle it** | The practice’s standard pediatric remifentanil concentration, and a decision on which label this application follows below 1 year. |
+| **Target concentration** | NONE. Not stated for any age. |
+| **Evidence** | Doses and citations are on the records named in `usesRecords`. |
+| **Source link** | see the dose records |
+| **Supporting excerpt** | see the dose records |
+| **Corroborating source** | none |
+| **Corroborating excerpt** | none |
+| **Evidence verification** | Evidence verified |
+| **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
+| **Record id** | tiva.remifentanil.manual |
+| **Fingerprint** | 5489e8a3 |
+
+- [ ] approve  - [ ] reject  - [ ] correct
+
+### `tiva.dexmedetomidine.manual` — Dexmedetomidine, by hand
+
+| Field | Value |
+| --- | --- |
+| **Kind** | Manual (non-TCI) infusion |
+| **Drug** | dexmedetomidine |
+| **Validated population** | Procedural sedation in the non-intubated child from 1 month to under 18 years, on the US label. The UK label states that no recommendation on a posology can be made for 0 to 18 years, so this is a record that exists in one jurisdiction and not the other. |
+| **Pediatric use** | validated |
+| **Verdict** | IMPLEMENTABLE FOR PROCEDURAL SEDATION ONLY. The US label separately states that pediatric intensive care sedation is not established, the trials having missed their primary endpoints, so the indication must stay narrow rather than widening to "sedation". |
+| **Targeting methods** | not applicable |
+| **Required covariates** | not applicable |
+| **Dose records used** | `dexmedetomidine.procedural.1mo-2y`, `dexmedetomidine.procedural.2-18y` |
+| **Pump implementation limits** | A loading infusion over exactly 10 minutes, which is a pump programme rather than a push, followed by a maintenance rate. A pump that cannot run a timed loading dose turns this into a hand-timed bolus, which is a different thing. |
+| **Clinical warnings** | Bradycardia and hypotension, and the loading infusion can cause transient hypertension.<br>· Not established below 1 month, and not established for intensive care sedation at any pediatric age. |
+| **What would settle it** | The final infusion concentration the practice uses. The record carries the dose but not the strength of the bag, and without it a volume cannot be computed or checked. |
+| **Target concentration** | NONE. Not stated for any age. |
+| **Evidence** | Doses and citations are on the records named in `usesRecords`. |
+| **Source link** | see the dose records |
+| **Supporting excerpt** | see the dose records |
+| **Corroborating source** | none |
+| **Corroborating excerpt** | none |
+| **Evidence verification** | Evidence verified |
+| **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
+| **Record id** | tiva.dexmedetomidine.manual |
+| **Fingerprint** | 0b83bd0d |
+
+- [ ] approve  - [ ] reject  - [ ] correct
+
+### `tiva.ketamine.manual` — Ketamine, by hand
+
+| Field | Value |
+| --- | --- |
+| **Kind** | Manual (non-TCI) infusion |
+| **Drug** | ketamine |
+| **Validated population** | The UK SmPC states that ketamine is indicated in children and in adults and then gives ONE set of figures for "adults, elderly and children", with no pediatric age band and no lower age. The US label says safety and effectiveness below 16 years have not been established while printing the same numbers. |
+| **Pediatric use** | validated |
+| **Verdict** | THE RECORD IS SOUND AND THE AGE BOUNDARY IS NOT. One label gives a dose for children without saying which children; the other prints the same dose and declines to establish it below 16. The reviewer has to set the lower age; the evidence will not set it for them. |
+| **Targeting methods** | not applicable |
+| **Required covariates** | not applicable |
+| **Dose records used** | `ketamine.induction.iv`, `ketamine.maintenance.infusion`, `ketamine.induction.im` |
+| **Pump implementation limits** | The SmPC specifies a 1 mg/ml dilution for infusion. Ketamine is supplied at 10, 50 and 100 mg/ml, so this is a ten to hundredfold dilution and the most error-prone preparation in this catalogue. |
+| **Clinical warnings** | The US label carries a neurotoxicity warning for exposure beyond 3 hours in children of 3 years and under.<br>· Emergence phenomena, and hypersalivation in children.<br>· A hundredfold dilution done under time pressure is a known route to a hundredfold overdose. The application must show the concentration it assumes, and it assumes none unless told. |
+| **What would settle it** | A decision on the lower age bound, and the presentation the practice stocks, since the dilution factor depends on it. |
+| **Target concentration** | NONE. Not stated for any age. |
+| **Evidence** | Doses and citations are on the records named in `usesRecords`. |
+| **Source link** | see the dose records |
+| **Supporting excerpt** | see the dose records |
+| **Corroborating source** | none |
+| **Corroborating excerpt** | none |
+| **Evidence verification** | Evidence verified |
+| **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
+| **Record id** | tiva.ketamine.manual |
+| **Fingerprint** | 2d1c68da |
+
+- [ ] approve  - [ ] reject  - [ ] correct
+
+### `tiva.procedural-sedation` — Pediatric procedural sedation
+
+| Field | Value |
+| --- | --- |
+| **Kind** | Manual (non-TCI) infusion |
+| **Drug** | propofol |
+| **Validated population** | The UK label gives propofol sedation for procedures from 1 month. The US label does not recommend propofol for pediatric procedural sedation at any age. This is the widest disagreement between the two jurisdictions in the whole catalogue: one gives a dose, the other says do not. |
+| **Pediatric use** | validated |
+| **Verdict** | THE RECORD MUST NOT BE APPROVED WITHOUT CHOOSING A JURISDICTION. Averaging the two, or showing the UK dose without the US position, would present a contested practice as a settled one. |
+| **Targeting methods** | not applicable |
+| **Required covariates** | not applicable |
+| **Dose records used** | `propofol.procedural-sedation` |
+| **Pump implementation limits** | Sedation rates are lower than anaesthesia rates and run into the same small-volume problem sooner. |
+| **Clinical warnings** | Sedation outside the operating theatre is where the airway is least well supported and the dose is least supervised.<br>· The US label’s position is not an omission. It is a recommendation against, and it must be shown alongside any UK dose this application offers. |
+| **What would settle it** | An explicit decision on which jurisdiction this application follows for pediatric procedural sedation, recorded with the approval. |
+| **Target concentration** | NONE. Not stated for any age. |
+| **Evidence** | Doses and citations are on the record named in `usesRecords`. |
+| **Source link** | see the dose records |
+| **Supporting excerpt** | see the dose records |
+| **Corroborating source** | none |
+| **Corroborating excerpt** | none |
+| **Evidence verification** | Evidence verified |
+| **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
+| **Record id** | tiva.procedural-sedation |
+| **Fingerprint** | b679ee4b |
+
+- [ ] approve  - [ ] reject  - [ ] correct
+
+### What is deliberately absent from the TIVA review
+
+#### Target concentrations
+
+- **Missing:** Every target concentration, for every model, at every age.
+- **What the sources say:** The model papers report pharmacokinetic parameters and predictive performance. None of them states a target concentration to aim for in a child, which is a clinical convention rather than a model output.
+- **Why it matters:** The target is the number that decides the dose under TCI. A model offered without one is unusable; a model offered with an unverified one is dangerous, because the screen cannot distinguish a convention from a recommendation.
+- **Needed to close it:** The targets this practice uses, by age band and indication, with their source. Until then TCI stays unavailable, which is the current behaviour.
+
+#### Pump inventory
+
+- **Missing:** Which pumps are in use, which models their software implements, and what weight and age floors they enforce.
+- **What the sources say:** The papers describe models. The Paedfusor validation names a Graseby 3500 and the Marsh paper a device of its era; neither says what is on the shelf now.
+- **Why it matters:** A model this application offers that the pump cannot run is a dead end at the bedside, and a model the pump runs under the same name with different constants is worse than a dead end.
+- **Needed to close it:** The make, model and software version of the pumps in use.
+
+#### Pediatric TCI below 1 year
+
+- **Missing:** Any prospectively validated propofol TCI model for the infant and the neonate.
+- **What the sources say:** Kataria from 3 years, Paedfusor validated from 1 year, Eleveld derived from 27 weeks post-menstrual age but on pooled data without a prospective pediatric validation. The neonatal pharmacokinetic evidence shows clearance maturing very fast across these weeks, which is why a model fitted above this range cannot simply be extended downwards.
+- **Why it matters:** This is exactly the patient the whole investigation began with: a 2-month-old of 3 kg. The honest answer for TCI in that child is that the evidence does not support it, and the honest interface is manual infusion with the dose from the label.
+- **Needed to close it:** Nothing can close this from the sources here. It is a limitation to report, not a gap to fill.
 

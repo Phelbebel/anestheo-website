@@ -86,12 +86,48 @@ if (process.argv.includes('--check')){
   for (const k of Object.keys(table))
     if (!h[k]) problems.push('cited but not retrieved: ' + k);
 
+  /* The TCI model citations are generated from docs/sources/tci/index.json by
+     tools/pediatric-tci-sources.js, and checked the same way: a paper cited
+     in the catalogue that nobody retrieved, or a retrieved paper whose PMID,
+     url or year has drifted from the table, is a stale citation. */
+  const tciIdx = path.join(ROOT, 'docs', 'sources', 'tci', 'index.json');
+  let tciSources = 0;
+  if (fs.existsSync(tciIdx)){
+    const idx = JSON.parse(fs.readFileSync(tciIdx, 'utf8'));
+    const tsrc = fs.readFileSync(path.join(ROOT, 'pediatric-tci.js'), 'utf8');
+    const tm = /var LABELS = \{([\s\S]*?)\n\};/.exec(tsrc);
+    if (!tm) problems.push('could not find the LABELS table in pediatric-tci.js');
+    else {
+      let ttable;
+      try { ttable = (new Function('return {' + tm[1] + '};'))(); }
+      catch (e){ problems.push('pediatric-tci.js LABELS does not parse: ' + e.message); }
+      if (ttable){
+        tciSources = Object.keys(idx).length;
+        for (const k of Object.keys(idx)){
+          if (!idx[k].ok) continue;
+          if (!ttable[k]){ problems.push('tci: retrieved but not cited: ' + k); continue; }
+          const want = { label:idx[k].citation, url:idx[k].url,
+                         pmid:String(idx[k].pmid), year:String(idx[k].year),
+                         retrieved:idx[k].retrieved,
+                         file:'docs/sources/tci/' + k + '.pubmed.txt' };
+          for (const f of Object.keys(want))
+            if (want[f] !== ttable[k][f])
+              problems.push('tci ' + k + '.' + f + ':\n      file:    ' + want[f] +
+                                                  '\n      catalog: ' + ttable[k][f]);
+        }
+        for (const k of Object.keys(ttable))
+          if (!idx[k] || !idx[k].ok) problems.push('tci: cited but not retrieved: ' + k);
+      }
+    }
+  }
+
   if (problems.length){
     console.error('CITATION TABLE IS STALE (' + problems.length + ')\n');
     problems.forEach(p => console.error('  - ' + p));
     process.exit(1);
   }
-  console.log('citation table matches docs/sources (' + Object.keys(h).length + ' sources)');
+  console.log('citation table matches docs/sources (' + Object.keys(h).length +
+              ' drug labels, ' + tciSources + ' TCI publications)');
 } else {
   process.stdout.write(render(h));
 }

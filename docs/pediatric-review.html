@@ -225,6 +225,15 @@ pre.out{
 
   <div id="records"></div>
 
+  <h2 id="tiva-h">Pediatric TIVA and TCI</h2>
+  <p class="sub">A dose record asks whether a number is right for this child. A model
+  record asks whether the model was ever built on a child at all, which is a different
+  question, so it is reviewed separately. <strong>No target concentration appears
+  anywhere in this application, for any model, at any age</strong>, because no retrieved
+  source states a pediatric target that has been verified here, and an unverified target
+  would read on screen as a recommendation.</p>
+  <div id="tiva"></div>
+
   <h2 id="gaps-h">Documented gaps</h2>
   <p class="sub">Indications with no record, because no retrieved source states a dose
   for them. Each one names the source material that would close it.</p>
@@ -240,6 +249,7 @@ pre.out{
 <script src="../pediatric-engine.js"></script>
 <script src="../pediatric-records.js"></script>
 <script src="../pediatric-catalog.js"></script>
+<script src="../pediatric-tci.js"></script>
 <script src="../pediatric-approvals.js"></script>
 <script>
 (function(){
@@ -252,7 +262,9 @@ if (!R || !R.RECORDS || !R.RECORDS.length){
     'directory up, or serve the directory over http.';
   return;
 }
-state.textContent = R.RECORDS.length + ' records loaded. ' +
+state.textContent = (R.RECORDS.length + (R.TCI_RECORDS || []).length) +
+  ' records loaded, ' + R.RECORDS.length + ' dose records and ' +
+  (R.TCI_RECORDS || []).length + ' TIVA and TCI records. ' +
   'Your choices below are kept in this browser only and are not a record of approval ' +
   'until they are written into pediatric-approvals.js.';
 
@@ -420,7 +432,16 @@ function build(r){
   if (r.evidence)      body.appendChild(quoteBlock(r.evidence, 'Source'));
   if (r.corroboration) body.appendChild(quoteBlock(r.corroboration, 'Corroboration'));
 
-  /* The decision controls. */
+  body.appendChild(decisionControls(r, det, pill));
+  det.appendChild(body);
+  return det;
+}
+
+/* The decision controls, shared by dose records and TIVA records so a model
+   is approved by the same act, with the same missing-reason rule, as a dose.
+   It also installs det._paint, which is what keeps the card, the buttons and
+   the counters in step. */
+function decisionControls(r, det, pill){
   var dec = el('div', 'decide');
   dec.appendChild(el('h4', null, 'Your decision on this record'));
   var ch = el('div', 'choices');
@@ -451,8 +472,6 @@ function build(r){
     save(); paint(r.id); tally();
   });
   dec.appendChild(note);
-  body.appendChild(dec);
-  det.appendChild(body);
 
   det._paint = function(){
     var c = choices[r.id];
@@ -470,7 +489,7 @@ function build(r){
     pill.textContent = { approve:'approve', reject:'reject',
                          correct:'correction asked' }[c.decision];
   };
-  return det;
+  return dec;
 }
 
 var host = document.getElementById('records');
@@ -508,27 +527,38 @@ Object.keys(drugs).sort().forEach(function(k){
   var o = el('option', null, drugs[k]); o.value = k; fd.appendChild(o);
 });
 function haystack(r){
-  return [r.id, r.drug, r.drugLabel, r.indication, r.route, r.rate, r.dilution,
-          r.neonatal, (r.warnings || []).join(' '),
+  return [r.id, r.drug, r.drugLabel, r.label, r.indication, r.route, r.rate,
+          r.dilution, r.neonatal, r.validatedPopulation, r.verdict,
+          r.pumpLimitations, r.needed, (r.warnings || []).join(' '),
           (r.contraindications || []).join(' '),
           r.evidence && r.evidence.source, r.evidence && r.evidence.excerpt,
           r.corroboration && r.corroboration.excerpt].join(' ').toLowerCase();
 }
+/* Dose records and TIVA records are filtered together. A TIVA record has no
+   cockpit group, so a group filter hides it: a reviewer narrowing to
+   "hypnosis" is asking about doses, not about pump models. */
+function everyRecord(){ return R.RECORDS.concat(R.TCI_RECORDS || []); }
 function applyFilters(){
   var g = fg.value, d = fd.value, s = fs.value,
       q = ft.value.trim().toLowerCase();
-  var shownPerGroup = {};
-  R.RECORDS.forEach(function(r){
+  var shownPerGroup = {}, shownTiva = 0;
+  everyRecord().forEach(function(r){
     var c = choices[r.id];
     var decision = c ? c.decision : 'undecided';
-    var show = (!g || r.group === g) && (!d || r.drug === d) &&
+    var isTiva = !!r.kind;
+    var show = (!g || (!isTiva && r.group === g)) && (!d || r.drug === d) &&
                (!s || decision === s) && (!q || haystack(r).indexOf(q) >= 0);
-    cards[r.id].hidden = !show;
-    if (show) shownPerGroup[r.group] = true;
+    if (cards[r.id]) cards[r.id].hidden = !show;
+    if (show){
+      if (isTiva) shownTiva++;
+      else shownPerGroup[r.group] = true;
+    }
   });
   host.querySelectorAll('h2[data-group]').forEach(function(h){
     h.hidden = !shownPerGroup[h.dataset.group];
   });
+  document.getElementById('tiva-h').hidden = shownTiva === 0;
+  document.getElementById('tiva-h').nextElementSibling.hidden = shownTiva === 0;
 }
 [fg, fd, fs].forEach(function(n){ n.addEventListener('change', applyFilters); });
 ft.addEventListener('input', applyFilters);
@@ -543,14 +573,15 @@ function tally(){
     if ((c.decision === 'reject' || c.decision === 'correct') &&
         !String(c.note || '').trim()) n.incomplete++;
   });
+  var total = everyRecord().length;
   var decided = n.approve + n.reject + n.correct;
   var host2 = document.getElementById('counts');
   host2.textContent = '';
-  [[R.RECORDS.length, 'records', ''],
+  [[total, 'records', ''],
    [n.approve, 'you would approve', 'good'],
    [n.reject, 'you would reject', 'bad'],
    [n.correct, 'need correction', 'warn'],
-   [R.RECORDS.length - decided, 'still undecided', ''],
+   [total - decided, 'still undecided', ''],
    [R.coverage().actionable, 'actionable in production', 'good']
   ].forEach(function(c){
     var d = el('div', 'count' + (c[2] ? ' ' + c[2] : ''));
@@ -560,7 +591,7 @@ function tally(){
   });
   var msg = document.getElementById('msg');
   msg.textContent = decided
-    ? decided + ' of ' + R.RECORDS.length + ' decided' +
+    ? decided + ' of ' + total + ' decided' +
       (n.incomplete ? '. ' + n.incomplete + ' need a reason before they can be used.' : '.')
     : 'No decisions yet.';
   applyFilters();
@@ -603,6 +634,75 @@ document.getElementById('clear').addEventListener('click', function(){
   tally();
   var pre = document.getElementById('outblock');
   if (pre) pre.remove();
+});
+
+/* ── TIVA and TCI records ───────────────────────────────────────── */
+var USE = { validated:'derived in children',
+            'outside-validation':'adults only',
+            unverified:'population unverified' };
+function buildTci(r){
+  var det = el('details', 'rec');
+  det.dataset.id = r.id;
+  var sum = el('summary');
+  sum.appendChild(el('span', 'rid', r.id));
+  sum.appendChild(el('span', 'rind', r.label + ' \u2014 ' + r.drug + ' \u00b7 ' +
+                                     (USE[r.pediatricUse] || r.pediatricUse)));
+  var pill = el('span', 'pill', 'not approved');
+  sum.appendChild(pill);
+  det.appendChild(sum);
+
+  var body = el('div', 'body');
+  var t = el('table');
+  row(t, 'Kind', valueCell(r.kind === 'tci-model' ? 'Pharmacokinetic model'
+                                                  : 'Manual (non-TCI) infusion'));
+  row(t, 'Drug', valueCell(r.drug));
+  row(t, 'Validated population', valueCell(r.validatedPopulation));
+  row(t, 'Pediatric use', valueCell(USE[r.pediatricUse] || r.pediatricUse));
+  row(t, 'Verdict', valueCell(r.verdict));
+  row(t, 'Targeting methods', listCell(r.targeting, 'not applicable'));
+  row(t, 'Required covariates', listCell(r.requires, 'not applicable'));
+  row(t, 'Dose records used', listCell(r.usesRecords, 'not applicable'));
+  row(t, 'Pump implementation limits', valueCell(r.pumpLimitations));
+  row(t, 'Clinical warnings', listCell(r.warnings, 'none recorded'));
+  row(t, 'What would settle it', valueCell(r.needed));
+  var tc = el('td'); tc.className = 'absent';
+  tc.textContent = 'NONE. Not stated for any age, for any model.';
+  row(t, 'Target concentration', tc);
+  row(t, 'Evidence status', valueCell(R.STATUS_LABEL[r.status] || r.status));
+  row(t, 'Fingerprint', el('td', 'fp', R.fingerprint(r)));
+  body.appendChild(t);
+  if (r.evidence)      body.appendChild(quoteBlock(r.evidence, 'Source'));
+  else if (r.evidenceNote){
+    var n = el('div', 'quote'); n.textContent = r.evidenceNote;
+    body.appendChild(n);
+  }
+  if (r.corroboration) body.appendChild(quoteBlock(r.corroboration, 'Corroboration'));
+  body.appendChild(decisionControls(r, det, pill));
+  det.appendChild(body);
+  return det;
+}
+var th = document.getElementById('tiva');
+(R.TCI_RECORDS || []).forEach(function(r){
+  var c = buildTci(r);
+  cards[r.id] = c;
+  byId[r.id] = r;
+  th.appendChild(c);
+});
+Object.keys(cards).forEach(paint);
+tally();
+
+(R.TCI_GAPS || []).forEach(function(g){
+  var d = el('div', 'gap');
+  d.appendChild(el('h3', null, g.topic));
+  var dl = el('dl');
+  [['Missing', g.whatIsMissing], ['Sources say', g.whatTheSourcesSay],
+   ['Why it matters', g.whyThisMatters],
+   ['Needed to close it', g.needed]].forEach(function(pp){
+    dl.appendChild(el('dt', null, pp[0]));
+    dl.appendChild(el('dd', null, pp[1]));
+  });
+  d.appendChild(dl);
+  th.appendChild(d);
 });
 
 /* Gaps. */

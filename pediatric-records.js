@@ -399,6 +399,14 @@ function coverage(){
 var MATERIAL = ['drug','indication','route','eligibility','dose','supplemental',
                 'cumulative','maxSingle','rate','infusion','dilution','neonatal',
                 'contraindications','warnings','regulatory'];
+/* A TIVA or TCI record asserts something different, so a different set of
+   fields is material to it. Fingerprinting a model against the dose fields
+   would hash fifteen nulls and let its verdict or its validated population
+   be rewritten under a standing approval. */
+var TCI_MATERIAL = ['drug','kind','label','validatedPopulation','pediatricUse',
+                    'verdict','targeting','requires','usesRecords',
+                    'pumpLimitations','warnings','ageFromYears','ageToYears',
+                    'ageFromDays','ageFromPMAWeeks','weightFromKg','weightToKg'];
 
 function stable(v){
   if (v === null || v === undefined) return 'null';
@@ -422,8 +430,11 @@ function hash(s){
 }
 function fingerprint(rec){
   var e = rec.evidence || {};
-  var parts = MATERIAL.map(function(k){ return k + '=' + stable(rec[k]); });
+  var c = rec.corroboration || {};
+  var fields = rec.kind ? TCI_MATERIAL : MATERIAL;
+  var parts = fields.map(function(k){ return k + '=' + stable(rec[k]); });
   parts.push('evidence=' + stable({ url:e.url, excerpt:e.excerpt, file:e.file }));
+  parts.push('corroboration=' + stable({ url:c.url, excerpt:c.excerpt, file:c.file }));
   return hash(parts.join('\n'));
 }
 
@@ -434,8 +445,15 @@ var DECISIONS = ['approve', 'reject', 'correct', 'publish'];
 function applyDecision(d){
   var i, rec = null;
   if (!d || !d.id) return { id:null, applied:false, why:'decision names no record' };
-  for (i = 0; i < RECORDS.length; i++)
-    if (RECORDS[i].id === d.id){ rec = RECORDS[i]; break; }
+  /* Dose records and TIVA/TCI records share one ledger, so a model is
+     approved, rejected or corrected by exactly the same act as a dose, and
+     the fingerprint rule applies to both. */
+  var pools = [RECORDS, global.PediatricRecords && global.PediatricRecords.TCI_RECORDS];
+  for (var p = 0; p < pools.length && !rec; p++){
+    if (!pools[p]) continue;
+    for (i = 0; i < pools[p].length; i++)
+      if (pools[p][i].id === d.id){ rec = pools[p][i]; break; }
+  }
   if (!rec) return { id:d.id, applied:false, why:'no record has this id' };
   if (DECISIONS.indexOf(d.decision) < 0)
     return { id:d.id, applied:false, why:'unknown decision: ' + d.decision };
