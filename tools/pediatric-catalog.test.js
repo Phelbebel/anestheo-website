@@ -1,0 +1,541 @@
+#!/usr/bin/env node
+/* pediatric-catalog.test.js
+ *
+ * Tests the governed pediatric store and the record catalogue:
+ *
+ *   1  LIFECYCLE        only a published record is actionable
+ *   2  SCHEMA           what a malformed record is rejected for
+ *   3  ELIGIBILITY      per-medication age, weight and maturity bounds
+ *   4  CITATION FIDELITY every excerpt appears in the document it cites
+ *   5  TRANSITION       16- and 17-year-olds keep the coverage they have
+ *   6  THE ORIGINAL BUG the 2-month-old 3 kg patient
+ *
+ * SECTION 4 IS THE ONE THAT EARNS ITS KEEP. It reads the files in
+ * docs/sources and checks that every quoted excerpt actually appears in the
+ * document it is attributed to. It caught three real defects on first run: a
+ * misquotation of the atracurium label ("neuromuscular blockade" for
+ * "neuromuscular block"), two dropped cross-references in the remifentanil
+ * SmPC quote, and a midazolam excerpt that joined two non-adjacent passages
+ * without marking the elision. Without it, each would have shipped as a
+ * verified citation that did not say what it claimed.
+ *
+ *     node tools/pediatric-catalog.test.js
+ */
+'use strict';
+const fs = require('fs');
+const path = require('path');
+
+const ROOT = path.resolve(__dirname, '..');
+global.window = global;
+require(path.join(ROOT, 'pediatric-engine.js'));
+require(path.join(ROOT, 'pediatric-records.js'));
+require(path.join(ROOT, 'pediatric-catalog.js'));
+
+const PE = global.PediatricEngine;
+const R  = global.PediatricRecords;
+
+let pass = 0, fail = 0;
+const failures = [];
+function ok(cond, what, detail){
+  if (cond) { pass++; return true; }
+  fail++; failures.push(what + (detail ? '  [' + detail + ']' : ''));
+  return false;
+}
+function eq(a, b, what){
+  return ok(a === b, what, 'got ' + JSON.stringify(a) + ', expected ' + JSON.stringify(b));
+}
+function section(t){ console.log('\n' + t); }
+
+/* A record of each status, built from a real one so only the status varies. */
+function withStatus(status){
+  const base = R.RECORDS.find(r => r.id === 'rocuronium.intubation.routine');
+  const copy = JSON.parse(JSON.stringify(base));
+  copy.status = status;
+  if (status === R.STATUS.APPROVED || status === R.STATUS.PUBLISHED)
+    copy.approval = { by:'test', date:'2026-12-21' };
+  return copy;
+}
+
+/* ─── 1 · LIFECYCLE ──────────────────────────────────────────────────── */
+section('1  Lifecycle');
+
+R.STATUS_ORDER.forEach(function(s){
+  const expected = (s === R.STATUS.PUBLISHED);
+  eq(R.isActionable(withStatus(s)), expected,
+     'isActionable is ' + expected + ' for ' + s);
+});
+ok(!R.isActionable(null), 'isActionable(null) is false');
+ok(!R.isActionable({}),   'isActionable({}) is false');
+eq(R.isActionable(withStatus(R.STATUS.APPROVED)), false,
+   'clinician approval alone does NOT make a record actionable');
+
+/* The whole point of the store. */
+eq(R.RECORDS.filter(R.isActionable).length, 0,
+   'NO record in the shipped catalogue is actionable');
+eq(R.byStatus(R.STATUS.APPROVED).length, 0,
+   'NO record in the shipped catalogue is clinician-approved');
+eq(R.byStatus(R.STATUS.PUBLISHED).length, 0,
+   'NO record in the shipped catalogue is published');
+ok(R.RECORDS.every(r => r.approval === null),
+   'every record carries approval:null');
+ok(R.RECORDS.length > 0, 'the catalogue is not empty');
+
+/* actionableFor() must return nothing for anybody, at any age, today. */
+[ { age:{value:2,unit:'months'}, weightKg:3 },
+  { age:{value:5,unit:'years'},  weightKg:18 },
+  { age:{value:35,unit:'years'}, weightKg:75 } ].forEach(function(p, i){
+  eq(R.actionableFor(p).length, 0,
+     'actionableFor returns nothing for test patient ' + (i + 1));
+});
+
+/* ─── 2 · SCHEMA ─────────────────────────────────────────────────────── */
+section('2  Schema');
+
+ok(R.validateRecord(R.RECORDS[0]).length === 0, 'a real record validates');
+ok(R.validateRecord(null).length > 0, 'null is rejected');
+
+function complains(rec, needle, what){
+  const v = R.validateRecord(rec);
+  return ok(v.some(m => m.indexOf(needle) >= 0), what,
+            'complaints were ' + JSON.stringify(v));
+}
+
+/* A non-draft record must carry its source, all four parts of it. */
+['source','url','excerpt','retrieved'].forEach(function(field){
+  const r = withStatus(R.STATUS.VERIFIED);
+  delete r.evidence[field];
+  complains(r, 'evidence.' + field,
+            'evidence-verified without evidence.' + field + ' is rejected');
+});
+/* ...but a draft need not. */
+(function(){
+  const r = withStatus(R.STATUS.DRAFT);
+  r.evidence = {};
+  ok(!R.validateRecord(r).some(m => m.indexOf('evidence.') >= 0),
+     'a draft may be missing its evidence fields');
+})();
+
+/* Approval must name a person and a date. */
+['by','date'].forEach(function(field){
+  const r = withStatus(R.STATUS.APPROVED);
+  delete r.approval[field];
+  complains(r, 'approval.' + field,
+            'clinician-approved without approval.' + field + ' is rejected');
+});
+
+complains(Object.assign(withStatus(R.STATUS.VERIFIED), { status:'nonsense' }),
+          'unknown status', 'an unknown status is rejected');
+
+/* A record must give a number somewhere, but may give it in either field. */
+(function(){
+  const r = withStatus(R.STATUS.VERIFIED);
+  r.dose = null; r.infusion = null;
+  complains(r, 'neither a dose nor an infusion rate',
+            'a record with no dose and no infusion is rejected');
+})();
+(function(){
+  const r = withStatus(R.STATUS.VERIFIED);
+  r.dose = null;
+  r.infusion = { min:0.03, max:0.03, unit:'mg/kg/h' };
+  ok(R.validateRecord(r).length === 0,
+     'an infusion-only record with no bolus is valid');
+})();
+
+/* Transcription errors the validator exists to catch. */
+(function(){
+  const r = withStatus(R.STATUS.VERIFIED);
+  r.dose = { min:5, max:1, unit:'mg/kg', basis:'per-kg' };
+  complains(r, 'dose.min exceeds dose.max', 'an inverted dose range is rejected');
+})();
+(function(){
+  const r = withStatus(R.STATUS.VERIFIED);
+  r.infusion = { min:0.5, max:1.5, start:9, unit:'mcg/kg/h' };
+  complains(r, 'infusion.start is above infusion.max',
+            'a starting rate above the range is rejected');
+})();
+(function(){
+  const r = withStatus(R.STATUS.VERIFIED);
+  r.dose = { min:1, max:3, unit:'mcg/kg', basis:'per-kg' };
+  r.supplemental = { min:1, max:1.25, unit:'mg/kg' };
+  complains(r, 'differs from dose.unit',
+            'a supplemental dose in a different unit from the main dose is rejected');
+})();
+
+/* Every record in the catalogue must be well formed. */
+(function(){
+  const bad = R.RECORDS.filter(r => R.validateRecord(r).length > 0);
+  ok(bad.length === 0, 'every catalogue record is well formed',
+     bad.map(r => r.id + ': ' + R.validateRecord(r).join('; ')).join(' || '));
+})();
+
+/* Identity must be unique, or the review table cannot address a record. */
+(function(){
+  const seen = {}, dupes = [];
+  R.RECORDS.forEach(r => { if (seen[r.id]) dupes.push(r.id); seen[r.id] = 1; });
+  ok(dupes.length === 0, 'record ids are unique', dupes.join(', '));
+})();
+
+/* ─── 3 · ELIGIBILITY ────────────────────────────────────────────────── */
+section('3  Per-medication eligibility');
+
+function elig(id, patient){
+  const r = R.RECORDS.find(x => x.id === id);
+  if (!r) throw new Error('no record ' + id);
+  return R.recordEligibility(r, patient);
+}
+function code(id, patient){ return elig(id, patient).code; }
+
+/* Age bounds, at the boundary and either side of it. */
+eq(code('fentanyl.intraop.2-11y', { age:{value:23,unit:'months'}, weightKg:11 }),
+   'below-min-age', 'fentanyl 2-11y refuses a 23-month-old');
+eq(code('fentanyl.intraop.2-11y', { age:{value:24,unit:'months'}, weightKg:12 }),
+   null, 'fentanyl 2-11y admits a 24-month-old');
+eq(code('fentanyl.intraop.2-11y', { age:{value:11,unit:'years'}, weightKg:35 }),
+   null, 'fentanyl 2-11y admits an 11-year-old');
+eq(code('fentanyl.intraop.2-11y', { age:{value:12,unit:'years'}, weightKg:40 }),
+   'above-max-age', 'fentanyl 2-11y refuses a 12-year-old');
+
+/* An exclusive upper bound must exclude the boundary itself. */
+eq(code('dexmedetomidine.procedural.2-18y', { age:{value:17,unit:'years'}, weightKg:60 }),
+   null, 'dexmedetomidine 2 to <18y admits a 17-year-old');
+eq(code('dexmedetomidine.procedural.2-18y', { age:{value:18,unit:'years'}, weightKg:65 }),
+   'above-max-age', 'dexmedetomidine 2 to <18y refuses an 18-year-old');
+
+/* The exclusive bound that stops the two propofol induction records
+   overlapping. */
+eq(code('propofol.induction.1mo-3y', { age:{value:3,unit:'years'}, weightKg:14 }),
+   'above-max-age', 'propofol 1mo to <3y refuses a 3-year-old');
+eq(code('propofol.induction.over-3y', { age:{value:3,unit:'years'}, weightKg:14 }),
+   null, 'propofol 3y and over admits a 3-year-old');
+eq(code('propofol.induction.1mo-3y', { age:{value:35,unit:'months'}, weightKg:13 }),
+   null, 'propofol 1mo to <3y admits a 35-month-old');
+
+/* Weight bounds: atropine's floor is the syringe, not the drug. */
+eq(code('atropine.premed.iv', { age:{value:1,unit:'days'}, weightKg:2.4 }),
+   'below-min-weight', 'atropine refuses a 2.4 kg neonate');
+eq(code('atropine.premed.iv', { age:{value:1,unit:'days'}, weightKg:3.2 }),
+   null, 'atropine admits a 3.2 kg neonate');
+
+/* Maturity: term-only, and the gestational split in the midazolam infusions. */
+eq(code('rocuronium.intubation.routine',
+        { age:{value:3,unit:'days'}, weightKg:3.1, gestationWeeks:30 }),
+   'preterm-excluded', 'rocuronium refuses a 30-week preterm neonate');
+eq(code('rocuronium.intubation.routine',
+        { age:{value:3,unit:'days'}, weightKg:3.4, gestationWeeks:39 }),
+   null, 'rocuronium admits a term neonate');
+eq(code('rocuronium.intubation.routine', { age:{value:3,unit:'days'}, weightKg:3.4 }),
+   'gestation-required', 'rocuronium asks for a gestational age when none is given');
+
+eq(code('midazolam.sedation.infusion.preterm',
+        { age:{value:5,unit:'days'}, weightKg:1.2, gestationWeeks:28 }),
+   null, 'the preterm midazolam infusion admits a 28-week neonate');
+eq(code('midazolam.sedation.infusion.preterm',
+        { age:{value:5,unit:'days'}, weightKg:3.2, gestationWeeks:34 }),
+   'above-max-gestation',
+   'the preterm midazolam infusion refuses a 34-week neonate');
+eq(code('midazolam.sedation.infusion.term-to-6mo',
+        { age:{value:5,unit:'days'}, weightKg:1.2, gestationWeeks:28 }),
+   'below-min-gestation',
+   'the 32-weeks-and-over midazolam infusion refuses a 28-week neonate');
+eq(code('midazolam.sedation.infusion.term-to-6mo',
+        { age:{value:5,unit:'days'}, weightKg:3.2, gestationWeeks:34 }),
+   null, 'the 32-weeks-and-over midazolam infusion admits a 34-week neonate');
+
+/* THE TWO GESTATIONAL RECORDS MUST NEVER BOTH MATCH. They differ by a factor
+   of two in dose, so an overlap would mean the interface showed 0.03 and
+   0.06 mg/kg/h side by side for the same baby. */
+[24, 28, 31, 32, 33, 36, 40, 42].forEach(function(gw){
+  const p = { age:{value:5,unit:'days'}, weightKg:2.0, gestationWeeks:gw };
+  const a = elig('midazolam.sedation.infusion.preterm', p).eligible;
+  const b = elig('midazolam.sedation.infusion.term-to-6mo', p).eligible;
+  ok(!(a && b), 'the two midazolam neonatal infusions are mutually exclusive at ' +
+     gw + ' weeks');
+  ok(a || b, 'one of the two midazolam neonatal infusions matches at ' + gw + ' weeks');
+});
+
+/* An unknown age must not quietly pass a bounded record. */
+eq(code('fentanyl.intraop.2-11y', { weightKg:12 }),
+   'age-required', 'a bounded record asks for an age when none is given');
+
+/* ─── 4 · CITATION FIDELITY ──────────────────────────────────────────── */
+section('4  Citation fidelity');
+
+/* Normalisation absorbs the differences that extraction introduces and
+   nothing else: dash and quote variants, the three spellings of microgram,
+   sentence punctuation, and the missing spaces between a number and a unit
+   that the source HTML itself contains ("0.5 to2 mcg/kg/min" appears that
+   way in the Rapifen SmPC). It does NOT absorb changed words, dropped
+   clauses or invented connectives, which is the point. */
+function norm(s){
+  return String(s)
+    .replace(/[\u2013\u2014]/g, '-')
+    .replace(/[\u2018\u2019]/g, "'")
+    .replace(/micrograms?|\u00b5g|\u03bcg|mcg/gi, 'MCG')
+    .replace(/(?<!\d)\.|\.(?!\d)/g, ' ')
+    .replace(/(\d)(?=[a-z])/gi, '$1 ')
+    .replace(/([a-z])(?=\d)/gi, '$1 ')
+    .replace(/[^a-z0-9.\-]+/gi, ' ')
+    .replace(/\s+/g, ' ')
+    .trim().toLowerCase();
+}
+const bodyCache = {};
+function body(file){
+  if (!bodyCache[file]){
+    const p = path.join(ROOT, file);
+    bodyCache[file] = fs.existsSync(p) ? norm(fs.readFileSync(p, 'utf8')) : null;
+  }
+  return bodyCache[file];
+}
+
+let checked = 0;
+R.RECORDS.forEach(function(r){
+  [r.evidence, r.corroboration].forEach(function(e){
+    if (!e) return;
+    ok(!!e.file, r.id + ': evidence names a file');
+    ok(!!e.url,  r.id + ': evidence carries a url');
+    const b = body(e.file);
+    if (!ok(b !== null, r.id + ': ' + e.file + ' exists on disk')) return;
+
+    /* A table quote lists the document's own cells in document order; a prose
+       quote is verbatim with every elision marked by an ellipsis. */
+    const parts = (e.quote === 'table')
+      ? [e.excerpt.replace(/\s*\|\s*/g, ' ')]
+      : e.excerpt.split(/\s*\.\.\.\s*/);
+    parts.forEach(function(frag){
+      const f = norm(frag);
+      if (f.length < 25) return;
+      checked++;
+      ok(b.indexOf(f) >= 0,
+         r.id + ': excerpt appears in ' + e.file.split('/').pop(),
+         f.slice(0, 110));
+    });
+  });
+});
+ok(checked >= 80, 'enough excerpt fragments were checked to mean something',
+   'checked ' + checked);
+
+/* A set id in a citation must be the one in the file it points at, and the
+   url must contain it. This is what the placeholder set ids failed. */
+R.RECORDS.forEach(function(r){
+  [r.evidence, r.corroboration].forEach(function(e){
+    if (!e || !e.setid) return;
+    ok(e.url.indexOf(e.setid) >= 0,
+       r.id + ': the url contains the set id it cites');
+    const head = fs.readFileSync(path.join(ROOT, e.file), 'utf8').split('\n====')[0];
+    ok(head.indexOf(e.setid) >= 0,
+       r.id + ': the set id matches the retrieved document');
+  });
+});
+
+/* A real citation is not the same as a citation that supports the number.
+   Every figure a record asserts - bolus, supplement, cumulative total,
+   maximum single dose, infusion rate - must appear in that record's own
+   quoted text, not merely somewhere in the document or on a sibling record.
+   Eight records failed this when it was first run: some carried an adult
+   figure the excerpt never quoted, one carried a ceiling stated for a
+   different route. A figure that is genuine arithmetic on the label's own
+   numbers is exempt only when the field says so in `derived`, which makes
+   the derivation visible to the reviewer instead of silent. */
+(function(){
+  const FIELDS = {
+    dose:        ['min', 'max', 'value'],
+    supplemental:['min', 'max', 'value'],
+    cumulative:  ['min', 'max', 'value'],
+    maxSingle:   ['min', 'max', 'value'],
+    infusion:    ['min', 'max', 'start']
+  };
+  let asserted = 0;
+  R.RECORDS.forEach(function(r){
+    /* The numbers the record's own citations put on the page. */
+    const quoted = {};
+    [r.evidence, r.corroboration].forEach(function(e){
+      if (!e) return;
+      (norm(e.excerpt).match(/\d+(?:\.\d+)?/g) || [])
+        .forEach(function(t){ quoted[parseFloat(t)] = true; });
+    });
+    Object.keys(FIELDS).forEach(function(field){
+      const f = r[field];
+      if (!f || typeof f !== 'object') return;
+      const derived = Array.isArray(f.derived) ? f.derived : [];
+      FIELDS[field].forEach(function(key){
+        const v = f[key];
+        if (typeof v !== 'number') return;
+        if (derived.indexOf(key) >= 0) return;   /* declared arithmetic */
+        asserted++;
+        ok(quoted[v] === true,
+           r.id + ': ' + key + ' of ' + field + ' (' + v + ') appears in its own excerpt',
+           'quoted numbers: ' + Object.keys(quoted).join(', '));
+      });
+    });
+    /* A declared derivation must still explain itself. */
+    Object.keys(FIELDS).forEach(function(field){
+      const f = r[field];
+      if (!f || !Array.isArray(f.derived) || !f.derived.length) return;
+      ok(typeof f.note === 'string' && f.note.length > 40,
+         r.id + ': the derived ' + field + ' explains how it was derived');
+    });
+  });
+  ok(asserted >= 60, 'enough asserted figures were traced to their excerpts',
+     'traced ' + asserted);
+  console.log('     traced ' + asserted + ' asserted figures to their own excerpts');
+})();
+
+/* Every drug cited must be one the fetcher actually retrieved. */
+(function(){
+  const files = fs.readdirSync(path.join(ROOT, 'docs', 'sources'))
+                  .filter(f => f.endsWith('.txt'));
+  ok(files.length >= 30, 'the source directory holds the retrieved documents',
+     files.length + ' files');
+})();
+
+/* ─── 5 · THE 16 AND 17 YEAR TRANSITION ──────────────────────────────── */
+section('5  Adolescent coverage during the transition');
+
+/* The clinical owner set the general classification boundary at 18 and
+   required that 16- and 17-year-olds keep the coverage they have today. The
+   legacy adult formulary admits them through pop.adult, which engine.html
+   derives from age >= 16, so the threshold is named rather than implied. */
+eq(R.LEGACY_ADULT_FROM_YEARS, 16,
+   'the legacy adult threshold is still 16 and is named explicitly');
+
+/* The classifier calls them pediatric, which is the new boundary... */
+[16, 17].forEach(function(age){
+  const c = PE.classify({ age:{ value:age, unit:'years' }, weightKg:60 });
+  eq(c.pediatric, true, 'a ' + age + '-year-old classifies as pediatric');
+  eq(c.stage, 'adolescent', 'a ' + age + '-year-old is an adolescent');
+});
+/* ...and 18 is where adulthood begins. */
+eq(PE.classify({ age:{ value:18, unit:'years' }, weightKg:65 }).stage, 'adult',
+   'an 18-year-old is an adult');
+eq(PE.classify({ age:{ value:18, unit:'years' }, weightKg:65 }).pediatric, false,
+   'an 18-year-old does not classify as pediatric');
+
+/* The load-bearing assertion: the legacy adult store must still admit them.
+   This runs the SHIPPED eligibility function over the SHIPPED dataset, so it
+   fails if anything in this work narrows adult coverage for that band. */
+(function(){
+  require(path.join(ROOT, 'clinical-index.js'));
+  const C = global.ClinicalContent;
+  if (!C || !C.doseEligibility || !C.patientPopulation){
+    ok(false, 'clinical-index.js exposes its eligibility functions');
+    return;
+  }
+
+  /* Built exactly as engine.html builds it: engine.html sets
+     context.pediatric from age < 16 and context.adult from the complement,
+     and patientPopulation() reads the age AS ENTERED rather than converted.
+     Reproducing that here rather than hand-rolling a population object is
+     what makes this a regression test of the shipped path. */
+  function popFor(years){
+    return C.patientPopulation({
+      context:{ pediatric:(years < R.LEGACY_ADULT_FROM_YEARS),
+                adult:(years >= R.LEGACY_ADULT_FROM_YEARS) },
+      age:{ value:years, unit:'y' },
+      asa:'II'
+    });
+  }
+  function countEligible(years){
+    const pop = popFor(years);
+    let n = 0;
+    (C.DRUGS || []).forEach(function(dr){
+      (dr.doses || []).forEach(function(dose){
+        if (!C.isDosePublishable(dr, dose)) return;
+        const v = C.doseEligibility(dose, pop, dr);
+        if (v && v.eligible === true) n++;
+      });
+    });
+    return n;
+  }
+  const at16 = countEligible(16), at17 = countEligible(17), at35 = countEligible(35);
+  ok(at16 > 0, '16-year-olds have dose coverage', 'count ' + at16);
+  eq(at16, at35, '16-year-old coverage equals adult coverage');
+  eq(at17, at35, '17-year-old coverage equals adult coverage');
+  console.log('     eligible doses: 16y=' + at16 + '  17y=' + at17 + '  35y=' + at35);
+
+  /* And the pediatric end is still gated: this is the number the
+     investigation measured, and nothing in Phase 2 may have changed it,
+     because no record in the new catalogue is published. */
+  const atTwoMonths = (function(){
+    const pop = C.patientPopulation({
+      context:{ pediatric:true, adult:false },
+      age:{ value:2, unit:'mo' }, asa:'II' });
+    let n = 0;
+    (C.DRUGS || []).forEach(function(dr){
+      (dr.doses || []).forEach(function(dose){
+        if (!C.isDosePublishable(dr, dose)) return;
+        const v = C.doseEligibility(dose, pop, dr);
+        if (v && v.eligible === true) n++;
+      });
+    });
+    return n;
+  })();
+  console.log('     eligible doses for the 2-month-old in the LEGACY store: ' +
+              atTwoMonths);
+  ok(atTwoMonths < at35,
+     'the legacy store still withholds most doses from a 2-month-old',
+     atTwoMonths + ' of ' + at35);
+})();
+
+/* ─── 6 · THE PATIENT THE INVESTIGATION STARTED FROM ─────────────────── */
+section('6  The 2-month-old, 3 kg patient');
+
+(function(){
+  const patient = { age:{ value:2, unit:'months' }, weightKg:3,
+                    heightCm:58, sex:'M', gestationWeeks:40 };
+
+  const cls = PE.classify(patient);
+  eq(cls.stage, 'young-infant', 'the patient classifies as a young infant');
+  eq(cls.premature, false, 'the patient is not premature at 40 weeks gestation');
+
+  const seen = R.reviewableFor(patient);
+  const fits = seen.filter(v => v.eligible);
+  ok(fits.length > 0,
+     'the 2-month-old now matches proposed records where there were none',
+     'matched ' + fits.length + ' of ' + seen.length);
+
+  /* Every one of them must still be unavailable in production. */
+  ok(fits.every(v => v.actionable === false),
+     'every record the 2-month-old matches is NOT actionable');
+  ok(fits.every(v => /not yet released/.test(v.reason || '')),
+     'each one says why it is not available');
+
+  /* And the drugs they belong to should span the cockpit, not one group. */
+  const groups = {};
+  fits.forEach(v => { groups[v.record.group] = (groups[v.record.group] || 0) + 1; });
+  ok(Object.keys(groups).length >= 3,
+     'the matched records span at least three cockpit groups',
+     JSON.stringify(groups));
+
+  console.log('     matched ' + fits.length + ' records across ' +
+              Object.keys(groups).length + ' groups: ' + JSON.stringify(groups));
+})();
+
+/* Gaps are documented, not silent. */
+section('7  Documented gaps');
+ok(Array.isArray(R.GAPS) && R.GAPS.length > 0, 'gaps are recorded');
+R.GAPS.forEach(function(g){
+  ok(!!g.drug && !!g.indication, 'a gap names its drug and indication');
+  ok(!!g.whatIsMissing && !!g.whatTheSourcesSay && !!g.needed,
+     g.drug + ' gap says what is missing, what the sources say and what is needed');
+  ok(Array.isArray(g.sources) && g.sources.length > 0,
+     g.drug + ' gap cites the sources that were checked');
+});
+/* A gap must not also be a record: that would mean the catalogue both claims
+   a dose and claims none exists. */
+R.GAPS.forEach(function(g){
+  const overlapping = R.RECORDS.filter(r => r.drug === g.drug &&
+                                            r.indication === g.indication);
+  ok(overlapping.length === 0,
+     'the ' + g.drug + ' gap does not duplicate a record of the same indication',
+     overlapping.map(r => r.id).join(', '));
+});
+
+/* ─── RESULT ─────────────────────────────────────────────────────────── */
+console.log('\n' + '-'.repeat(68));
+if (fail){
+  console.log(fail + ' FAILED, ' + pass + ' passed\n');
+  failures.forEach(f => console.log('  FAIL  ' + f));
+  process.exit(1);
+}
+console.log(pass + ' passed, 0 failed  (' + R.RECORDS.length + ' records, ' +
+            checked + ' excerpt fragments verified against source documents)');

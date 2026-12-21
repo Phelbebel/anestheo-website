@@ -1,0 +1,387 @@
+/* ============================================================================
+   ANESTHEO — PEDIATRIC CLINICAL RECORDS: LIFECYCLE, SCHEMA AND ELIGIBILITY
+   ----------------------------------------------------------------------------
+   The governed store for pediatric dosing. Three things live here and
+   nothing else:
+
+     1  THE LIFECYCLE   five states, and which of them may reach a clinician
+     2  THE SCHEMA      what a record must carry to be well formed
+     3  ELIGIBILITY     per-medication age criteria, not a global Boolean
+
+   ── WHY A SECOND STORE AND NOT MORE ROWS IN clinical-index.js ────────────
+   clinical-index.js holds the shipped adult formulary behind a gate that has
+   been reviewed and is byte-identical to production. Adding a five-state
+   lifecycle to it would mean editing the function every adult dose passes
+   through, to serve records that are not yet approved for anybody. The two
+   stores are joined at the point of rendering, not at the point of storage,
+   so an unapproved pediatric record cannot alter what an adult sees even if
+   this entire file is wrong.
+
+   ── NOTHING HERE IS ACTIONABLE UNTIL IT IS PUBLISHED ─────────────────────
+   `isActionable()` returns true for exactly one state. Evidence verification
+   is not clinical approval, and clinical approval is not publication. A
+   record may be perfectly sourced, correct, and still invisible, because the
+   clinical owner has not said otherwise. That is the intended behaviour and
+   the tests assert it.
+   ==========================================================================*/
+(function (global) {
+'use strict';
+
+/* ── 1 · THE LIFECYCLE ────────────────────────────────────────────────────
+   Ordered. A record moves forward one state at a time and the gate between
+   `clinician-review-pending` and `clinician-approved` is a person, not a
+   process: nothing in this file, and nothing any script can do, advances a
+   record across it.
+
+   WHY `evidence-verified` IS NOT ENOUGH. It means a human-readable source
+   was located, read, and the numbers in the record match it. It says nothing
+   about whether the dose is right for this application's users, this
+   practice, or this country. Only the clinical owner decides that.          */
+var STATUS = {
+  DRAFT:      'draft',                       /* assembled, evidence incomplete  */
+  VERIFIED:   'evidence-verified',           /* source read; record matches it  */
+  PENDING:    'clinician-review-pending',    /* submitted to the clinical owner */
+  APPROVED:   'clinician-approved',          /* the clinical owner said yes     */
+  PUBLISHED:  'published'                    /* live, actionable, in production */
+};
+var STATUS_ORDER = [STATUS.DRAFT, STATUS.VERIFIED, STATUS.PENDING,
+                    STATUS.APPROVED, STATUS.PUBLISHED];
+var STATUS_LABEL = {};
+STATUS_LABEL[STATUS.DRAFT]     = 'Draft';
+STATUS_LABEL[STATUS.VERIFIED]  = 'Evidence verified';
+STATUS_LABEL[STATUS.PENDING]   = 'Clinician review pending';
+STATUS_LABEL[STATUS.APPROVED]  = 'Clinician approved';
+STATUS_LABEL[STATUS.PUBLISHED] = 'Published';
+
+/* THE ONE PREDICATE THAT MATTERS. Everything that renders a dose asks this
+   and nothing else. It is deliberately not `>= APPROVED`: approval and
+   publication are separate acts so the owner can approve a batch and release
+   it when they choose. */
+function isActionable(rec){
+  return !!rec && rec.status === STATUS.PUBLISHED;
+}
+/* Visible to a reviewer in the review table, which is everything that has
+   left draft. Draft records are listed too, but marked as incomplete. */
+function isReviewable(rec){
+  return !!rec && STATUS_ORDER.indexOf(rec.status) >= 0;
+}
+
+/* ── 2 · THE SCHEMA ───────────────────────────────────────────────────────
+   Required fields are required because a record missing one cannot be
+   checked by a reviewer or rendered safely:
+
+     drug, indication, route   identity. The same drug for induction and for
+                               procedural sedation is TWO records, never one
+                               with a range wide enough to cover both.
+     eligibility               who this record is for, in its own terms
+     dose                      the number, its unit, and its basis
+     evidence                  where it came from, precisely enough to check
+     status                    where it is in the lifecycle
+
+   Everything else is optional because not every drug has one: a maximum
+   single dose, an infusion range, a dilution, a neonatal restriction.
+
+   AN OPTIONAL FIELD LEFT OUT IS NOT THE SAME AS ONE SET TO null. `maxSingle:
+   null` asserts there is no maximum; omitting it asserts nothing. The
+   validator distinguishes them, because "no maximum" is a clinical claim.  */
+var REQUIRED = ['id','drug','indication','route','eligibility','evidence','status'];
+
+/* `dose` IS NOT IN THAT LIST, AND `infusion` IS NOT EITHER, because some
+   records legitimately have one and not the other. The midazolam neonatal
+   sedation infusions carry no bolus at all: the SmPC states a loading dose is
+   NOT recommended in preterm infants, neonates or children up to 6 months,
+   and requiring a bolus field would have invited one to be invented to satisfy
+   the validator. What is required is that a record carry AT LEAST ONE of
+   them, which the checks below enforce. */
+
+/* A well-formed record. Returns [] when valid, else a list of complaints.
+   This checks SHAPE, never clinical correctness — a record can be perfectly
+   well formed and clinically wrong, which is what review is for. */
+function validateRecord(rec){
+  var out = [];
+  if (!rec || typeof rec !== 'object') return ['record is not an object'];
+  REQUIRED.forEach(function(k){
+    if (rec[k] == null) out.push('missing required field: ' + k);
+  });
+  if (rec.status && STATUS_ORDER.indexOf(rec.status) < 0)
+    out.push('unknown status: ' + rec.status);
+
+  var e = rec.evidence || {};
+  /* A RECORD THAT CLAIMS VERIFICATION MUST CARRY ITS SOURCE. The same rule
+     clinical-index.js applies to its own reviewed doses. A verified record
+     with an empty citation is an unverified record with a flag set. */
+  if (rec.status && rec.status !== STATUS.DRAFT){
+    if (!e.source)   out.push('status ' + rec.status + ' requires evidence.source');
+    if (!e.url)      out.push('status ' + rec.status + ' requires evidence.url');
+    if (!e.excerpt)  out.push('status ' + rec.status + ' requires evidence.excerpt');
+    if (!e.retrieved) out.push('status ' + rec.status + ' requires evidence.retrieved');
+  }
+  if (rec.status === STATUS.APPROVED || rec.status === STATUS.PUBLISHED){
+    if (!rec.approval || !rec.approval.by)
+      out.push('status ' + rec.status + ' requires approval.by');
+    if (!rec.approval || !rec.approval.date)
+      out.push('status ' + rec.status + ' requires approval.date');
+  }
+
+  /* A record must give a number somewhere. Which field it is in depends on the
+     route, so the requirement is on the pair, not on either one. */
+  if (rec.dose == null && rec.infusion == null)
+    out.push('record carries neither a dose nor an infusion rate');
+
+  var d = rec.dose || {};
+  if (rec.dose != null){
+    if (d.min == null && d.max == null && d.value == null)
+      out.push('dose carries no number');
+    if (!d.unit) out.push('dose.unit is required');
+    if (!d.basis) out.push('dose.basis is required (per-kg, total, ...)');
+    if (d.min != null && d.max != null && d.min > d.max)
+      out.push('dose.min exceeds dose.max');
+  }
+
+  var inf = rec.infusion || {};
+  if (rec.infusion != null){
+    if (inf.min == null && inf.max == null)
+      out.push('infusion carries no rate');
+    if (!inf.unit) out.push('infusion.unit is required');
+    if (inf.min != null && inf.max != null && inf.min > inf.max)
+      out.push('infusion.min exceeds infusion.max');
+    /* A starting rate outside the range it is a starting rate for is a
+       transcription error, and a silent one: the interface would show both. */
+    if (inf.start != null && inf.min != null && inf.start < inf.min)
+      out.push('infusion.start is below infusion.min');
+    if (inf.start != null && inf.max != null && inf.start > inf.max)
+      out.push('infusion.start is above infusion.max');
+  }
+
+  /* A supplemental or cumulative figure in the wrong unit is the kind of
+     mistake that reads correctly and doses wrongly. */
+  if (rec.supplemental != null){
+    if (!rec.supplemental.unit) out.push('supplemental.unit is required');
+    if (rec.dose && rec.dose.unit && rec.supplemental.unit &&
+        rec.supplemental.unit !== rec.dose.unit)
+      out.push('supplemental.unit (' + rec.supplemental.unit +
+               ') differs from dose.unit (' + rec.dose.unit + ')');
+  }
+  if (rec.cumulative != null && !rec.cumulative.unit)
+    out.push('cumulative.unit is required');
+
+  var el = rec.eligibility || {};
+  if (rec.eligibility != null && el.minAge == null && el.maxAge == null &&
+      el.minWeightKg == null && el.maxWeightKg == null && !el.note)
+    out.push('eligibility carries no criterion');
+  return out;
+}
+
+/* ── 3 · PER-MEDICATION AGE ELIGIBILITY ───────────────────────────────────
+   THE GLOBAL BOOLEAN IS THE THING BEING REPLACED.
+
+   `pediatric = age < 16` decided, for every drug at once, who could see a
+   dose. That is wrong in both directions. A sixteen-year-old having a hernia
+   repair is dosed as an adult for almost everything, and a drug licensed
+   from two years is not suddenly appropriate for a neonate because both are
+   "paediatric".
+
+   So each record carries its own `eligibility`, in the units its source
+   used, and this function answers one question about one record:
+
+     { eligible, reason, code }
+
+   with `code` naming the criterion that failed, so the interface can say
+   "licensed from 2 years" rather than "not available".
+
+   THE AGE COMPARISON IS pediatric-engine.js's. There is exactly one age
+   comparator in this application and it is not reimplemented here.         */
+function ageEligibility(el, patient, PE){
+  var age = PE.normAge(patient && patient.age);
+  if (!age) return { eligible:false, code:'age-required',
+                     reason:'An age is required to check this record.' };
+  if (el.minAge){
+    var c = PE.compareAge(age, el.minAge);
+    if (c === null) return { eligible:false, code:'age-undecidable',
+      reason:'This age cannot be compared exactly with the record\u2019s lower ' +
+             'bound of ' + el.minAge.value + ' ' + el.minAge.unit +
+             '. Enter the age in days.' };
+    /* `inclusive` defaults to true for a lower bound: "from 2 years" admits
+       a child on their second birthday. */
+    if (c < 0 || (c === 0 && el.minAge.inclusive === false))
+      return { eligible:false, code:'below-min-age',
+        reason:'This record applies from ' + el.minAge.value + ' ' +
+               el.minAge.unit + '.' };
+  }
+  if (el.maxAge){
+    var c2 = PE.compareAge(age, el.maxAge);
+    if (c2 === null) return { eligible:false, code:'age-undecidable',
+      reason:'This age cannot be compared exactly with the record\u2019s upper ' +
+             'bound of ' + el.maxAge.value + ' ' + el.maxAge.unit +
+             '. Enter the age in days.' };
+    /* `inclusive` defaults to true for an upper bound: "to 12 years" admits
+       a twelve-year-old, because compareAge() floors to completed units. */
+    if (c2 > 0 || (c2 === 0 && el.maxAge.inclusive === false))
+      return { eligible:false, code:'above-max-age',
+        reason:'This record applies up to ' + el.maxAge.value + ' ' +
+               el.maxAge.unit + '.' };
+  }
+  return { eligible:true };
+}
+
+function weightEligibility(el, patient){
+  var w = patient && patient.weightKg;
+  if (el.minWeightKg == null && el.maxWeightKg == null) return { eligible:true };
+  if (w == null || !(w > 0))
+    return { eligible:false, code:'weight-required',
+             reason:'A weight is required to check this record.' };
+  if (el.minWeightKg != null && w < el.minWeightKg)
+    return { eligible:false, code:'below-min-weight',
+             reason:'This record applies from ' + el.minWeightKg + ' kg.' };
+  if (el.maxWeightKg != null && w > el.maxWeightKg)
+    return { eligible:false, code:'above-max-weight',
+             reason:'This record applies up to ' + el.maxWeightKg + ' kg.' };
+  return { eligible:true };
+}
+
+/* GESTATIONAL AND POSTMENSTRUAL CRITERIA, for the records that carry them.
+   A neonatal record written against postmenstrual age cannot be checked
+   without a gestational age, and the honest answer when one is missing is to
+   ask for it, not to assume term. */
+function maturityEligibility(el, patient, PE){
+  if (el.minPostmenstrualWeeks == null && el.termOnly !== true &&
+      el.minGestationWeeks == null && el.maxGestationWeeks == null)
+    return { eligible:true };
+  var cls = PE.classify(patient);
+
+  /* GESTATIONAL AGE AT BIRTH, for the records written against it. The
+     midazolam sedation infusions split at 32 weeks gestation and give half
+     the dose below it, so a record that carried a gestational bound the gate
+     did not read would hand a 28-week neonate twice its dose. These two
+     branches exist because that record exists. */
+  if (el.minGestationWeeks != null || el.maxGestationWeeks != null){
+    if (cls.gestationWeeks == null)
+      return { eligible:false, code:'gestation-required',
+               reason:'This record is defined by gestational age at birth. Enter it.' };
+    if (el.minGestationWeeks != null && cls.gestationWeeks < el.minGestationWeeks)
+      return { eligible:false, code:'below-min-gestation',
+               reason:'This record applies from ' + el.minGestationWeeks +
+                      ' weeks gestational age at birth.' };
+    /* An upper gestational bound is EXCLUSIVE: "born before 32 weeks" does
+       not include a baby born at 32 weeks, who belongs to the next record. */
+    if (el.maxGestationWeeks != null && cls.gestationWeeks >= el.maxGestationWeeks)
+      return { eligible:false, code:'above-max-gestation',
+               reason:'This record applies to infants born before ' +
+                      el.maxGestationWeeks + ' weeks gestation.' };
+  }
+
+  if (el.termOnly === true){
+    if (cls.premature === null)
+      return { eligible:false, code:'gestation-required',
+               reason:'This record applies to term infants. Enter the gestational age at birth.' };
+    if (cls.premature === true)
+      return { eligible:false, code:'preterm-excluded',
+               reason:'This record applies to term infants only.' };
+  }
+  if (el.minPostmenstrualWeeks != null){
+    if (cls.postmenstrualWeeks == null)
+      return { eligible:false, code:'pma-required',
+               reason:'This record is defined by postmenstrual age. Enter the ' +
+                      'gestational age at birth.' };
+    if (cls.postmenstrualWeeks < el.minPostmenstrualWeeks)
+      return { eligible:false, code:'below-min-pma',
+               reason:'This record applies from ' + el.minPostmenstrualWeeks +
+                      ' weeks postmenstrual age.' };
+  }
+  return { eligible:true };
+}
+
+/* recordEligibility(record, patient)
+     -> { eligible, actionable, code, reason, status }
+
+   `eligible` is about the PATIENT. `actionable` is about the RECORD'S state
+   and is false for everything that is not published, however well it fits.
+   Both are reported, because a reviewer needs to see that a record would
+   have matched, and a clinician must not be shown it until it is live.     */
+function recordEligibility(rec, patient){
+  var PE = global.PediatricEngine;
+  if (!PE) return { eligible:false, actionable:false, code:'engine-missing',
+                    reason:'The pediatric engine is not loaded.' };
+  var el = (rec && rec.eligibility) || {};
+  var chain = [ageEligibility(el, patient, PE),
+               weightEligibility(el, patient),
+               maturityEligibility(el, patient, PE)];
+  for (var i = 0; i < chain.length; i++){
+    if (!chain[i].eligible)
+      return { eligible:false, actionable:false, code:chain[i].code,
+               reason:chain[i].reason, status:rec && rec.status };
+  }
+  return { eligible:true, actionable:isActionable(rec), code:null,
+           reason:isActionable(rec) ? null
+                : 'This record is ' + (STATUS_LABEL[rec.status] || rec.status).toLowerCase() +
+                  ' and is not yet released for clinical use.',
+           status:rec && rec.status };
+}
+
+/* ── THE TRANSITIONAL ADULT THRESHOLD ─────────────────────────────────────
+   The clinical owner has set the general classification boundary at 18, and
+   has required that 16- and 17-year-olds keep the dosing coverage they have
+   today until per-medication eligibility is in place for them.
+
+   Those two requirements conflict unless the threshold is written down
+   somewhere explicit, because the legacy adult records in clinical-index.js
+   are admitted by `pop.adult`, which engine.html derives from `age >= 16`.
+   Flipping that to 18 would withhold all 56 adult records from a
+   seventeen-year-old overnight.
+
+   So the legacy threshold stays at 16 and is NAMED here rather than left
+   implicit in an expression. It is a property of the LEGACY store, not a
+   clinical claim about adolescence, and each new record in this file states
+   its own bounds instead of inheriting it.                                 */
+var LEGACY_ADULT_FROM_YEARS = 16;
+
+/* ── 4 · THE STORE ────────────────────────────────────────────────────────
+   Empty of published records, and that is the current clinical state rather
+   than an oversight. Records are added here as evidence is verified, and
+   each one enters at `evidence-verified` or below. None may be moved to
+   `clinician-approved` except by the clinical owner.                       */
+var RECORDS = [];
+
+function all(){ return RECORDS.slice(); }
+function byStatus(s){ return RECORDS.filter(function(r){ return r.status === s; }); }
+function forDrug(drugId){
+  return RECORDS.filter(function(r){ return r.drug === drugId; });
+}
+/* Published records this patient is eligible for, which is the only list a
+   clinical surface may render. Returns [] today, by construction. */
+function actionableFor(patient, drugId){
+  return RECORDS.filter(function(r){
+    if (drugId && r.drug !== drugId) return false;
+    if (!isActionable(r)) return false;
+    return recordEligibility(r, patient).eligible;
+  });
+}
+/* Everything a REVIEWER should see for this patient: records that fit, in
+   any state, each annotated with why it is or is not live. */
+function reviewableFor(patient, drugId){
+  return RECORDS.filter(function(r){ return !drugId || r.drug === drugId; })
+    .map(function(r){
+      var v = recordEligibility(r, patient);
+      return { record:r, eligible:v.eligible, actionable:v.actionable,
+               reason:v.reason, code:v.code };
+    });
+}
+
+function coverage(){
+  var c = { total:RECORDS.length };
+  STATUS_ORDER.forEach(function(s){ c[s] = byStatus(s).length; });
+  c.actionable = RECORDS.filter(isActionable).length;
+  return c;
+}
+
+global.PediatricRecords = {
+  STATUS:STATUS, STATUS_ORDER:STATUS_ORDER, STATUS_LABEL:STATUS_LABEL,
+  isActionable:isActionable, isReviewable:isReviewable,
+  REQUIRED:REQUIRED, validateRecord:validateRecord,
+  ageEligibility:ageEligibility, weightEligibility:weightEligibility,
+  maturityEligibility:maturityEligibility, recordEligibility:recordEligibility,
+  LEGACY_ADULT_FROM_YEARS:LEGACY_ADULT_FROM_YEARS,
+  RECORDS:RECORDS, all:all, byStatus:byStatus, forDrug:forDrug,
+  actionableFor:actionableFor, reviewableFor:reviewableFor, coverage:coverage
+};
+})(typeof window !== 'undefined' ? window : this);
