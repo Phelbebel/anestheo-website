@@ -19,25 +19,25 @@
      WHEN A DEPLOY CHANGES ANY LOCALLY CACHED LIVE TOOLS DEPENDENCY, ADVANCE
      THIS TOKEN — one value, the same on every local asset below. Third-party
      CDN URLs are not ours to version and are left alone. -->
-<script src="/supabase.js?v=2026.12.20-01"></script>
-<script src="/auth.js?v=2026.12.20-01"></script>
-<script src="/navbar.js?v=2026.12.20-01"></script>
+<script src="/supabase.js?v=2026.12.21-01"></script>
+<script src="/auth.js?v=2026.12.21-01"></script>
+<script src="/navbar.js?v=2026.12.21-01"></script>
 <!-- Loaded BEFORE clinical-index.js. The classifier, the input validator and
      the infusion arithmetic hold no dose and no drug, so nothing downstream
      can be made to depend on a clinical record that has not been reviewed. -->
-<script src="/pediatric-engine.js?v=2026.12.20-01"></script>
-<script src="/clinical-index.js?v=2026.12.20-01"></script>
-<script src="/clinical-search.js?v=2026.12.20-01"></script>
-<script src="/procedures.js?v=2026.12.20-01"></script>
-<script src="/growth-reference.js?v=2026.12.20-01"></script>
-<script src="/new-patient.js?v=2026.12.20-01"></script>
-<script src="/induction-catalog.js?v=2026.12.20-01"></script>
-<script src="/induction.js?v=2026.12.20-01"></script>
-<script src="/evidence-api.js?v=2026.12.20-01"></script>
-<script src="/evidence-drawer.js?v=2026.12.20-01"></script>
-<link rel="stylesheet" href="/styles.css?v=2026.12.20-01">
-<link rel="stylesheet" href="/new-patient.css?v=2026.12.20-01">
-<link rel="stylesheet" href="/live-tools.css?v=2026.12.20-01">
+<script src="/pediatric-engine.js?v=2026.12.21-01"></script>
+<script src="/clinical-index.js?v=2026.12.21-01"></script>
+<script src="/clinical-search.js?v=2026.12.21-01"></script>
+<script src="/procedures.js?v=2026.12.21-01"></script>
+<script src="/growth-reference.js?v=2026.12.21-01"></script>
+<script src="/new-patient.js?v=2026.12.21-01"></script>
+<script src="/induction-catalog.js?v=2026.12.21-01"></script>
+<script src="/induction.js?v=2026.12.21-01"></script>
+<script src="/evidence-api.js?v=2026.12.21-01"></script>
+<script src="/evidence-drawer.js?v=2026.12.21-01"></script>
+<link rel="stylesheet" href="/styles.css?v=2026.12.21-01">
+<link rel="stylesheet" href="/new-patient.css?v=2026.12.21-01">
+<link rel="stylesheet" href="/live-tools.css?v=2026.12.21-01">
 <style>
 *,*::before,*::after{box-sizing:border-box;}
 /* clip, NOT hidden. overflow-x:hidden computes overflow-y to auto, which makes
@@ -233,6 +233,15 @@ html,body{background:var(--ground);}
 .crisis-num{flex-shrink:0;width:20px;height:20px;border-radius:50%;background:rgba(192,57,43,.25);color:#ff9b86;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:1px;}
 .crisis-dose{display:flex;justify-content:space-between;gap:12px;font-size:13px;padding:6px 0;border-bottom:1px solid rgba(255,255,255,.05);}
 .crisis-dose span{color:#cfe;} .crisis-dose b{color:#fff;font-weight:700;text-align:right;}
+/* Why a crisis protocol is quoting per-kg figures instead of this patient's
+   doses. Same grammar as the patient-setup validation banner (.ptv-err /
+   .ptv-warn) so the two read as one statement about one patient, and sitting
+   directly above the dose rows it qualifies. */
+.crisis-wtbad,.crisis-wtwarn{font-size:12px;line-height:1.5;margin:0 0 8px;
+  padding:9px 11px;border-radius:var(--radius-sm);}
+.crisis-wtbad{background:rgba(214,96,96,.12);border:1px solid rgba(214,96,96,.42);color:#F0A9A9;}
+.crisis-wtwarn{background:rgba(240,198,116,.10);border:1px solid rgba(240,198,116,.34);color:#E8C98A;}
+.crisis-wtbad b,.crisis-wtwarn b{color:#fff;font-weight:700;}
 .crisis-emg-t{font-size:17px;font-weight:700;color:#fff;margin-top:4px;}
 .crisis-emg-t span{display:block;font-size:12px;font-weight:500;color:#ff9b86;margin-top:1px;}
 /* TCI / Sedation reference panel (reuses crisis tab/dose styles) */
@@ -482,9 +491,22 @@ table.dtab tbody tr.dtab-r.alt:hover td{background:rgba(255,255,255,.032);}
    characters — three times the next longest — and in a full-width table cell
    at 1536px it set as one dense block running the width of the screen. The
    constraint is on the LINE LENGTH, which is the thing that makes prose
-   readable, and it is a max so nothing is forced wider: below ~78ch the row
-   still governs and the phone layout is untouched. */
-.dtab-warn > span:last-child{max-width:78ch;}
+   readable, and it is a max so nothing is forced wider: below ~68ch the row
+   still governs and the phone layout is untouched.
+
+   ── 68ch, NOT 78ch ────────────────────────────────────────────────────
+   78ch was never the measure this rule intended. The suite that landed in
+   the same commit as this declaration asserts the rendered line at 520px or
+   less, and 78ch has never been anywhere near it: `ch` on this element is
+   7.586px, so 78ch sets 591.7px and the assertion has failed on every run
+   since the day both were written. One of the two numbers was wrong and it
+   was this one — 78ch is at the far edge of the readable range, while the
+   520px the test asks for is about 68 characters, which is inside the
+   classic 45-to-75 band and is what "a readable measure" means.
+
+   68 × 7.586 = 515.9px, under the cap with a 4px margin. The test is
+   unchanged: it asked for the right thing and was right to fail. */
+.dtab-warn > span:last-child{max-width:68ch;}
 .dtab-warn.crit{color:#ffb3a3;background:rgba(255,110,90,.09);border-left-color:#ff8a72;
   font-weight:600;}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
@@ -816,6 +838,11 @@ table.dtab-red .dtab-dose{width:18%;}
 .wsc-note{margin:0 12px 12px;padding:9px 11px;font-size:10.5px;color:#a4837c;
   line-height:1.5;background:rgba(0,0,0,.22);border:1px solid rgba(255,110,90,.14);
   border-radius:var(--radius-sm);}
+/* The rail is quoting a dose the validator has a question about. Same amber
+   as the patient-setup warning, so one patient reads as one statement. */
+.wsc-note-warn{color:#E8C98A;background:rgba(240,198,116,.10);
+  border-color:rgba(240,198,116,.34);}
+.wsc-note-warn b{color:#fff;font-weight:700;}
 
 @media(max-width:1179px){
   /* single-column collapse is in live-tools.css with the rest of the shell */
@@ -3428,11 +3455,82 @@ function neoETT(wt){
 function ageValueOk(y){ return y != null && isFinite(y) && y >= 0; }
 function weightValueOk(w){ return w != null && isFinite(w) && w > 0; }
 function caseReadyFrom(y, w){ return ageValueOk(y) && weightValueOk(w); }
-/* The same question asked of the live form rather than of two values. */
-function ltCaseReady(){
-  var a = ageCanon();
-  return caseReadyFrom(a ? a.years : null, num('i-weight'));
+
+/* ── ONE VERDICT ON THE PATIENT, AND EVERY CALCULATION ASKS IT ───────────
+   The predicates above answer "are these two values shaped like a patient".
+   They do not answer "could these values describe a human being", and the
+   difference mattered. PediatricEngine.validatePatient() rejects an
+   8-year-old weighing 500 kg; compute() honoured that and withheld the
+   induction cockpit; and the Crisis Center went on multiplying by 500 —
+   750 mL of lipid emulsion over one minute, 5000 mg of dantrolene, 8000 mg
+   of sugammadex, 1000 mmol of bicarbonate, under a heading that read
+   "Drug doses (for 500 kg)". Three emergency surfaces read #i-weight
+   straight out of the DOM through crisisWeight() and asked nothing further.
+
+   There is now ONE reader of the patient fields and ONE verdict, and every
+   surface that multiplies a dose by a weight takes its weight from here.
+   Nothing reads #i-weight for arithmetic any more.
+
+     canDose    a weight is present, positive and inside the plausible range,
+                and the age — which chooses every band — is either absent or
+                sound. This is the gate on weight-based arithmetic.
+     caseReady  canDose and an age is actually present. This is the gate on
+                the induction workstation, and it is exactly what compute()
+                has always meant by the term.
+     withheld   WHY a patient-specific dose is not being shown, so a surface
+                can say so rather than fall silent or, far worse, default.
+
+   A BAD HEIGHT IS NOT A BAD PATIENT. It takes its own derivations with it
+   and nothing else, exactly as a height that was never entered does. That is
+   compute()'s existing rule and it is preserved here rather than tightened:
+   a mistyped height must not remove a dantrolene dose.
+
+   THIS FUNCTION DOES NOT CACHE. It is called on keystrokes and on crisis
+   renders, a few times each, and a cache keyed on the inputs is one more
+   thing that can hold a value the fields no longer contain. */
+function fieldVal(id){
+  var el = ge(id);
+  return el ? String(el.value == null ? '' : el.value).trim() : '';
 }
+function patientValidity(){
+  var ageC = ageCanon();
+  var wRaw = fieldVal('i-weight'), hRaw = fieldVal('i-height');
+  var wt = wRaw === '' ? null : parseFloat(wRaw); if (wt != null && isNaN(wt)) wt = null;
+  var ht = hRaw === '' ? null : parseFloat(hRaw); if (ht != null && isNaN(ht)) ht = null;
+  var V = (window.PediatricEngine && window.PediatricEngine.validatePatient)
+    ? window.PediatricEngine.validatePatient({
+        age:(ageC ? { value:ageC.value, unit:ageC.unit } : null),
+        weightKg:wt, heightCm:ht })
+    : { ok:true, errors:[], warnings:[], issues:[] };
+  var bad = {};
+  for (var vi = 0; vi < V.errors.length; vi++) bad[V.errors[vi].field] = true;
+  var canDose = weightValueOk(wt) && !bad.weight && !bad.age;
+  return {
+    validation: V, errors: V.errors, warnings: V.warnings, issues: V.issues,
+    bad: bad, age: ageC,
+    /* THE ONLY WEIGHT ANY CALCULATION MAY USE. Null is not "no patient" —
+       it is "no weight you are allowed to multiply by", and every caller
+       already has a per-kg answer for that case. */
+    weightKg: canDose ? wt : null,
+    heightCm: bad.height ? null : ht,
+    canDose: canDose,
+    caseReady: canDose && !!ageC && ageValueOk(ageC.years),
+    withheld: canDose ? null
+            : wRaw === ''                          ? 'no-weight'
+            : (!weightValueOk(wt) || bad.weight)    ? 'weight'
+            :                                        'age',
+    /* The warnings a dose surface should repeat: a weight that is unusual
+       for the stage is the commonest unit slip in this form and the crisis
+       panel used to show adult doses on an infant without a word. */
+    doseWarnings: V.warnings.filter(function(w){
+      return w.field === 'weight' || w.field === 'age';
+    })
+  };
+}
+window.patientValidity = patientValidity;
+
+/* The same question asked of the live form rather than of two values. */
+function ltCaseReady(){ return patientValidity().caseReady; }
 window.ltCaseReady = ltCaseReady;
 
 /* ── PAEDIATRIC WORKING VALUES, ONE COPY EACH ───────────────────────────
@@ -3632,25 +3730,21 @@ function compute(){
      The engine is loaded ahead of this file, but compute() runs on input and
      a missing script must not take the page down, so the call is guarded and
      the previous behaviour is the fallback. */
-  var VP = (window.PediatricEngine && window.PediatricEngine.validatePatient)
-    ? window.PediatricEngine.validatePatient({
-        age:(ageC ? { value:ageC.value, unit:ageC.unit } : null),
-        weightKg:wt, heightCm:ht })
-    : { ok:true, errors:[], warnings:[], issues:[] };
-  var vBad = {};
-  for (var vi = 0; vi < VP.errors.length; vi++) vBad[VP.errors[vi].field] = true;
+  var PV = patientValidity();
+  var VP = PV.validation, vBad = PV.bad;
   renderInputValidation(VP);
   /* A height that cannot be true is treated as a height that is not there.
      ht is used by every anthropometric derivation below and by nothing else. */
   if (vBad.height) ht = null;
 
-  var caseReady = caseReadyFrom(age, wt) && !vBad.age && !vBad.weight;
+  var caseReady = PV.caseReady;
   var fullAnthro = caseReady && !!sex && ht != null;
   if(!caseReady){
     window.patientContext = buildPatientContext({
       ageYears:age, ageDays:(ageC?ageC.days:null),
       ageValue:(ageC?ageC.value:null), ageUnit:(ageC?ageC.unit:null), sex:sex,
-      height:ht, weight:wt, asa:ge('i-asa').value, procedure:ge('i-proc').value,
+      height:ht, weight:wt, weightUsable:PV.weightKg,
+      asa:ge('i-asa').value, procedure:ge('i-proc').value,
       estimatedWeight:PT_EST.weight, estimatedHeight:PT_EST.height });
     renderPatientStrip(); renderContextStrip(); renderProcNotice(); renderProcState(); renderPedsEstimate();
     /* ONE PATIENT-START SURFACE, NOT TWO. This panel used to restate what the
@@ -3662,6 +3756,19 @@ function compute(){
     out.innerHTML='<div class="empty-state empty-min"><p><b>Enter age and weight</b>'+
       'Those two values open the induction workstation. Sex and height add the '+
       'measurements that need them.</p></div>';
+    /* ── NO STALE DOSE SURVIVES A PATIENT CHANGE ────────────────────────
+       The Crisis Center rail lives OUTSIDE #output. compute() replaces
+       #output wholesale on every keystroke, so the induction cockpit and the
+       TIVA panel cannot go stale — but the rail was re-rendered from the
+       full-anthropometrics branch only, and this is the branch a patient
+       falls into when their weight becomes invalid or is cleared. Change a
+       25 kg child's weight to 500 kg and the rail went on offering 37.5 mL
+       of lipid and 62.5 mg of dantrolene for a patient the page had just
+       rejected; clear the patient entirely and the previous patient's doses
+       stayed on screen indefinitely.
+
+       Every exit path now refreshes every patient-dependent panel. */
+    refreshPatientPanels();
     return;
   }
   if(!fullAnthro){
@@ -3680,7 +3787,7 @@ function compute(){
     var _rEbv  = (age < 16) ? wt*pedsEbvPerKg(ageC.days, age) : null;
     window.patientContext = buildPatientContext({
       ageYears:age, ageDays:ageC.days, ageValue:ageC.value, ageUnit:ageC.unit,
-      sex:sex, height:ht, weight:wt,
+      sex:sex, height:ht, weight:wt, weightUsable:PV.weightKg,
       asa:ge('i-asa').value, procedure:ge('i-proc').value,
       estimatedWeight:PT_EST.weight, estimatedHeight:PT_EST.height,
       derived:{ ebv:(_rEbv!=null?r0(_rEbv):null), maint:r0(maint421(wt)),
@@ -3712,6 +3819,7 @@ function compute(){
        panels — they are the height/sex calculations that are waiting. The
        attribute is what reveals the host, so the attribute is set. */
     out.setAttribute('data-domain','induction');
+    refreshPatientPanels();   /* the rail quotes this patient's rescue doses */
     return;
   }
   var isPeds=age<16;
@@ -4451,7 +4559,7 @@ function compute(){
       _pedsLMA = _pw.lma || null, _pedsIgel = _pw.igel || null;
   window.patientContext = buildPatientContext({
     ageYears:age, ageDays:ageC.days, ageValue:ageC.value, ageUnit:ageC.unit,
-    sex:sex, height:ht, weight:wt,
+    sex:sex, height:ht, weight:wt, weightUsable:PV.weightKg,
     asa:ge('i-asa').value, procedure:ge('i-proc').value,
     estimatedWeight:PT_EST.weight, estimatedHeight:PT_EST.height,
     derived:{ bmi:r1(bmi), ibw:r0(ibw), lbw:r0(lbw), abw:r0(abw),
@@ -4579,7 +4687,15 @@ function compute(){
   var w0 = crisisWeight();
   var crisisCardBody =
     '<div class="helper">Tap a protocol — it expands here with weight-based doses. No navigation.</div>'+
-    '<div class="crisis-wt-inline">'+(w0?('Doses for <b>'+w0+' kg</b>'):'Enter patient weight for weight-based doses — showing per-kg guidance.')+'</div>'+
+    /* "Enter patient weight" was printed whenever crisisWeight() came back
+       empty, which after the validation fix also covers a weight that was
+       entered and rejected. Telling a clinician to enter a weight they can
+       see in the form is the wrong instruction, so the two states are
+       distinguished here. */
+    '<div class="crisis-wt-inline">'+(w0?('Doses for <b>'+w0+' kg</b>')
+      : (patientValidity().withheld === 'no-weight'
+          ? 'Enter patient weight for weight-based doses — showing per-kg guidance.'
+          : 'Patient weight is not usable — showing per-kg guidance. Correct it in Patient Setup.'))+'</div>'+
     '<div class="crisis-tabs" id="crisis-tabs-inline">'+
       CRISIS.map(function(c,i){ return '<button class="crisis-tab'+(i===_crisisIdx?' on':'')+'" onclick="crisisInline('+i+')">'+c[1]+'</button>'; }).join('')+
     '</div>'+
@@ -5982,8 +6098,26 @@ function opaPeds(age){ if(age<0.5)return '000 – 00'; if(age<1)return '0'; if(a
 function npaPeds(age){ if(age<1)return '3.0 – 3.5 mm'; if(age<6)return '4.0 – 5.0 mm'; return '5.0 – 6.0 mm'; }
 
 // ── CRISIS CENTER (always available, weight-aware) ──
-function crisisWeight(){ var w=parseFloat((ge('i-weight')||{}).value); return (w&&w>0)?w:null; }
-function dz(perKg, unit, cap){ var w=crisisWeight(); if(!w) return '— ('+perKg+' '+unit+'/kg)'; var v=perKg*w; if(cap&&v>cap)v=cap; return Math.round(v*10)/10+' '+unit; }
+/* THE EMERGENCY WEIGHT IS THE VALIDATED WEIGHT, AND THERE IS NO OTHER.
+   This read #i-weight directly and asked only `w > 0`, which is how an
+   8-year-old at 500 kg — rejected by the validator, cockpit suppressed,
+   banner on screen — still produced 750 mL of lipid emulsion and 5000 mg of
+   dantrolene here. It now returns the one weight the page is allowed to
+   multiply by, and null when there is none. Null is not a failure state:
+   every dose below already has a per-kg answer for it. */
+function crisisWeight(){ return patientValidity().weightKg; }
+/* A WITHHELD DOSE IS AN EM DASH, NOT THE RATE PRINTED TWICE. This returned
+   "— (2.5 mg/kg)" and every one of the eight call sites below already writes
+   the per-kg rate immediately before it, so a protocol with no usable weight
+   read "2.5 mg/kg ≈ — (2.5 mg/kg)". The bicarbonate line, which concatenates
+   two of these, read "1–2 mmol/kg ≈ — (1 mmol/kg)— (2 mmol/kg)". That was
+   tolerable while the only way to reach it was leaving the weight blank; it
+   is not tolerable now that a rejected weight lands here too.
+   NO ARITHMETIC CHANGES. This is what the withheld state prints. */
+function dz(perKg, unit, cap){ var w=crisisWeight(); if(!w) return '—'; var v=perKg*w; if(cap&&v>cap)v=cap; return Math.round(v*10)/10+' '+unit; }
+/* A range is one withheld value, not two. */
+function dzR(lo, hi, unit){ var w=crisisWeight(); if(!w) return '—';
+  return dz(lo,unit)+'–'+dz(hi,unit); }
 var CRISIS = [
   ['last','LAST','Lipid rescue protocol', function(w){ return {
     steps:['Stop injection. Call for help + LAST cart.','Manage airway, 100% O₂; avoid hyperventilation.','Seizures: benzodiazepines (avoid large propofol if unstable).',
@@ -5991,7 +6125,7 @@ var CRISIS = [
     doses:[['Lipid 20% bolus','1.5 mL/kg ≈ '+dz(1.5,'mL')+' over 1 min'],['Lipid 20% infusion','0.25 mL/kg/min ≈ '+dz(0.25,'mL/min')],['Repeat bolus (refractory)','×1–2; max ~12 mL/kg'],['Adrenaline (if arrest)','≤1 mcg/kg ≈ '+dz(1,'mcg')]]};}],
   ['mh','Malignant Hyperthermia','Dantrolene protocol', function(w){ return {
     steps:['Stop volatile + succinylcholine. Call for help + MH kit.','100% O₂ high flow; hyperventilate. Insert charcoal filters / change circuit.','Dantrolene 2.5 mg/kg IV, repeat to effect (up to 10 mg/kg).','Active cooling; treat hyperkalemia, arrhythmias, acidosis.','Monitor ETCO₂, core temp, K⁺, CK, myoglobin; promote diuresis.'],
-    doses:[['Dantrolene initial','2.5 mg/kg ≈ '+dz(2.5,'mg')],['Dantrolene repeat','up to 10 mg/kg total ≈ '+dz(10,'mg')],['Bicarbonate','1–2 mmol/kg ≈ '+dz(1,'mmol')+'–'+dz(2,'mmol')],['Insulin+glucose (K⁺)','10 U + 25 g dextrose']]};}],
+    doses:[['Dantrolene initial','2.5 mg/kg ≈ '+dz(2.5,'mg')],['Dantrolene repeat','up to 10 mg/kg total ≈ '+dz(10,'mg')],['Bicarbonate','1–2 mmol/kg ≈ '+dzR(1,2,'mmol')],['Insulin+glucose (K⁺)','10 U + 25 g dextrose']]};}],
   ['brady','Bradycardia','Atropine / pacing algorithm', function(w){ return {
     steps:['Assess: is patient unstable (hypotension, shock, ↓GCS, ischemia)?','100% O₂; identify cause (hypoxia, vagal, drugs, high spinal).','Atropine 0.5 mg IV, repeat to max 3 mg.','If refractory: adrenaline infusion or transcutaneous pacing.','Treat reversible causes.'],
     doses:[['Atropine','0.5 mg IV (max 3 mg)'],['Adrenaline','2–10 mcg/min infusion'],['Isoprenaline','alternative chronotrope'],['Glycopyrrolate','0.2–0.4 mg IV']]};}],
@@ -6003,7 +6137,12 @@ var CRISIS = [
     doses:[['Adrenaline','1 mg IV q3–5 min'],['Amiodarone','300 mg (then 150 mg)'],['Defibrillation','150–200 J biphasic'],['Pediatric adrenaline','10 mcg/kg ≈ '+dz(10,'mcg')]]};}],
   ['da','Difficult Airway','DAS plan A→D algorithm', function(w){ return {
     steps:['Plan A: optimal laryngoscopy (position, video, bougie) — max 3+1 attempts.','Plan B: supraglottic airway (2nd-gen LMA), max 3 attempts.','Plan C: face-mask ventilation; wake if possible.','Plan D: CICO → front-of-neck access.','Call for help early; maintain oxygenation throughout.'],
-    doses:[['Suggested LMA',lmaForWeight(w||70)],['Sugammadex (rescue)','16 mg/kg ≈ '+dz(16,'mg')],['Maintain SpO₂','nasal O₂ / apnoeic oxygenation'],['Limit attempts','prevent trauma & CICO']]};}],
+    /* NO DEFAULT ADULT WEIGHT. This read lmaForWeight(w||70): with no usable
+       weight it sized the supraglottic airway for a 70 kg adult and said
+       nothing, so a neonate with the weight field still empty was offered a
+       size 4. A device size is withheld when the weight is, exactly as every
+       dose beside it is. */
+    doses:[['Suggested LMA',(w?lmaForWeight(w):'— (sized by weight)')],['Sugammadex (rescue)','16 mg/kg ≈ '+dz(16,'mg')],['Maintain SpO₂','nasal O₂ / apnoeic oxygenation'],['Limit attempts','prevent trauma & CICO']]};}],
   ['cico','CICO (Can\u2019t Intubate Can\u2019t Oxygenate)','Emergency front-of-neck airway', function(w){ return {
     steps:['Declare CICO. Call for help. 100% O₂.','Final attempt at SGA / face-mask if not done.','Scalpel–bougie–tube cricothyroidotomy (adult).','Scalpel: transverse stab through cricothyroid membrane, rotate; bougie; railroad size 6.0 tube.','Confirm with capnography; secure; ventilate.'],
     doses:[['Tube','6.0 mm cuffed (adult FONA)'],['Scalpel','size 10 blade'],['Pediatric','needle technique <8 y; seek expert'],['Confirm','ETCO₂ mandatory']]};}],
@@ -6018,6 +6157,38 @@ var _crisisIdx = 0;
    with the same index into the same CRISIS array and the same crisisWeight(),
    so a protocol cannot say one thing in the panel and another in the preview.
    There is no second crisis dataset and no simplified copy of one. */
+/* ── WHAT THE PANEL SAYS WHEN IT CANNOT USE THE WEIGHT ────────────────────
+   Three states, and the panel has to be explicit about which one it is in,
+   because the steps of the algorithm are useful without a weight and must
+   never be withheld with the doses:
+
+     no weight entered   the pre-existing, correct state. Per-kg guidance.
+     weight unusable     an error the validator raised. The algorithm stays,
+                         the per-kg figures stay, the multiplication does
+                         not, and the panel says why and where to fix it.
+     weight unusual      a WARNING, not an error. 70 kg on an eight-month-old
+                         is almost always an age-unit slip, and this panel
+                         used to print full adult crisis doses on an infant
+                         without a word. The doses are still calculated —
+                         growth-restricted infants and unusual anthropometry
+                         are real and must not be rejected — but the warning
+                         is carried here, beside the numbers it affects. */
+function crisisWeightNote(){
+  var pv = patientValidity();
+  if (pv.withheld === 'weight' || pv.withheld === 'age'){
+    var msg = (pv.errors[0] && pv.errors[0].message) ||
+              'The patient details entered cannot describe a patient.';
+    return '<div class="crisis-wtbad" role="status">' +
+      '<b>No weight-based dose.</b> ' + msg +
+      ' Per-kg figures are shown instead. Correct the ' +
+      (pv.withheld === 'age' ? 'age' : 'weight') + ' in Patient Setup.</div>';
+  }
+  if (pv.weightKg && pv.doseWarnings.length)
+    return '<div class="crisis-wtwarn" role="status"><b>Check the weight.</b> ' +
+      pv.doseWarnings[0].message + '</div>';
+  return '';
+}
+
 function crisisMarkup(i){
   var w = crisisWeight();
   var data = CRISIS[i][3](w);
@@ -6026,11 +6197,32 @@ function crisisMarkup(i){
     steps: '<div class="crisis-sec-t">Immediate actions</div>' + data.steps.map(function(s,si){
       return '<div class="crisis-step"><span class="crisis-num">'+(si+1)+'</span><span>'+s+'</span></div>';
     }).join(''),
-    doses: '<div class="crisis-sec-t">Drug doses'+(w?' (for '+w+' kg)':'')+'</div>' + data.doses.map(function(d){
+    doses: '<div class="crisis-sec-t">Drug doses'+(w?' (for '+w+' kg)':'')+'</div>' +
+      crisisWeightNote() + data.doses.map(function(d){
       return '<div class="crisis-dose"><span>'+d[0]+'</span><b>'+d[1]+'</b></div>';
     }).join('')
   };
 }
+
+/* ── EVERY PATIENT-DEPENDENT PANEL, REFRESHED TOGETHER ────────────────────
+   compute() rebuilds #output, and the induction cockpit, the crisis card and
+   the TIVA panel live inside it. The Crisis Center RAIL does not: it is a
+   sibling of #output and it survives every rebuild, as does the protocol
+   preview a clinician has opened over it. Those are the surfaces that held a
+   previous patient's doses.
+
+   renderCrisisRail() re-renders its own open preview, so this is the whole
+   set. The two inline panels are refreshed only when they are mounted — on
+   the branches where compute() has replaced them with an empty state they do
+   not exist, and rebuilding them is neither possible nor wanted. */
+function refreshPatientPanels(){
+  try { renderCrisisRail(); } catch(e){}
+  var cb = ge('crisis-inline-body');
+  if (cb && cb.innerHTML) { try { crisisInline(_crisisIdx); } catch(e){} }
+  var sb = ge('sed-inline-body');
+  if (sb && sb.innerHTML) { try { sedInline(_sedIdx); } catch(e){} }
+}
+window.refreshPatientPanels = refreshPatientPanels;
 
 function crisisInline(i){
   _crisisIdx = i;
@@ -6274,6 +6466,19 @@ window.wscSet = wscSet;
 function renderCrisisRail(){
   var host = ge('ws-crisis'); if(!host || typeof CRISIS === 'undefined') return;
   var w = (typeof crisisWeight === 'function') ? crisisWeight() : null;
+  /* THE RAIL QUOTES A DOSE, SO IT CARRIES THE DOSE'S WARNING. The Doses view
+     prints each protocol's first rescue dose multiplied by the weight, and it
+     printed "Every dose is weight-aware and uses the current patient" under
+     them whatever the validator had said. A weight the validator is unsure of
+     — 70 kg on an eight-month-old, 12 kg on an adult — produced a confident
+     adult dose with no indication anywhere in this column.
+
+     The protocol panel carries this through crisisWeightNote(); the rail is
+     eight one-line entries with no room for a note per entry, so it goes in
+     the rail's own footnote, where it covers all eight at once. */
+  var _pvRail = patientValidity();
+  var railWarn = (w && _pvRail.doseWarnings.length)
+    ? _pvRail.doseWarnings[0].message : '';
 
   function secondLine(c){
     if(WSC_VIEW === 'protocols') return '';
@@ -6312,8 +6517,17 @@ function renderCrisisRail(){
        protocol turns this same rail into that protocol and Back returns to
        the list. A button that navigates away from the thing you are already
        looking at is a route to nowhere, and it cost 42px of the rail. */
-    '<p class="wsc-note">Emergency protocols and rescue drugs for critical situations. '+
-    'Every dose is weight-aware and uses the current patient.</p>';
+    /* THE NOTE MUST NOT PROMISE WHAT THE RAIL IS NOT DOING. "Every dose is
+       weight-aware and uses the current patient" was printed unconditionally,
+       including while the rail was quoting per-kg figures because the patient
+       had no usable weight. It now states which of the two is true. */
+    '<p class="wsc-note'+(railWarn ? ' wsc-note-warn' : '')+'">'+
+    (railWarn ? '<b>Check the weight.</b> ' + railWarn + ' '
+              : 'Emergency protocols and rescue drugs for critical situations. ')+
+    (w ? 'Every dose is weight-aware and uses the current patient ('+w+' kg).'
+       : (patientValidity().withheld === 'no-weight'
+           ? 'No patient weight entered, so per-kg figures are shown.'
+           : 'The patient weight is not usable, so per-kg figures are shown.'))+'</p>';
 
   /* An open protocol quotes doses for THIS patient, so it is re-rendered when
      the patient changes rather than being left showing the previous weight. */
@@ -6539,6 +6753,17 @@ window.patientContext = null;
 
 function buildPatientContext(o){
   var days = o.ageDays, y = o.ageYears;
+  /* ── THE WEIGHT A RULE MAY BE APPLIED TO, WHICH IS NOT ALWAYS THE WEIGHT
+        THAT WAS TYPED ──────────────────────────────────────────────────
+     anthropometrics.weight is what the clinician entered and it is shown
+     back to them unchanged, because hiding their own typing is how a
+     mistyped field becomes invisible. dosingScalars.tbw is a BASIS FOR
+     ARITHMETIC and it is only ever the validated weight: at 500 kg this
+     published tbw:500 and caseReady:true from the same call that rendered
+     "Weight is outside any plausible human range", so #patientContext told
+     every consumer the case was fine. Callers that do not pass the key keep
+     the previous behaviour exactly. */
+  var wUse = Object.prototype.hasOwnProperty.call(o, 'weightUsable') ? o.weightUsable : o.weight;
   var band = null;
   if (days != null){
     if (days < 28)        band = 'neonate';
@@ -6574,6 +6799,8 @@ function buildPatientContext(o){
     /* ── MEASURED OR ESTIMATED, and which ──────────────────────────────── */
     anthropometrics: {
       weight:o.weight, height:o.height,
+      /* What was entered, and whether the page may calculate with it. */
+      weightUsable:wUse,
       weightSource:(o.weight == null ? null : (o.estimatedWeight ? 'estimated' : 'measured')),
       heightSource:(o.height == null ? null : (o.estimatedHeight ? 'estimated' : 'measured'))
     },
@@ -6593,7 +6820,7 @@ function buildPatientContext(o){
     },
 
     /* ── SCALARS A DOSE MAY BE DEFINED AGAINST ─────────────────────────── */
-    dosingScalars: { tbw:o.weight, ibw:d.ibw, lbw:d.lbw, abw:d.abw, bsa:d.bsa },
+    dosingScalars: { tbw:wUse, ibw:d.ibw, lbw:d.lbw, abw:d.abw, bsa:d.bsa },
 
     /* ── PAEDIATRIC WORKING VALUES ─────────────────────────────────────── */
     pediatric: { ebv:d.ebv, maintenance421:d.maint, ett:d.ett,
@@ -6615,9 +6842,16 @@ function buildPatientContext(o){
        `caseReady` is the new state and it is the weaker, more useful one:
        age and weight, the two values every dose on this page is a function
        of. The induction workstation reads THIS. A calculation that needs a
-       height still asks for a height. */
-    caseReady: caseReadyFrom(y, o.weight),
-    complete: (y != null && !!o.sex && o.height != null && o.weight != null)
+       height still asks for a height.
+
+       THIS WAS THE THIRD DEFINITION OF READINESS AND IT DISAGREED WITH THE
+       OTHER TWO. caseReadyFrom(y, o.weight) looked at the entered weight and
+       nothing else, so an 8-year-old at 500 kg published caseReady:true to
+       induction.js from the very call that had just rejected the patient. It
+       is the validated weight now, which is what the rest of the page means
+       by the word. */
+    caseReady: caseReadyFrom(y, wUse),
+    complete: (y != null && !!o.sex && o.height != null && wUse != null)
   };
 }
 
@@ -8203,7 +8437,9 @@ function sedInline(i){
     'the hypnotic requirement. ' +
     'TIVA with a neuromuscular blocker needs depth-of-anaesthesia monitoring.' +
     (wt ? '<br>Weight-based examples for <b>'+wt+' kg</b>.'
-        : '<br>Enter a weight for weight-based examples, otherwise per-kg ranges are shown.') +
+        : (patientValidity().withheld === 'no-weight'
+            ? '<br>Enter a weight for weight-based examples, otherwise per-kg ranges are shown.'
+            : '<br>The patient weight is not usable, so per-kg ranges are shown. Correct it in Patient Setup.')) +
     '</div></div>';
   body.innerHTML = main + mini + strip +
     foot('Reference and education only, not automatic clinical decision support. ' +

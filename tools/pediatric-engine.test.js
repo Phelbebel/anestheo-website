@@ -221,6 +221,130 @@ for (const u of ['d','w','mo','y','days','weeks','months','years']){
   eq(v.ok, true,            'missing weight is not an error');
   eq(v.canCalculate, false, 'missing weight blocks calculation');
 }
+/* Missing age: a weight alone can still be multiplied by. The Crisis Center
+   is reachable before a full patient has been entered and an mg/kg figure
+   does not need a band. */
+{
+  const v = PE.validatePatient({ weightKg:70 });
+  eq(v.ok, true,            'missing age is not an error');
+  eq(v.canCalculate, false, 'canCalculate still wants an age');
+}
+/* Both missing: nothing to say and nothing to refuse. */
+{
+  const v = PE.validatePatient({});
+  eq(v.ok, true,            'an empty form is not an invalid patient');
+  eq(v.issues.length, 0,    'an empty form raises nothing', JSON.stringify(v.issues));
+  eq(v.canCalculate, false, 'an empty form calculates nothing');
+}
+
+/* ── THE AGE-UNIT SLIP, WHICH USED TO PASS IN SILENCE ───────────────────
+   The stage ceiling covered only the first three months of life, so an adult
+   weight typed against an infant age was returned with NO issues at all and
+   every weight-based surface printed adult doses for an infant. Each of
+   these must raise a warning; none of them may be rejected, because the
+   figures are still the clinician's to confirm. */
+const unitSlips = [
+  [{ age:{value:8,unit:'mo'}, weightKg:70 },  '8 months at 70 kg'],
+  [{ age:{value:1,unit:'y'},  weightKg:70 },  '1 year at 70 kg'],
+  [{ age:{value:2,unit:'y'},  weightKg:60 },  '2 years at 60 kg'],
+  [{ age:{value:5,unit:'y'},  weightKg:120 }, '5 years at 120 kg'],
+  [{ age:{value:11,unit:'y'}, weightKg:95 },  '11 years at 95 kg'],
+  [{ age:{value:4,unit:'y'},  weightKg:3 },   '4 years at 3 kg'],
+  [{ age:{value:9,unit:'y'},  weightKg:4 },   '9 years at 4 kg'],
+];
+for (const [input, label] of unitSlips){
+  const v = PE.validatePatient(input);
+  ok(v.ok, 'unit slip is a warning, not a rejection: ' + label, JSON.stringify(v.errors));
+  ok(v.warnings.some(w => w.field === 'weight' && /for-stage/.test(w.code)),
+     'unit slip is flagged: ' + label, JSON.stringify(v.warnings));
+  eq(v.canCalculate, true, 'unit slip still calculates: ' + label);
+}
+
+/* ── AND THE PATIENTS THAT MUST NOT BE FLAGGED ──────────────────────────
+   A ceiling set to catch a typed-in adult weight is worthless if it also
+   fires on a large child. These are real anthropometrics, including severe
+   childhood obesity and a heavy adolescent, and every one must come back
+   clean. A false warning on a real patient is the same failure as a missing
+   warning on a slip: the banner stops being read. */
+const realPatients = [
+  [{ age:{value:1,unit:'d'},  weightKg:3.4 },  'term newborn'],
+  [{ age:{value:1,unit:'d'},  weightKg:0.6 },  'extremely preterm newborn', true],
+  [{ age:{value:28,unit:'d'}, weightKg:3.2 },  '28-day-old'],
+  [{ age:{value:6,unit:'mo'}, weightKg:7 },    '6-month-old'],
+  [{ age:{value:11,unit:'mo'},weightKg:12 },   '11-month-old, large'],
+  [{ age:{value:1,unit:'y'},  weightKg:12 },   '1-year-old'],
+  [{ age:{value:2,unit:'y'},  weightKg:20 },   '2-year-old, large'],
+  [{ age:{value:3,unit:'y'},  weightKg:18 },   '3-year-old'],
+  [{ age:{value:10,unit:'y'}, weightKg:55 },   '10-year-old'],
+  [{ age:{value:11,unit:'y'}, weightKg:59 },   '11-year-old with obesity'],
+  [{ age:{value:14,unit:'y'}, weightKg:110 },  '14-year-old with obesity'],
+  [{ age:{value:17,unit:'y'}, weightKg:95 },   '17-year-old'],
+  [{ age:{value:35,unit:'y'}, weightKg:80 },   'adult'],
+  [{ age:{value:80,unit:'y'}, weightKg:48 },   'elderly, frail'],
+];
+for (const [input, label, warnAllowed] of realPatients){
+  const v = PE.validatePatient(input);
+  eq(v.ok, true, 'real patient accepted: ' + label, JSON.stringify(v.errors));
+  eq(v.canCalculate, true, 'real patient calculates: ' + label);
+  if (!warnAllowed)
+    ok(!v.warnings.some(w => /for-stage/.test(w.code)),
+       'real patient raises no stage warning: ' + label, JSON.stringify(v.warnings));
+}
+
+/* ── ONE MISTAKE, ONE MESSAGE ───────────────────────────────────────────
+   A weight of 500 kg collected its hard error AND a stage warning, and a
+   negative age — which has no band, so it classifies as a neonate — made
+   every ordinary weight look like a second problem. A cross-check now sits
+   out when either of the fields it compares is already wrong. */
+{
+  const v = PE.validatePatient({ age:{value:8,unit:'y'}, weightKg:500 });
+  ok(v.errors.some(e => e.code === 'weight-implausible'), '500 kg is an error');
+  ok(!v.warnings.some(w => /for-stage/.test(w.code)),
+     'an already-rejected weight is not also warned about',
+     JSON.stringify(v.warnings));
+}
+{
+  const v = PE.validatePatient({ age:{value:-5,unit:'y'}, weightKg:25 });
+  ok(v.errors.some(e => e.code === 'age-negative'), 'negative age is an error');
+  ok(!v.warnings.some(w => /for-stage/.test(w.code)),
+     'a weight is not judged against a stage derived from a rejected age',
+     JSON.stringify(v.warnings));
+}
+/* A bad height does not contaminate the weight's verdict, and vice versa. */
+{
+  const v = PE.validatePatient({ age:{value:8,unit:'y'}, weightKg:25, heightCm:10 });
+  eq(v.ok, false, 'the impossible height is still an error');
+  ok(v.errors.every(e => e.field === 'height'),
+     'only the height is at fault', JSON.stringify(v.errors));
+}
+
+/* ── VALID → INVALID → VALID ────────────────────────────────────────────
+   The validator is pure: the same input must give the same verdict whatever
+   it was asked before it. Nothing is cached and nothing is carried over. */
+{
+  const good = { age:{value:8,unit:'y'}, weightKg:25, heightCm:128 };
+  const bad  = { age:{value:8,unit:'y'}, weightKg:500, heightCm:128 };
+  const a = PE.validatePatient(good);
+  const b = PE.validatePatient(bad);
+  const c = PE.validatePatient(good);
+  eq(a.ok, true,  'valid before');
+  eq(b.ok, false, 'invalid between');
+  eq(c.ok, true,  'valid again');
+  eq(JSON.stringify(a), JSON.stringify(c),
+     'the verdict on an unchanged patient is byte-identical across a bad one');
+}
+/* Switching between a child and an adult, repeatedly, in both directions. */
+{
+  const child = { age:{value:3,unit:'y'}, weightKg:14 };
+  const adult = { age:{value:62,unit:'y'}, weightKg:78 };
+  for (let i = 0; i < 3; i++){
+    const cv = PE.validatePatient(child), av = PE.validatePatient(adult);
+    eq(cv.stage, 'child',  'child classifies as a child on pass ' + i);
+    eq(av.stage, 'adult',  'adult classifies as an adult on pass ' + i);
+    eq(cv.canCalculate, true, 'child calculates on pass ' + i);
+    eq(av.canCalculate, true, 'adult calculates on pass ' + i);
+  }
+}
 
 /* ══ 4 · INFUSION ARITHMETIC ════════════════════════════════════════════ */
 section('4 · infusion and bolus arithmetic');

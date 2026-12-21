@@ -83,7 +83,7 @@ const BTNS = `(() => [...document.querySelectorAll('.btn-teal')].map(n => {
            h:Math.round(r.height), visible:r.width > 0 && r.height > 0 }; }))()`;
 
 (async () => {
-  const b = await chromium.launch({ executablePath:'/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+  const b = await chromium.launch({ executablePath: process.env.PW_CHROME || '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
 
   /* ── 1 · why the ink alone could not fix it ─────────────────────────── */
   console.log('\n1 · No single ink fits the old gradient');

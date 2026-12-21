@@ -108,7 +108,7 @@ async function lifecyclePage(b, stub) {
 const RAW_PG = 'permission denied for function patient_lifecycle_eligibility';
 
 (async () => {
-  const b = await chromium.launch({ executablePath:'/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+  const b = await chromium.launch({ executablePath: process.env.PW_CHROME || '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
 
   /* ══ 1 · the migration grants exactly the intended set ═══════════════════ */
   console.log('\n1 · Migration — only the documented browser RPCs');

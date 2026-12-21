@@ -60,7 +60,7 @@ async function open(b, url, profile, opts) {
 const where = pg => pg.evaluate(() => location.pathname);
 
 (async () => {
-  const b = await chromium.launch({ executablePath:'/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+  const b = await chromium.launch({ executablePath: process.env.PW_CHROME || '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
 
   // ══ 1. WHO REACHES WHICH SURFACE ═════════════════════════════════════════
   const SURFACES = [

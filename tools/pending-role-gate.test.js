@@ -119,7 +119,7 @@ const PUBLIC_AREA   = ['/index.html','/patients.html','/videos.html',
                        '/engine.html','/scores.html','/references.html','/ask.html'];
 
 (async () => {
-  const b = await chromium.launch({ executablePath:'/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+  const b = await chromium.launch({ executablePath: process.env.PW_CHROME || '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
 
   // ── 1 · THE FIVE CASES, NAMED ───────────────────────────────────────────
   console.log('\n── the five required cases ──');

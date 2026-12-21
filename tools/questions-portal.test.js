@@ -148,7 +148,7 @@ const PDOC    = { email:'d@e.com',  role:'doctor', verification_status:'pending'
 const ADMIN   = { email:'a@e.com',  role:'admin',  verification_status:'not_required', is_admin:true, full_name:'Ada Admin' };
 
 (async () => {
-  const b = await chromium.launch({ executablePath:'/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+  const b = await chromium.launch({ executablePath: process.env.PW_CHROME || '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
 
   /* ══ 1 · THE POLICY MODEL ═══════════════════════════════════════════════ */
   console.log('\n1 · v9_7 policies, evaluated per identity');

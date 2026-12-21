@@ -142,7 +142,7 @@ async function openEngine(b, viewport) {
   t('Live Tools hands it the band it already used',
     /pediatric\s*:\s*pedsFlag/.test(ENGC));
 
-  const b = await chromium.launch({ executablePath:'/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+  const b = await chromium.launch({ executablePath: process.env.PW_CHROME || '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
   try {
     const s = await openEngine(b);
 

@@ -85,7 +85,7 @@ const readVideos = pg => pg.evaluate(() => {
 });
 
 (async () => {
-  const b = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+  const b = await chromium.launch({ executablePath: process.env.PW_CHROME || '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
 
   /* ── 1 · real IDs in, real embeds out ─────────────────────────────────── */
   console.log('\n── a working feed produces real embeds ──');

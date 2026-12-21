@@ -98,7 +98,7 @@ const fill = (pg, o) => pg.evaluate(o => {
   /* ── 2. NAVIGATION IS HONEST ─────────────────────────────────────────
      Every entry resolves to a workspace that renders panels. Nothing is
      listed to match a picture. */
-  const b = await chromium.launch({ executablePath:'/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+  const b = await chromium.launch({ executablePath: process.env.PW_CHROME || '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
   try {
     /* 1536, NOT 1440. The airway sits beside the drug board only while the
        board can still hold four cards at the approved 112px width, which the

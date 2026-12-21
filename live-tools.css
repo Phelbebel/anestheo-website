@@ -3169,8 +3169,25 @@ body .eng-wrap .tb-g b{
    ran to five lines and the tallest card reached 122.5px against a 110px
    cockpit ceiling. 9.5px is the largest size that holds every card inside it
    (105.1px). The colour is untouched — it was never the size carrying the
-   contrast: #C4D0D7 measures 5.9:1 washed at any size. */
-body .eng-wrap .tb-c-u{color:var(--lt-text-meta); font-size:9.5px; font-weight:700;}
+   contrast: #C4D0D7 measures 5.9:1 washed at any size.
+
+   ── AND THE TRACKING, WHICH THE SIZE FIX MISSED ───────────────────────
+   9.5px did not in fact hold every card inside 110px: the premedication row
+   measured 117px and the suite has been failing on it. The 110px ceiling was
+   being blown by the same lidocaine label, still at five lines, because the
+   inherited letter-spacing of .04em adds 0.38px to each of 57 uppercase
+   characters — about three characters' worth of width per line, which is
+   exactly the margin between four lines and five.
+
+   .02em is the fix, and it is the whole fix: the context line goes to four
+   lines, the tallest row to 105px, and the label is still rendered IN FULL.
+   NOTHING IS CLIPPED AND NOTHING IS ABBREVIATED. "(off-label)" is a
+   disclosure, so the alternatives that would also have passed — clamping
+   this line to two lines as the narrow-viewport rule does, or shortening the
+   dose label in clinical-index.js — were not available. The font size is not
+   reduced further either; 9.5px is the floor this line already sits on. */
+body .eng-wrap .tb-c-u{color:var(--lt-text-meta); font-size:9.5px; font-weight:700;
+  letter-spacing:.02em;}
 body .eng-wrap .tb-c-r{color:var(--lt-text-label);}
 body .eng-wrap .tb-c-cov{color:var(--lt-text-meta);}
 

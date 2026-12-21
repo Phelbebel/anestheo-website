@@ -274,9 +274,40 @@ function consistencyIssues(stage, weight, height, ageYears){
      less than a newborn, is a unit or an age-unit error far more often than
      it is a patient. The thresholds are set where no real patient lives. */
   if (stage && weight != null){
-    if ((stage === 'term-neonate' || stage === 'young-infant') && weight > 15)
+    /* ── THE CEILING ONLY EXISTED FOR THE FIRST THREE MONTHS ────────────
+       This rule covered term-neonate and young-infant and stopped there, so
+       "8 months, 70 kg" and "1 year, 70 kg" — the commonest age-unit slip
+       there is, a weight typed for the adult the clinician had in mind — were
+       returned with no issues at all. The Crisis Center then printed 175 mg
+       of dantrolene and a 105 mL lipid bolus for an infant and said nothing,
+       because a panel can only repeat a warning the validator raises.
+
+       THESE ARE UNIT-SLIP DETECTORS, NOT CLINICAL LIMITS, and they are
+       warnings in every case: nothing is rejected, no dose is withheld, and
+       the calculation proceeds. Each threshold is set roughly at twice the
+       97th centile for the band, which is far outside any growth chart and
+       well clear of severe childhood obesity, so a real patient — including
+       a large one — is not flagged. Adolescents have no ceiling at all,
+       because the weights in question are ordinary at that age.
+
+       A CEILING IS NOT A CENTILE. No growth-reference data is asserted here
+       and none is needed: the question is whether the number could have come
+       from the wrong field or the wrong unit, not what a child should weigh. */
+    var CEIL = { 'term-neonate':15, 'young-infant':15, 'older-infant':20,
+                 'toddler':30, 'child':60 };
+    var LABEL = { 'term-neonate':'under 3 months', 'young-infant':'under 3 months',
+                  'older-infant':'under 1 year', 'toddler':'aged 1 to 3 years',
+                  'child':'aged 3 to 12 years' };
+    if (Object.prototype.hasOwnProperty.call(CEIL, stage) && weight > CEIL[stage])
       out.push(issue('warning','weight','weight-high-for-stage',
-        'Weight is high for a patient under 3 months. Check the age unit and the weight unit.'));
+        'Weight is high for a patient ' + LABEL[stage] +
+        '. Check the age unit and the weight unit.'));
+    /* The same slip the other way: a year typed as a month, or a weight in
+       pounds read as kilograms, on a patient old enough that no human being
+       weighs this little. 5 kg is below the 0.1st centile at two years. */
+    if ((stage === 'toddler' || stage === 'child' || stage === 'adolescent') && weight < 5)
+      out.push(issue('warning','weight','weight-low-for-stage',
+        'Weight is low for a patient of this age. Check the age unit and the weight unit.'));
     if (stage === 'adult' && weight < 25)
       out.push(issue('warning','weight','weight-low-for-stage',
         'Weight is low for an adult. Check whether the age unit should be months rather than years.'));
@@ -388,7 +419,24 @@ function validatePatient(input){
     ? (age.unit === 'years' ? age.value : age.unit === 'months' ? age.value / 12
        : age.unit === 'weeks' ? age.value * 7 / 365.25 : age.value / 365.25)
     : null;
-  issues = issues.concat(consistencyIssues(cls.stage, weight, height, ageYearsForCheck));
+  /* ── A CROSS-CHECK NEEDS TWO FIELDS THAT ARE BOTH WORTH COMPARING ──────
+     These ran unconditionally, so a weight of 500 kg collected its hard
+     "outside any plausible human range" error AND a "high for a patient aged
+     3 to 12 years" warning, and an age of -5 years — which classifies as a
+     neonate because nothing below zero has a band — made every weight above
+     15 kg look like a second, separate problem. Two messages for one mistake
+     is how a clinician learns to stop reading the banner.
+
+     A field that is already wrong is excluded from the comparison; the field
+     it would have been compared against keeps its own checks. */
+  var errSoFar = {};
+  for (var ei = 0; ei < issues.length; ei++)
+    if (issues[ei].severity === 'error') errSoFar[issues[ei].field] = true;
+  issues = issues.concat(consistencyIssues(
+    errSoFar.age ? null : cls.stage,
+    errSoFar.weight ? null : weight,
+    errSoFar.height ? null : height,
+    errSoFar.age ? null : ageYearsForCheck));
 
   if (cls.ambiguous)
     issues.push(issue('warning','age','age-band-ambiguous',
