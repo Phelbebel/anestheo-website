@@ -108,7 +108,7 @@
     "group": "analgesia",
     "source": "emc",
     "file": "docs/sources/alfentanil.emc.txt",
-    "bytes": 12511,
+    "bytes": 20679,
     "ok": true
   },
   {
@@ -124,7 +124,7 @@
     "group": "analgesia",
     "source": "emc",
     "file": "docs/sources/morphine.emc.txt",
-    "bytes": 22561,
+    "bytes": 20976,
     "ok": true
   },
   {

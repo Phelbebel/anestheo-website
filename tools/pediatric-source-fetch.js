@@ -69,9 +69,20 @@ const DRUGS = [
     want:/fentanyl/i, avoid:/transdermal|patch|buccal|sublingual|lozenge|nasal|citrate.*(tablet|film)|actiq|abstral|instanyl/i },
   { id:'remifentanil',    group:'analgesia',     dm:'remifentanil',             emc:'remifentanil',
     want:/remifentanil/i, avoid:/$^/ },
-  { id:'alfentanil',      group:'analgesia',     dm:'alfentanil',               emc:'alfentanil',
-    want:/alfentanil|alfenta/i, avoid:/$^/ },
-  { id:'morphine',        group:'analgesia',     dm:'morphine sulfate',         emc:'morphine sulfate injection',
+  /* Alfentanil comes in two UK presentations and only one of them is for
+     anaesthesia. The 5 mg/ml concentrate is for ICU infusion and says no
+     pediatric posology can be made; Rapifen 500 micrograms/ml states the
+     drug can be given to adults and children and gives bolus and infusion
+     doses by age band. Same molecule, opposite answer, so the presentation
+     is named rather than left to search ranking. "Rapifen IC" is the ICU
+     product and is excluded by name. */
+  { id:'alfentanil',      group:'analgesia',     dm:'alfentanil',               emc:'Rapifen',
+    want:/alfentanil|alfenta|rapifen/i,
+    avoid:/rapifen\s+IC\b|\bIC\b|5\s*mg\s*\/\s*ml|intensive/i },
+  /* The 1 mg/ml presentation is a patient-controlled-analgesia bag, whose
+     pediatric statement is about PCA rather than about morphine. The
+     10 mg/ml ampoule is what an anaesthetic room draws up. */
+  { id:'morphine',        group:'analgesia',     dm:'morphine sulfate',         emc:'morphine sulfate 10 mg/ml solution for injection',
     want:/morphine/i,
     avoid:/tablet|capsule|extended[- ]release|oral|suppositor|sevredol|zomorph|mst|oramorph|epidural|intrathecal|preservative[- ]free.*extended/i },
 
@@ -184,6 +195,10 @@ const EXCLUDE = /AUTO-?INJECTOR|\bPEN\b|NERVE AGENT|PRALIDOXIME|INHALATION|TOPIC
    the injections, and both would otherwise have supplied a dose for a route
    the cockpit cannot give. */
 const PARENTERAL = /inject|infusion|\bIV\b|intravenous|emulsion|ampoule|ampul|pre-?filled syringe|vial/i;
+/* Brands that exist only as an injection, whose eMC page title is the bare
+   brand name with no dosage form in it. Listed rather than inferred, so a
+   brand that later gains an oral form does not slip through. */
+const PARENTERAL_BRANDS = /^\s*(rapifen|esmeron|ketalar|dexdor|amidate|anectine|quelicin|precedex|hypnomidate|mivacron)\b/i;
 
 /* A title must name the drug (`want`), must say it is a parenteral product,
    and must not name a form, a co-formulated drug or a species the cockpit
@@ -194,7 +209,8 @@ function titleRejection(d, title){
   if (d.want  && !d.want.test(t))  return 'title does not name ' + d.id;
   if (d.avoid && d.avoid.test(t))  return 'excluded product or form';
   if (EXCLUDE.test(t))             return 'form not used in induction';
-  if (!PARENTERAL.test(t))         return 'not identified as a parenteral product';
+  if (!PARENTERAL.test(t) && !PARENTERAL_BRANDS.test(t))
+                                   return 'not identified as a parenteral product';
   /* An SPL titled "N/A (...)" has no proprietary name and bundles several
      distinct strengths in one document, so no dose in it can be attributed to
      a single product. Unusable as a citation even when the molecule is right. */
