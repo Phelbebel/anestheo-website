@@ -440,19 +440,31 @@ than renders. This is the first page under it that *renders* — and it renders
 It is unlinked, it carries `noindex, nofollow`, and this branch adds
 `Disallow: /docs/` to `robots.txt`. **None of that is access control.**
 
-**This revision adds a rule that refuses the request.** `netlify.toml` now
-returns a forced 404 for `/docs/*` and sets `X-Robots-Tag: noindex, nofollow,
-noarchive` and `Cache-Control: no-store` on anything served from under it. It
-carries no `[build]` section, so the publish directory and build command stay
-as your site has them and merging it changes nothing about how the
-application is built or served. It also covers `docs/pediatric-screenshots/`.
+**The first fix was wrong and has been removed.** An earlier revision shipped
+`netlify.toml`. The live site was then probed directly on 2026-12-22 and it is
+not on Netlify: `anestheo.com` answers `server: LiteSpeed`, `/.htaccess`
+answers 403 (so an `.htaccess` is already active), and `/netlify.toml` is 404.
+The file was inert. It has been deleted.
 
-**Two things you must confirm, because I cannot:** that the site is served by
-Netlify — I inferred it, and the repository has never carried a deploy config
-of any kind, so if the host is something else the file is inert — and whether
-a 404 at the edge is sufficient, or whether `docs/` should be excluded from
-the publish directory outright. The exclusion is stronger and only you can
-set it.
+**The probe also settled the question it was meant to answer, in the
+negative.** `https://anestheo.com/docs/ADMIN_API_INTERFACE.md` returns **200**
+and serves its contents to an anonymous request. `/docs/` is 403, so there is
+no directory listing, but every file beneath it is readable by anyone who
+knows the name. The paediatric documents are 404 today *only* because this
+branch is unmerged.
+
+**The replacement is `docs/.htaccess`**, which denies everything under
+`/docs/` regardless of extension, in both the Apache 2.4 and 2.2 forms, with
+`Options -Indexes` and `noindex` / `no-store` behind it. LiteSpeed re-reads
+nested `.htaccess` per request. Note that `deploy/htaccess-root-cutover`
+already denies `.md` — but its own header says it is not active, and the live
+server proves it, because `.md` files serve; it would also not have covered
+`docs/pediatric-review.html` or the `.png` screenshots.
+
+**What remains yours:** an `.htaccess` is a rule applied to files that are
+present. Excluding `docs/` from whatever uploads the repository to
+`public_html` is the decisive control, and I cannot change your deploy. Nor
+can I verify this file on the live server until it is uploaded there.
 
 Separately: **`pediatric-catalog.js` is now served publicly**, because the
 application loads it. The records are inert — nothing renders them without
@@ -554,9 +566,10 @@ unchanged.
 
 **Three things need your decision before this is safe to release:**
 
-1. **The deployment question** (§7). `netlify.toml` now 404s `/docs/*`, but I
-   inferred the host and only you can confirm it, or exclude the folder from
-   the publish target outright.
+1. **The deployment question** (§7). Measured, not inferred: the host is
+   LiteSpeed, `/docs/*.md` is publicly readable on the live site today, and
+   the fix is now `docs/.htaccess`. Excluding `docs/` from the upload is the
+   decisive control and only you can set it.
 2. **The clinical records themselves.** 42 records, 0 approved. Nothing
    renders until you sign. `docs/PEDIATRIC_APPROVAL_REQUEST.md`.
 3. **Four band overlaps and three inclusive-bound questions** (approval

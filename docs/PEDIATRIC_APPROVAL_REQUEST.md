@@ -80,24 +80,43 @@ It is unlinked from every page on the site, it carries
 `Disallow: /docs/` to `robots.txt`. **None of that is access control.** Anyone
 with the URL can open it.
 
-**This revision adds a rule that actually refuses the request.** `netlify.toml`
-at the repository root now returns a forced 404 for `/docs/*` and sets
-`X-Robots-Tag: noindex, nofollow, noarchive` and `Cache-Control: no-store` on
-anything served from under it. The file contains no `[build]` section, so the
-publish directory and build command stay exactly as your site has them today
-and merging it changes nothing about how the application is built or served.
+**This is now measured, not inferred, and the first attempt at a fix was
+wrong.** An earlier revision of this branch shipped a `netlify.toml` that
+forced a 404 for `/docs/*`. On 2026-12-22 the live site was probed directly
+and it is not on Netlify:
 
-**Two things you still have to confirm, because I cannot:**
+| Request to `https://anestheo.com` | Response |
+|---|---|
+| `/` response header | `server: LiteSpeed` |
+| `/.htaccess` | **403** — an `.htaccess` is already active there |
+| `/docs/` | 403 — directory listing is off |
+| `/docs/ADMIN_API_INTERFACE.md` | **200 — served in full to an anonymous request** |
+| `/netlify.toml` | 404 |
+| `/docs/PEDIATRIC_APPROVAL_REQUEST.md` | 404 — only because this branch is unmerged |
 
-- **That the site is served by Netlify.** I inferred it; the repository has
-  never carried a deploy config of any kind. If the host is something else,
-  the file is inert and the equivalent rule has to be written for that host.
-- **Whether a 404 at the edge is enough for you**, or whether `docs/` should
-  be excluded from the publish directory outright. The stronger option is the
-  publish-directory exclusion, and it is a setting only you can change.
+So `netlify.toml` protected nothing. It has been **deleted**, because an inert
+file that looks like a control is worse than no file at all.
 
-This also now covers `docs/pediatric-screenshots/`, which shows draft doses
-rendered on the workstation.
+**What is true today:** every Markdown document under `/docs/` on the live
+site is readable by anyone who knows or guesses its filename. The paediatric
+review documents are not readable yet *only* because this branch has not
+merged. On the day it merges they become readable, along with
+`docs/pediatric-screenshots/`.
+
+**The replacement is `docs/.htaccess`**, which denies every request for
+anything under `/docs/` regardless of extension, in both the Apache 2.4 and
+2.2 forms, with `Options -Indexes` and `noindex` / `no-store` headers behind
+it. LiteSpeed reads nested `.htaccess` per request, so it applies on upload
+with no restart. Note that `deploy/htaccess-root-cutover` already denies
+`.md`, `.sql` and dotfiles — but its own header says it is **not active**, and
+the live server proves that, because `.md` files serve. It would also not have
+covered `docs/pediatric-review.html` or the `.png` screenshots.
+
+**One thing still only you can do.** An `.htaccess` is a rule applied to files
+that are present. The decisive control is for the draft clinical records and
+review documents not to be in the uploaded tree at all — exclude `docs/` from
+whatever copies the repository to `public_html`. I cannot change your deploy,
+and I cannot verify this `.htaccess` on the live server until it is uploaded.
 
 **Separately, and worth stating plainly:** `pediatric-catalog.js` itself is now
 served publicly, because the application loads it. Anyone can fetch that file
