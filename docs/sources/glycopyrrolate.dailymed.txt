@@ -1,0 +1,290 @@
+DRUG       : glycopyrrolate
+SOURCE     : DailyMed (FDA Structured Product Label)
+LABEL      : GLYCOPYRROLATE INJECTION [HIKMA PHARMACEUTICALS USA INC.]
+SET ID     : 516cc4f8-3583-4405-ab66-29d4fcc56d05
+PUBLISHED  : Dec 17, 2026
+DOCUMENT   : HUMAN PRESCRIPTION DRUG LABEL
+URL        : https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=516cc4f8-3583-4405-ab66-29d4fcc56d05
+RETRIEVED  : 2026-12-20
+REJECTED   : GLYCOPYRROLATE TABLET [GOLDEN STATE MEDICAL SUPPLY, INC.]  [excluded product or form] | BEVESPI AEROSPHERE (GLYCOPYRROLATE AND FORMOTEROL FUMARATE) AEROSOL, METERED [ASTRAZENECA PHARMACEUTICALS LP]  [excluded product or form] | GLYCOPYRROLATE TABLET [CHARTWELL RX, LLC]  [excluded product or form] | GLYCOPYRROLATE TABLET [BRYANT RANCH PREPACK]  [excluded product or form] | GLYCOPYRROLATE TABLET [BRYANT RANCH PREPACK]  [excluded product or form] | GLYCOPYRROLATE TABLET [BRYANT RANCH PREPACK]  [excluded product or form]
+
+================================================================
+
+NOT FOR USE IN NEONATES
+
+CONTAINS BENZYL ALCOHOL  
+
+1 INDICATIONS AND USAGE
+
+------------------------------------------------------------
+
+in anesthesia (adult and pediatric patients) 
+
+for reduction of salivary, tracheobronchial, and pharyngeal secretions, reduction of volume and acidity of gastric secretions, and blockade of cardiac inhibitory reflexes during induction of anesthesia and intubation, 
+
+intraoperatively to counteract surgically or drug-induced or vagal reflex- associated arrhythmias, and 
+
+for protection against peripheral muscarinic effects of cholinergic agents. ( 1 )
+
+in peptic ulcer (adults) 
+
+To reduce symptoms of a peptic ulcer as an adjunct to treatment of peptic ulcer when rapid anticholinergic effect is desired or oral medication is not tolerated. 
+
+Limitations of Use 
+
+Glycopyrrolate Injection is not indicated as monotherapy for the treatment of peptic ulcer because effectiveness in peptic ulcer healing has not been established. ( 1 ) 
+
+1.1 Preanesthetic
+
+------------------------------------------------------------
+
+Glycopyrrolate Injection is indicated in adults and pediatric patients for reduction of salivary, tracheobronchial, and pharyngeal secretions, reduction of volume and acidity of gastric secretions, and blockade of cardiac inhibitory reflexes during induction of anesthesia and intubation.
+
+1.2 Intraoperative
+
+
+------------------------------------------------------------
+
+Glycopyrrolate Injection is indicated in adults and pediatric patients to counteract surgically or drug-induced or vagal reflex-associated arrhythmias.
+
+1.3 Reversal of
+Neuromuscular Blockade
+
+
+------------------------------------------------------------
+
+Glycopyrrolate Injection is indicated in adults and pediatric patients for protection against peripheral muscarinic effects of cholinergic agents such as neostigmine and pyridostigmine given to reverse the neuromuscular blockade due to non-depolarizing agents.
+
+1.4 Peptic Ulcer
+
+For use in adults to reduce symptoms of a peptic ulcer as an adjunct to treatment of peptic ulcer when rapid anticholinergic effect is desired or when oral medication is not tolerated.
+
+Limitations of Use 
+
+Glycopyrrolate Injection is not indicated as monotherapy for the treatment of peptic ulcer because effectiveness in peptic ulcer healing has not been established. 
+
+
+------------------------------------------------------------
+
+2 DOSAGE AND ADMINISTRATION
+
+Glycopyrrolate Injection may be administered intramuscularly (IM), or intravenously (IV) without dilution, in the following indications. ( 2.1 ):
+
+Adults ( 2.2 , 2.3 , 2.4 , 2.5 ) 
+
+Preanesthetic Medication: 0.004 mg/kg IM, given 30 to 60 minutes prior to the anticipated time of induction of anesthesia
+
+Intraoperative Medication: single doses of 0.1 mg IV and repeated, as needed at intervals of 2 to 3 minutes
+
+Reversal of Neuromuscular Blockade: 0.2 mg for each 1 mg of neostigmine or 5 mg of pyridostigmine
+
+Peptic Ulcer: 0.1 mg IV or IM at 4-hour intervals, 3 or 4 times daily 
+
+
+------------------------------------------------------------
+
+Pediatric patients ( 2.2 , 2.3 , 2.4 ) 
+
+Preanesthetic Medication: 0.004 mg/kg IM, given 30 to 60 minutes prior to the anticipated time of induction of anesthesia. Patients under 2 years of age may require up to 0.009 mg/kg 
+
+Intraoperative Medication: 0.004 mg/kg IV, not to exceed 0.1 mg in a single dose and repeated, as needed, at intervals of 2 to 3 minutes 
+
+Reversal of Neuromuscular Blockade: 0.2 mg IV for each 1 mg of neostigmine or 5 mg of pyridostigmine 
+
+
+------------------------------------------------------------
+
+Peptic Ulcer: Glycopyrrolate Injection is not indicated for the treatment of peptic ulcer in pediatric patients
+
+2.1 Important
+
+------------------------------------------------------------
+
+Dosage and Administration Instructions
+
+For Vial
+
+Visually inspect parenteral drug products for particulate matter and discoloration prior to administration whenever solution and container permit. 
+
+Administer Glycopyrrolate Injection intramuscularly or intravenously, without dilution. 
+
+Do not dilute for IV push.
+
+Do not use this product on a sterile field.
+
+2.2 Recommended
+
+------------------------------------------------------------
+
+Dosage of Preanesthetic Medication in Adults and Pediatric Patients
+
+The recommended dose of Glycopyrrolate Injection is 0.004 mg/kg by intramuscular injection, given 30 to 60 minutes prior to the anticipated time of induction of anesthesia or at the time the preanesthetic narcotic and/or sedative are administered. Patients less than 2 years of age may require up to 0.009 mg/kg.
+
+2.3 Recommended
+
+------------------------------------------------------------
+
+Associated Arrhythmias (e.g., bradycardia) in Adults and Pediatric Patients
+
+
+------------------------------------------------------------
+
+The recommended adult dose of Glycopyrrolate Injection is 0.1 mg intravenously. Repeat this dose, as needed, at intervals of 2 to 3 minutes. The recommended pediatric dosage is 0.004 mg/kg intravenously, not to exceed 0.1 mg in a single dose, repeated every 2 to 3 minutes. Attempt to determine the etiology of the arrhythmia, and perform the surgical or anesthetic manipulations necessary to correct parasympathetic imbalance. 
+
+Because of the long duration of action of Glycopyrrolate Injection if used as preanesthetic medication, additional Glycopyrrolate Injection for anticholinergic effect intraoperatively is rarely needed.
+
+2.4 Recommended
+
+------------------------------------------------------------
+
+Dosage for Reversal of Neuromuscular Blockade in Adults and Pediatric Patients
+
+The recommended dose of Glycopyrrolate Injection is 0.2 mg IV for each 1 mg of neostigmine or 5 mg of pyridostigmine. In order to minimize the appearance of cardiac side effects, the drugs may be administered simultaneously by intravenous injection. 
+
+2.5 Recommended
+
+------------------------------------------------------------
+
+3 DOSAGE FORMS AND STRENGTHS
+
+Preserved with Benzyl Alcohol Glycopyrrolate Injection, USP is a clear, colorless, solution for injection available as 0.2 mg/mL glycopyrrolate in presentation of 1 mL and 2 mL single dose vials and 5 mL and 20 mL multiple dose vials.
+
+0.2 mg/mL glycopyrrolate in presentation of 0.2 mg/1 mL: 1 mL and 2 mL single dose and 5 mL and 20 mL multiple dose vials ( 3 )
+
+
+------------------------------------------------------------
+
+4 CONTRAINDICATIONS
+
+Glycopyrrolate Injection is contraindicated in:
+
+patients with known hypersensitivity to Glycopyrrolate Injection or any of its inactive ingredients. 
+
+peptic ulcer patients with the following concurrent conditions: glaucoma; obstructive uropathy (for example, bladder neck obstruction due to prostatic hypertrophy); obstructive disease of the gastrointestinal tract (as in achalasia, pyloroduodenal stenosis, etc.); paralytic ileus, intestinal atony of the elderly or debilitated patient; unstable cardiovascular status in acute hemorrhage; severe ulcerative colitis; toxic megacolon complicating ulcerative colitis; myasthenia gravis. 
+
+Known hypersensitivity to glycopyrrolate or any of its inactive ingredients.  ( 4 )
+
+Peptic ulcer patients with glaucoma; obstructive uropathy; obstructive disease of the gastrointestinal tract; paralytic ileus, intestinal atony of the elderly, or debilitated patient; unstable cardiovascular status in acute hemorrhage; severe ulcerative colitis; toxic megacolon; complicating ulcerative colitis; myasthenia gravis. ( 4 ) 
+
+5 WARNINGS AND PRECAUTIONS
+
+------------------------------------------------------------
+
+Benzyl Alcohol Toxicity : Do not use benzyl alcohol-preserved drugs in neonates. ( 5.1 )
+
+5.1 Risk of
+
+------------------------------------------------------------
+
+Benzyl Alcohol Toxicity in Neonates
+
+
+------------------------------------------------------------
+
+Serious adverse reactions, including fatal reactions, of new onset or worsening metabolic acidosis that progressed to neurotoxicity, and in some cases gasping syndrome, have been reported in low-birth-weight neonates (less than 2,500 grams) and preterm neonates (gestational age less than 34 weeks) who received benzyl alcohol (BA)-containing drugs intravenously.  Gasping syndrome is a life-threatening condition in neonates caused by BA toxicity, and is primarily characterized by multiorgan dysfunction secondary to metabolic acidosis, which leads to gasping respirations and death. The minimum amount of BA at which these serious adverse reactions, including fatal reactions, may occur is not known.
+
+
+------------------------------------------------------------
+
+When prescribing Glycopyrrolate Injection in neonates, consider the combined daily amount of BA from all sources including Glycopyrrolate Injection (Glycopyrrolate Injection vial contains 9.0 mg of BA per mL), and other drugs with inactive ingredients with the same metabolic pathway as BA, which may increase BA exposure and lead to an increased risk of BA toxicity [see Use in Specific Populations (8.4) ] .
+
+
+------------------------------------------------------------
+
+Use a BA-free glycopyrrolate injection product in neonates through 44 weeks postmenstrual age when possible [see Dosage and Administration (2.1) ] .
+
+5.2 Precipitation
+of Acute Glaucoma
+
+Glycopyrrolate Injection may cause mydriasis and increase intraocular pressure in patients with glaucoma. Advise patients with glaucoma to promptly seek medical care in the event that they experience symptoms of acute angle closure glaucoma (pain and reddening of the eyes, accompanied by dilated pupils). 
+
+5.3 Drowsiness or
+
+------------------------------------------------------------
+
+Pediatric Use : Infants, patients with Down’s Syndrome, and pediatric patients with spastic paralysis or brain damage may experience an increased response to anticholinergics, thus increasing the potential for side effects. Large doses may cause hyperexcitability. ( 8.4 ) Use a benzyl alcohol-free glycopyrrolate injection product when possible in neonates, i.e., patients less than 44 weeks post-menstrual age.
+
+See 17 for Patient Counseling Information
+
+8.1 Pregnancy
+
+------------------------------------------------------------
+
+8.4 Pediatric Use
+
+
+------------------------------------------------------------
+
+Glycopyrrolate Injection is indicated in pediatric patients:
+
+for reduction of salivary, tracheobronchial, and pharyngeal secretions, reduction of volume and acidity of gastric secretions, and blockade of cardiac inhibitory reflexes during induction of anesthesia and intubation
+
+intraoperatively to counteract surgically or drug-induced or vagal reflex-associated arrhythmias
+
+for protection against peripheral muscarinic effects of cholinergic agents such as neostigmine and pyridostigmine given to reverse the neuromuscular blockade due to non- depolarizing agents
+
+
+------------------------------------------------------------
+
+Heat prostration can occur in pediatric patients in the presence of fever, high environmental temperature, and/or during physical exercise with use of anticholinergic agents including Glycopyrrolate Injection [see 
+Warnings and  
+
+Precautions (5.3) 
+] .
+
+
+------------------------------------------------------------
+
+Young pediatric patients (and especially those less than 1 month of age), patients with Down syndrome, and pediatric patients with spastic paralysis or brain damage may experience an increased response to anticholinergics, thus increasing the potential for side effects.
+
+
+------------------------------------------------------------
+
+A paradoxical reaction characterized by hyperexcitability may occur in pediatric patients receiving large doses of anticholinergics including Glycopyrrolate Injection. Dysrhythmias associated with the use of glycopyrrolate intravenously as a premedicant or during anesthesia have been observed in pediatric patients. 
+
+
+------------------------------------------------------------
+
+Glycopyrrolate Injection vials contain BA. Use a BA-free glycopyrrolate injection product in neonates through 44 weeks postmenstrual age when possible [ see Dosage and Administration (2.1)  and Warnings and Precautions (5.1) 
+].
+
+
+------------------------------------------------------------
+
+Serious adverse reactions, including fatal reactions, of new onset or worsening metabolic acidosis that progressed to neurotoxicity, and in some cases gasping syndrome, have been reported in low-birth weight neonates and preterm neonates who received BA-containing drugs intravenously. Gasping syndrome is a life-threatening condition in neonates caused by BA toxicity that is characterized by new onset or worsening metabolic acidosis with gradual neurological deterioration, seizures, intracranial hemorrhage, hematologic abnormalities, skin breakdown, hepatic and kidney failure, hypotension, bradycardia, and gasping respirations followed by death. In reported cases, BA in amounts of 99 to 234 mg/kg/day produced blood BA levels of 6.6 to 14.9 mg/dL, but the minimum amount of BA at which gasping syndrome may occur in neonates is not known [ see Warnings and Precautions (5.1) 
+].
+
+
+------------------------------------------------------------
+
+When prescribing Glycopyrrolate Injection in neonates consider the combined daily amount of BA from all sources including Glycopyrrolate Injection (Glycopyrrolate Injection vial contains 9.0 mg of BA per mL, and other drugs with inactive ingredients with the same metabolic pathway as BA, which may increase BA exposure and lead to an increased risk of BA toxicity [ see 
+Warnings and Precautions (5.1) 
+
+] 
+. 
+
+
+------------------------------------------------------------
+
+The safety and effectiveness of Glycopyrrolate Injection for treatment of peptic ulcer have not been established in pediatric patients. 
+
+8.5 Geriatric Use
+
+Clinical studies of Glycopyrrolate Injection did not include sufficient numbers of subjects aged 65 and over to determine whether they respond differently from younger subjects. Other reported clinical experience has not identified differences in responses between the elderly and younger patients. In general, dose selection for an elderly patient should be cautious, usually starting at the low end of the dosing range, reflecting the greater frequency of decreased hepatic, renal, or cardiac function, and of concomitant disease or other therapy. 
+
+8.6 Renal
+
+------------------------------------------------------------
+
+To combat peripheral anticholinergic effects, a quaternary ammonium anticholinesterase such as neostigmine methylsulfate (which does not cross the blood-brain barrier) may be given intravenously in increments of 0.25 mg in adults. This dosage may be repeated every five to ten minutes until anticholinergic overactivity is reversed or up to a maximum of 2.5 mg. Use proportionately smaller doses in pediatric patients. Indication for repetitive doses of neostigmine should be based on close monitoring of the decrease in heart rate and the return of bowel sounds. 
+
+
+------------------------------------------------------------
+
+If CNS symptoms (e.g., excitement, restlessness, convulsions, psychotic behavior) occur, physostigmine (which does cross the blood–brain barrier) may be used. Physostigmine 0.5 to 2 mg should be slowly administered intravenously and repeated as necessary up to a total of 5 mg in adults. Use proportionately smaller doses in pediatric patients.
+
+To combat hypotension, administer IV fluids and/or pressor agents along with supportive care. Fever should be treated symptomatically. 
+
+Following overdosage, a curare-like action may occur, i.e., neuromuscular blockade leading to muscular weakness and possible paralysis. In the event of a curare-like effect on respiratory muscles, institute and maintain artificial respiration until effective respiratory action returns. 
+
+11 DESCRIPTION

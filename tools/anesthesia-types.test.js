@@ -81,7 +81,7 @@ const TYPES = [
 ];
 
 (async () => {
-  const b = await chromium.launch({ executablePath:'/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+  const b = await chromium.launch({ executablePath: process.env.PW_CHROME || '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
 
   /* ── 1 · the page exists, is public, and answers nobody's session ────── */
   console.log('\n1 · /anesthesia-types.html is a public page');

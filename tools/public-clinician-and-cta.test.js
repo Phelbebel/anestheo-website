@@ -94,7 +94,7 @@ function ratio(fg, bg) {
 }
 
 (async () => {
-  const b = await chromium.launch({ executablePath:'/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+  const b = await chromium.launch({ executablePath: process.env.PW_CHROME || '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
 
   /* ── 1 · nothing looks clickable and does nothing ───────────────────── */
   console.log('\n1 · For Clinicians — four claims, four destinations');

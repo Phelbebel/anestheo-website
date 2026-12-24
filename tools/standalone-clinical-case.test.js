@@ -125,7 +125,7 @@ const readForm = pg => pg.evaluate(() => {
 });
 
 (async () => {
-  const b = await chromium.launch({ executablePath:'/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+  const b = await chromium.launch({ executablePath: process.env.PW_CHROME || '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
 
   // ── 1 · THE UNVERIFIED DOCTOR'S FORM ────────────────────────────────────
   console.log('\n── 1 · unverified doctor: Standalone Clinical Case ──');

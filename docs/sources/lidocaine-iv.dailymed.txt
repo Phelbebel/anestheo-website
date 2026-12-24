@@ -1,0 +1,243 @@
+DRUG       : lidocaine-iv
+SOURCE     : DailyMed (FDA Structured Product Label)
+LABEL      : LIDOCAINE HYDROCHLORIDE INJECTION, SOLUTION [HOSPIRA, INC.]
+SET ID     : 3b2dd84e-cee8-4e58-d494-395a65a353a0
+PUBLISHED  : Dec 03, 2026
+DOCUMENT   : HUMAN PRESCRIPTION DRUG LABEL
+URL        : https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3b2dd84e-cee8-4e58-d494-395a65a353a0
+RETRIEVED  : 2026-12-20
+REJECTED   : LIDOCAINE HYDROCHLORIDE SOLUTION [LANNETT COMPANY]  [not identified as a parenteral product] | CVS MAXIMUM STRENGTH LIDOCAINE PLUS (BENZYL ALCOHOL, LIDOCAINE HYDROCHLORIDE) SPRAY [CVS PHARMACY INC.]  [excluded product or form] | THE SOLU TION (LIDOCAINE HYDROCHLORIDE AND EPINEPHRINE HYDROCHLORIDE) AEROSOL, FOAM [SCALP TECH INC]  [excluded product or form] | LIDOCAINE HYDROCHLORIDE CREAM [YYBA CORP]  [excluded product or form] | LIDOCAINE HYDROCHLORIDE SOLUTION [THE J. MOLNER COMPANY LLC]  [not identified as a parenteral product] | BACTINE MAX (BENZALKONIUM CHLORIDE AND LIDOCAINE HYDROCHLORIDE) LIQUID [WELLSPRING PHARMACEUTICAL CORPORATION]  [not identified as a parenteral product]
+
+================================================================
+
+Lidocaine Hydrochloride Injection is indicated in adult and pediatric patients for the production of local or regional anesthesia or analgesia for surgery, dental, and oral surgery procedures, diagnostic and therapeutic procedures, and for obstetrical procedures. Specific concentrations and presentations of Lidocaine Hydrochloride Injection are recommended for each type of block indicated to produce local or regional anesthesia or analgesia [see Dosage and Administration (2.2) ] .
+
+
+------------------------------------------------------------
+
+Lidocaine Hydrochloride Injection contains lidocaine, an amide local anesthetic. Lidocaine Hydrochloride Injection is indicated in adult and pediatric patients for the production of local or regional anesthesia or analgesia for surgery, dental, and oral surgery procedures, diagnostic and therapeutic procedures, and for obstetrical procedures. For each type of block indicated to produce local or regional anesthesia or analgesia, specific concentrations and presentations are recommended. ( 1 , 2.2 )
+
+
+------------------------------------------------------------
+
+2 DOSAGE AND ADMINISTRATION 
+
+
+------------------------------------------------------------
+
+See Full Prescribing Information for recommended dosages and administration information for adult and pediatric patients. ( 2 ) 
+
+
+------------------------------------------------------------
+
+2.1 Important Dosage and Administration Information 
+
+• Lidocaine Hydrochloride Injection is not recommended for intrathecal use.
+
+• Avoid use of Lidocaine Hydrochloride Injection solutions containing antimicrobial preservatives (i.e., multiple-dose vials) for epidural or caudal anesthesia [see Warnings and Precautions (5.3) ] .
+
+• Discard unused portions of solution not containing preservatives, i.e., those supplied in single-dose vials, following initial use.
+
+• Visually inspect this product for particulate matter and discoloration prior to administration whenever solution and container permit. Lidocaine Hydrochloride Injection is a clear solution. Do not administer solutions which are discolored or contain particulate matter.
+
+• Mixing or the prior or intercurrent use of any other local anesthetic with Lidocaine Hydrochloride Injection is not recommended because of insufficient data on the clinical use of such mixtures.
+
+Administration Precautions 
+
+• Lidocaine Hydrochloride Injection is to be administered in carefully adjusted dosages by or under the supervision of experienced clinicians who are well versed in the diagnosis and management of dose‑related toxicity and other acute emergencies which might arise from the block to be employed.
+
+• Use Lidocaine Hydrochloride Injection only if the following are immediately available: oxygen, cardiopulmonary resuscitative equipment and drugs, and the personnel resources needed for proper management of toxic reactions and related emergencies [see Warnings and Precautions (5.1) , Adverse Reactions (6) , Overdosage (10) ] .
+
+• The toxic effects of local anesthetics are additive. Monitor for neurologic and cardiovascular effects related to local anesthetic systemic toxicity when additional local anesthetics are administered with Lidocaine Hydrochloride Injection [see Warnings and Precautions (5.1) , Drug Interactions (7.1) , Overdosage (10) ] .
+
+• Aspirate for blood or cerebrospinal fluid (where applicable) prior to injecting Lidocaine Hydrochloride Injection, both the initial dose and all subsequent doses, to avoid intravascular or intrathecal injection. However, a negative aspiration for blood or cerebrospinal fluid does not ensure against an intravascular or intrathecal injection [see Warnings and Precautions (5.7) ] .
+
+• Avoid rapid injection of a large volume of Lidocaine Hydrochloride Injection and use fractional (incremental) doses when feasible.
+
+• During major regional nerve blocks, such as those of the brachial plexus or lower extremity, the patient should have an indwelling intravenous catheter to assure adequate intravenous access. The lowest dosage of Lidocaine Hydrochloride Injection that results in effective anesthesia should be used to avoid high plasma levels and serious adverse reactions.
+
+• Perform careful and constant monitoring of cardiovascular and respiratory (adequacy of oxygenation and ventilation) vital signs and the patient’s level of consciousness after each local anesthetic injection.
+
+• Use lidocaine solutions containing epinephrine in carefully restricted quantities in areas of the body supplied by end arteries or having otherwise compromised blood supply such as digits, nose, external ear, or penis [see Warnings and Precautions (5.10) ] .
+
+2.2 Recommended Concentrations and Dosages of Lidocaine Hydrochloride Injection in Adults 
+
+------------------------------------------------------------
+
+The above suggested concentrations and volumes serve only as a guide. Other volumes and concentrations may be used provided the total maximum recommended dose is not exceeded [see Dosage and Administration (2.5) ] . 
+
+These recommended doses serve only as a guide to the amount of local anesthetic required for most indicated procedures. The actual volumes and concentrations to be used depend on a number of factors such as type and extent of surgical procedure, depth of anesthesia and degree of muscular relaxation required, duration of anesthesia required, and the physical condition of the patient. In all cases, the lowest concentration and smallest dose that will produce the desired result should be given. The maximum dosage limit within the recommended dosage range must be individualized in each case after evaluating the size and physical status of the patient, as well as the anticipated rate of systemic absorption from a particular injection site.
+
+2.3 Use in Epidural Anesthesia 
+
+------------------------------------------------------------
+
+During the administration of epidural anesthesia, it is recommended that a test dose of a lidocaine solution containing epinephrine be administered initially and the effects monitored before the full dose is given. When using a “continuous” catheter technique, test doses should be given prior to both the initial and all supplemental doses, because a catheter in the epidural space can migrate into a blood vessel or through the dura [see Dosage and Administration (2.4) ] . 
+
+
+------------------------------------------------------------
+
+During epidural administration, administer Lidocaine Hydrochloride Injection 1% (10 mg/mL), 1.5% (15 mg/mL, and 2% (20 mg/mL) solutions in incremental doses of 3 mL to 5 mL with sufficient time between doses to detect toxic manifestations of unintentional intravascular or intrathecal injection. Administer injections slowly, with frequent aspirations before and during the injection to avoid intravascular injection. Perform syringe aspirations before and during each supplemental injection in continuous (intermittent) catheter techniques. Repeat doses of Lidocaine Hydrochloride Injection should be preceded by a test dose containing epinephrine if not clinically contraindicated. Use only the single-dose vials for caudal or epidural anesthesia; avoid use of the multiple-dose vials for these procedures, which contain a preservative [see Dosage and Administration (2.1 , 2.4) , Warnings and Precautions (5.7) ] .
+
+2.4 Test Dose for Epidural Blocks 
+
+In the event of the known injection of a large volume of local anesthetic solution into the subarachnoid space, after suitable resuscitation and if the catheter is in place, consider attempting the recovery of drug by draining a moderate amount of cerebrospinal fluid (such as 10 mL) through the epidural catheter. 
+
+A lidocaine solution containing epinephrine is recommended for use as a test dose prior to caudal and lumbar epidural blocks when clinical conditions permit. This test dose may serve as a warning of unintended intravascular or intrathecal injection. Closely monitor for early clinical signs of toxicity following each test dose [see Warnings and Precautions (5.7) ] . Allot adequate time for onset of spinal block to detect possible intrathecal injection. An intravascular or intrathecal injection is still possible even if results of the test dose are negative. The test dose itself may produce a systemic toxic reaction, high spinal, or cardiovascular effects from the epinephrine [see Warnings and Precautions (5.1) , Overdosage (10) ] .
+
+2.5 Intravenous Regional Anesthesia (Bier Block) 
+
+------------------------------------------------------------
+
+Pediatric Patients 
+
+A maximum dose of Lidocaine Hydrochloride Injection for children varies based on age and weight. For children over 3 years of age with a normal lean body mass and normal body development, the maximum dose is determined by the child’s age and weight. For example, in a child of 5 years weighing approximately 23 kg, the dose of lidocaine hydrochloride should not exceed approximately 75 mg to 100 mg (3.3 mg/kg to 4.4 mg/kg). The use of dilute solutions (i.e., 0.25% to 0.5%) and total dosages not to exceed 3 mg/kg are recommended for induction of intravenous regional anesthesia in children.
+
+The lowest effective concentration and lowest effective dose should be used. Dilution of available concentrations with 0.9% sodium chloride injection may be required to obtain the required final concentration.
+
+
+------------------------------------------------------------
+
+3 DOSAGE FORMS AND STRENGTHS 
+
+Lidocaine Hydrochloride Injection, USP is a clear solution available as:
+
+• 0.5% (250 mg per 50 mL) (5 mg per mL), 50 mL single-dose teartop vials 
+
+• 1% (20 mg per 2 mL) (10 mg per mL), 2 mL single-dose ampuls 
+
+• 1% (50 mg per 5 mL) (10 mg per mL), 5 mL single-dose ampuls
+
+• 1% (300 mg per 30 mL) (10 mg per mL), 30 mL single-dose teartop vials
+
+• 1.5% (300 mg per 20 mL) (15 mg per mL), 20 mL single-dose ampuls
+
+• 2% (40 mg per 2 mL) (20 mg per mL), 2 mL single-dose ampuls
+
+• 2% (200 mg per 10 mL) (20 mg per mL), 10 mL single-dose ampuls
+
+• 0.5% (250 mg per 50 mL) (5 mg per mL), 50 mL multiple-dose fliptop vials 
+
+• 1% (200 mg per 20 mL) (10 mg per mL), 20 mL multiple-dose fliptop vials 
+
+• 1% (500 mg per 50 mL) (10 mg per mL), 50 mL multiple-dose fliptop vials 
+
+• 2% (400 mg per 20 mL) (20 mg per mL), 20 mL multiple-dose fliptop vials 
+
+• 2% (1000 mg per 50 mL) (20 mg per mL), 50 mL multiple-dose fliptop vials
+
+• Lidocaine Hydrochloride Injection, single-dose vials: 0.5%, 1% ( 3 )
+
+• Lidocaine Hydrochloride Injection, single-dose ampuls: 1%, 1.5%, 2% ( 3 )
+
+• Lidocaine Hydrochloride Injection, multiple-dose vials: 0.5%, 1%, 2% ( 3 )
+
+
+------------------------------------------------------------
+
+4 CONTRAINDICATIONS 
+
+Lidocaine Hydrochloride Injection is contraindicated in patients with a known hypersensitivity to lidocaine or to any local anesthetics of the amide-type or to other components of Lidocaine Hydrochloride Injection.
+
+• Known hypersensitivity to any local anesthetic agent of the amide-type or to other components of Lidocaine Hydrochloride Injection. ( 4 )
+
+5 WARNINGS AND PRECAUTIONS 
+
+------------------------------------------------------------
+
+Intra-articular infusions of local anesthetics following arthroscopic and other surgical procedures is an unapproved use, and there have been post-marketing reports of chondrolysis in patients receiving such infusions. The majority of reported cases of chondrolysis have involved the shoulder joint; cases of gleno‑humeral chondrolysis have been described in pediatric and adult patients following intra-articular infusions of local anesthetics with and without epinephrine for periods of 48 to 72 hours. There is insufficient information to determine whether shorter infusion periods are not associated with these findings. The time of onset of symptoms, such as joint pain, stiffness and loss of motion can be variable, but may begin as early as the 2nd month after surgery. Currently, there is no effective treatment for chondrolysis; patients who experienced chondrolysis have required additional diagnostic and therapeutic procedures and some required arthroplasty or shoulder replacement.
+
+5.5 Risk of Adverse Reactions Due to Drug Interactions with Lidocaine Solutions Containing Epinephrine 
+
+Risk of Severe, Persistent Hypertension Due to Drug Interactions Between Lidocaine Solutions Containing Epinephrine and Monoamine Oxidase Inhibitors and Tricyclic Antidepressants 
+
+Administration of lidocaine solutions containing epinephrine in patients receiving monoamine oxidase inhibitors (MAOI), or tricyclic antidepressants may result in severe, prolonged hypertension. Concurrent use of these agents should generally be avoided. In situations when concurrent therapy is necessary, careful monitoring of the patient's hemodynamic status is essential [see Drug Interactions (7.2) ] .
+
+Risk of Severe, Persistent Hypertension or Cerebrovascular Accidents Due to Drug Interactions Between Lidocaine Solutions Containing Epinephrine and Ergot-Type Oxytocic Drugs 
+
+Concurrent administration of lidocaine solutions containing epinephrine and ergot-type oxytocic drugs may cause severe, persistent hypertension or cerebrovascular accidents. Avoid use of lidocaine solutions containing epinephrine concomitantly with ergot-type oxytocic drugs [see Drug Interactions (7.3) ] .
+
+Risk of Hypertension and Bradycardia Due to Drug Interactions Between Lidocaine Solutions Containing Epinephrine and Nonselective Beta-Adrenergic Antagonists 
+
+Administration of lidocaine solutions containing epinephrine in patients receiving nonselective beta-adrenergic antagonists may cause severe hypertension and bradycardia. Concurrent use of these agents should generally be avoided. In situations when concurrent therapy is necessary, careful monitoring of the patient's blood pressure and heart rate is essential [see Drug Interactions (7.4) ] .
+
+5.6 Anaphylactic Reactions 
+
+------------------------------------------------------------
+
+To serve as a warning of unintended intravascular or intrathecal injection, a lidocaine solution containing epinephrine may be used for a test dose prior to administration of the full dose in caudal and lumbar epidural blocks [see Dosage and Administration (2.4) ] . An intravascular or intrathecal injection is still possible even if results of the test dose are negative.
+
+Signs/symptoms of unintended intravascular or intrathecal injection of the test dose and monitoring recommendations are described below.
+
+• Unintended intravascular injection: Likely to produce a transient “epinephrine response” within 45 seconds, consisting of an increase in heart rate and/or systolic blood pressure, circumoral pallor, palpitations, and nervousness in the unsedated patient. The sedated patient may exhibit only a pulse rate increase of 20 or more beats per minute for 15 or more seconds. Therefore, following the test dose, the heart rate should be monitored for increases. Patients on beta-blockers may not manifest changes in heart rate, but blood pressure monitoring can detect a transient rise in systolic blood pressure.
+
+• Unintended intrathecal injection: Evidenced within a few minutes by signs of spinal block (e.g., decreased sensation of the buttocks, paresis of the legs, or, in the sedated patient, absent knee jerk).
+
+The test dose itself may produce a systemic toxic reaction, high spinal or epinephrine-induced cardiovascular effects [see Overdosage (10) ] .
+
+5.8 Risk of Toxicity in Patients with Hepatic Impairment 
+
+------------------------------------------------------------
+
+Small doses of local anesthetics (e.g., Lidocaine Hydrochloride Injection) injected into the head and neck area, including retrobulbar, dental and stellate ganglion blocks, may produce adverse reactions similar to systemic toxicity seen with unintentional intravascular injections of larger doses. The injection procedures require the utmost care. Confusion, convulsions, respiratory depression and/or respiratory arrest, and cardiovascular stimulation or depression have been reported. These reactions may be due to intra-arterial injection of the local anesthetic with retrograde flow to the cerebral circulation. They may also be due to puncture of the dural sheath of the optic nerve during retrobulbar block with diffusion of any local anesthetic along the subdural space to the midbrain. Monitor circulation and respiration and constantly observe patients receiving Lidocaine Hydrochloride Injection blocks. Resuscitative equipment and drugs, and personnel for treating adverse reactions should be immediately available. Dosage recommendations should not be exceeded [see Dosage and Administration (2.2) ] .
+
+5.13 Familial Malignant Hyperthermia 
+
+Many drugs used during the conduct of anesthesia are considered potential triggering agents for familial malignant hyperthermia. Since it is not known whether amide-type local anesthetics may trigger this reaction and since the need for supplemental general anesthesia cannot be predicted in advance, it is suggested that a standard protocol for the management of malignant hyperthermia should be available. Early unexplained signs of tachycardia, tachypnea, labile blood pressure and metabolic acidosis may precede temperature elevation. Successful outcome is dependent on early diagnosis, prompt discontinuance of the suspect triggering agent(s) and institution of treatment, including oxygen therapy, indicated supportive measures and dantrolene (consult dantrolene sodium intravenous package insert before using).
+
+5.14 Risk of Respiratory Arrest with Use in Ophthalmic Surgery 
+
+------------------------------------------------------------
+
+Local anesthetics rapidly cross the placenta, and when used for epidural, paracervical, pudendal or caudal block anesthesia, can cause varying degrees of maternal, fetal and neonatal toxicity [see Clinical Pharmacology (12.3) ] . The incidence and degree of toxicity depend upon the procedure performed, the type and amount of drug used, and the technique of drug administration. Adverse reactions in the parturient, fetus and neonate involve alterations of the central nervous system, peripheral vascular tone and cardiac function. However, dosage recommendations for spinal anesthesia are much lower than dosage recommendations for other major blocks. 
+
+Spinal anesthesia may alter the forces of parturition through changes in uterine contractility or maternal expulsive efforts. Spinal anesthesia has also been reported to prolong the second stage of labor by removing the parturient’s reflex urge to bear down or by interfering with motor function. The use of obstetrical anesthesia may increase the need for forceps assistance. The use of some local anesthetic drug products during labor and delivery may be followed by diminished muscle strength and tone for the first day or two of life.
+
+Data 
+
+Animal Data 
+
+Reproduction studies have been performed in rats at doses up to 6.6 times the human dose and have revealed no evidence of harm to the fetus caused by lidocaine hydrochloride.
+
+In a published study, lidocaine administered to pregnant rats by continuous subcutaneous infusion during the period of organogenesis at 100, 250, and 500 mg/kg/day, did not produce any structural abnormalities, but did result in lower fetal weights at 500 mg/kg/day dose (approximately 9.6 times the maximum recommended human dose [MRHD] of 500 mg lidocaine on a mg/m 2 basis) in the absence of maternal toxicity.
+
+8.2 Lactation 
+
+------------------------------------------------------------
+
+8.4 Pediatric Use 
+
+Dosages in children should be reduced, commensurate with age, body weight and physical condition [see 
+
+
+------------------------------------------------------------
+
+Dosage and Administration (2.6) 
+
+] .
+
+8.5 Geriatric Use 
+
+------------------------------------------------------------
+
+Elderly patients should be given reduced doses commensurate with their age and physical condition [see Dosage and Administration (2.6) ] .
+
+8.6 Hepatic Impairment 
+
+Amide-type local anesthetics such as lidocaine are metabolized by the liver. Patients with severe hepatic impairment, because of their inability to metabolize local anesthetics normally, are at greater risk of developing toxic plasma concentrations and potentially local anesthetic systemic toxicity. Therefore, consider reduced dosing and increased monitoring for local anesthetic systemic toxicity in patients with hepatic impairment treated with Lidocaine Hydrochloride Injection, especially with repeat doses [see Warnings and Precautions (5.8) ] .
+
+10 OVERDOSAGE 
+
+------------------------------------------------------------
+
+Assess if the patient has had allergic-type reactions to amide-type local anesthetics or to other formulation ingredients, such as the antimicrobial preservative methylparaben contained in multiple-dose vials [see Contraindications (4) , Warnings and Precautions (5.6) , Adverse Reactions (6) ] .
+
+17.2 Temporary Loss of Sensation and Motor Activity After Caudal or Epidural Anesthesia 
+
+When appropriate, patients should be informed in advance that they may experience temporary loss of sensation and motor activity, usually in the lower half of the body, following proper administration of caudal or epidural anesthesia. 
+
+Instructions After Dental Injection of Lidocaine Hydrochloride Injection
+
+Advise patients receiving dental injections of Lidocaine Hydrochloride Injection not to chew solid foods or to test the anesthetized area by biting or probing until anesthesia has worn off (up to 7 hours) [see Warnings and Precautions (5.15) ] .
+
+17.3 Methemoglobinemia 

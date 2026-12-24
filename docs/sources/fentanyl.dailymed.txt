@@ -1,0 +1,358 @@
+DRUG       : fentanyl
+SOURCE     : DailyMed (FDA Structured Product Label)
+LABEL      : FENTANYL CITRATE INJECTION [PHLOW CORP.]
+SET ID     : 58dcd3f7-e3d8-4929-a186-8f680a51ff11
+PUBLISHED  : Oct 26, 2026
+DOCUMENT   : HUMAN PRESCRIPTION DRUG LABEL
+URL        : https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=58dcd3f7-e3d8-4929-a186-8f680a51ff11
+RETRIEVED  : 2026-12-20
+REJECTED   : ABSTRAL (FENTANYL CITRATE) TABLET [GALENA BIOPHARMA, INC.]  [excluded product or form] | LAZANDA (FENTANYL CITRATE) SPRAY [ARCHIMEDES PHARMA US INC.]  [form not used in induction] | TRANSMUCOSAL FENTANYL CITRATE (FENTANYL CITRATE) LOZENGE [H.J. HARKINS COMPANY, INC.]  [excluded product or form] | FENTANYL CITRATE LOZENGE [PHYSICIANS TOTAL CARE, INC.]  [excluded product or form]
+
+================================================================
+
+Dosage and Administration ( 2.1 )                              12/2025
+
+Warnings and Precautions ( 5.2 , 5.3 , 5.11 )                  12/2025
+
+1 INDICATIONS AND USAGE
+
+------------------------------------------------------------
+
+2 DOSAGE AND ADMINISTRATION
+
+Fentanyl Citrate Injection should be administered only by persons specifically trained in the use of intravenous anesthetics and management of the respiratory effects of potent opioids.
+
+Ensure that an opioid antagonist, resuscitative and intubation equipment, and oxygen are readily available ( 2.1 ).
+
+Individualize dosing based on the factors such as age, body weight, physical status, underlying pathological condition, use of other drugs, type of anesthesia to be used, and the surgical procedure involved. ( 2.1 )
+
+Initiate treatment in adults with 50 mcg to 100 mcg. ( 2.2 )
+
+Initiate treatment in children 2 to 12 years of age, with a reduced dose as low as 2 mcg/kg to 3 mcg/kg. ( 2.2 )
+
+
+------------------------------------------------------------
+
+2.1 Important Dosage and Administration Instructions
+
+Fentanyl Citrate Injection should be administered only by persons specifically trained in the use of intravenous anesthetics and management of the respiratory effects of potent opioids.
+
+Ensure that an opioid overdose reversal agent (e.g., naloxone, nalmefene), resuscitative and intubation equipment, and oxygen are readily available. 
+
+Individualize dosage based on factors such as age, body weight, physical status, underlying pathological condition, use of other drugs, type of anesthesia to be used, and the surgical procedure involved.
+
+Monitor vital signs routinely.
+
+As with other potent opioids, the respiratory depressant effect of fentanyl may persist longer than the measured analgesic effect. The total dose of all opioid agonists administered should be considered by the practitioner before ordering opioid analgesics during recovery from anesthesia.
+
+If Fentanyl Citrate Injection is administered with a CNS depressant, become familiar with the properties of each drug, particularly each product’s duration of action. In addition, when such a combination is used, fluids and other countermeasures to manage hypotension should be available [see Warnings and Precautions (5.4) ] .
+
+Inspect parenteral drug products visually for particulate matter and discoloration prior to administration, whenever solution and container permit.
+
+2.2 Dosage
+
+------------------------------------------------------------
+
+3 DOSAGE FORMS AND STRENGTHS
+
+Single-Dose Vial:
+
+Fentanyl Citrate Injection, USP, equivalent to 50 mcg fentanyl base per mL, is a preservative-free solution, available in a 2 mL single-dose glass vial.
+
+Fentanyl Citrate Injection, equivalent to 50 mcg fentanyl base per mL, is a preservative-free solution, available in a 2 mL single-dose glass vial. ( 3 )
+
+
+------------------------------------------------------------
+
+4 CONTRAINDICATIONS
+
+Fentanyl Citrate Injection is contraindicated in patients with:
+
+Hypersensitivity to fentanyl (e.g., anaphylaxis) [See Adverse Reactions (6) ] 
+
+Hypersensitivity to fentanyl (4)  
+
+5 WARNINGS AND PRECAUTIONS
+
+------------------------------------------------------------
+
+Monitor such patients closely including vital signs, particularly when initiating and titrating Fentanyl Citrate Injection and when Fentanyl Citrate Injection is given concomitantly with other drugs that depress respiration. To reduce the risk of respiratory depression, proper dosing and titration of Fentanyl Citrate Injection are essential [see Dosage and Administration (2.1) ] .
+
+
+------------------------------------------------------------
+
+Opioids can cause sleep-related breathing disorders including central sleep apnea (CSA) and sleep-related hypoxemia. Opioid use increases the risk of CSA in a dose-dependent fashion. In patients who present with CSA, consider decreasing the opioid dosage using best practices for opioid taper [see Dosage and Administration (2.1) ] .
+
+5.3 Risks from Concomitant Use with Benzodiazepines or Other CNS Depressants
+
+When benzodiazepines or other CNS depressants are used with Fentanyl Citrate Injection, pulmonary arterial pressure may be decreased. This fact should be considered by those who conduct diagnostic and surgical procedures where interpretation of pulmonary arterial pressure measurements might determine final management of the patient. When high dose or anesthetic dosages of Fentanyl Citrate Injection are employed, even relatively small dosages of diazepam may cause cardiovascular depression.
+
+When Fentanyl Citrate Injection is used with CNS depressants, hypotension can occur. If it occurs, consider the possibility of hypovolemia and manage with appropriate parenteral fluid therapy. When operative conditions permit, consider repositioning the patient to improve venous return to the heart. Exercise care in moving and repositioning of patients because of the possibility of orthostatic hypotension. If volume expansion with fluids plus other countermeasures do not correct hypotension, consider administration of pressor agents other than epinephrine.
+
+Epinephrine may paradoxically decrease blood pressure in patients treated with a neuroleptic that blocks alpha adrenergic activity.
+
+Profound sedation, respiratory depression, coma, and death may result from the concomitant use of Fentanyl Citrate Injection with benzodiazepines and/or other CNS depressants, including alcohol (e.g., non-benzodiazepine sedatives/hypnotics, anxiolytics, tranquilizers, muscle relaxants, general anesthetics, antipsychotics, gabapentinoids [gabapentin or pregabalin], and other opioids). 
+
+Observational studies have demonstrated that concomitant use of opioid analgesics and benzodiazepines increases the risk of drug-related mortality compared to use of opioid analgesics alone. Because of similar pharmacological properties, it is reasonable to expect similar risk with the concomitant use of other CNS depressant drugs with opioid analgesics [see Drug Interactions (7) ] .
+
+If the decision is made to manage postoperative pain with Fentanyl Citrate Injection concomitantly with a benzodiazepine or other CNS depressant, start dosing with the lowest effective dosage and titrate based on clinical response. Monitor patients closely for signs and symptoms of respiratory depression, sedation, and hypotension. Fluids or other measures to counter hypotension should be available [see Drug Interactions (7) ] .
+
+5.4 Risks of Concomitant Use or Discontinuation of Cytochrome P450 3A4 Inhibitors and Inducers
+
+------------------------------------------------------------
+
+Concomitant use of Fentanyl Citrate Injection with a CYP3A4 inhibitor, such as macrolide antibiotics (e.g., erythromycin), azole-antifungal agents (e.g., ketoconazole), and protease inhibitors (e.g., ritonavir), may increase plasma concentrations of fentanyl and prolong opioid adverse reactions, which may exacerbate respiratory depression [see Warnings and Precautions (5.2) ] , particularly when an inhibitor is added after a stable dose of Fentanyl Citrate Injection is achieved. Similarly, discontinuation of a CYP3A4 inducer, such as rifampin, carbamazepine, and phenytoin, in Fentanyl Citrate Injection-treated patients may increase fentanyl plasma concentrations and prolong opioid adverse reactions. When using Fentanyl Citrate Injection with CYP3A4 inhibitors or discontinuing CYP3A4 inducers in Fentanyl Citrate Injection-treated patients, monitor patients closely at frequent intervals and consider dosage reduction of Fentanyl Citrate Injection [see Dosage and Administration (2.1) , Drug Interactions (7) ] .
+
+
+------------------------------------------------------------
+
+Concomitant use of Fentanyl Citrate Injection with CYP3A4 inducers or discontinuation of a CYP3A4 inhibitor, could result in lower than expected fentanyl plasma concentrations, decreased efficacy, or, possibly, lead to a withdrawal syndrome in a patient who had developed physical dependence to fentanyl. When using Fentanyl Citrate Injection with CYP3A4 inducers, or discontinuation of a CYP3A4 inhibitor, monitor patients closely at frequent intervals and consider increasing the Fentanyl Citrate Injection dosage [see Dosage and Administration (2.1) , Drug Interactions (7) ] .
+
+5.5 Risks of Muscle Rigidity and Skeletal Muscle Movement
+
+Fentanyl Citrate Injection may cause muscle rigidity, particularly involving the muscles of respiration. The incidence and severity of muscle rigidity is dose related. These effects are related to the dose and speed of injection. Skeletal muscle rigidity also has been reported to occur or recur infrequently in the extended postoperative period usually following high dose administration. In addition, skeletal muscle movements of various groups in the extremities, neck, and external eye have been reported during induction of anesthesia with Fentanyl Citrate Injection; these reported movements have, on rare occasions, been strong enough to pose patient management problems.
+
+These effects are related to the dose and speed of injection and its incidence can be reduced by: 1) administration of up to 1/4 of the full paralyzing dose of a non-depolarizing neuromuscular blocking agent just prior to administration of Fentanyl Citrate Injection; 2) administration of a full paralyzing dose of a neuromuscular blocking agent following loss of eyelash reflex when Fentanyl Citrate Injection is used in anesthetic doses titrated by slow intravenous infusion; or, 3) simultaneous administration of Fentanyl Citrate Injection and a full paralyzing dose of a neuromuscular blocking agent when Fentanyl Citrate Injection is used in rapidly administered anesthetic dosages.
+
+The neuromuscular blocking agent used should be compatible with the patient’s cardiovascular status.
+
+5.6 Severe Cardiovascular Depression
+
+------------------------------------------------------------
+
+Cases of OIH have been reported, both with short-term and longer-term use of opioid analgesics. Though the mechanism of OIH is not fully understood, multiple biochemical pathways have been implicated. Medical literature suggests a strong biological plausibility between opioid analgesics and OIH and allodynia. If a patient is suspected to be experiencing OIH, carefully consider appropriately decreasing the dose of the current opioid analgesic or opioid rotation (safely switching the patient to a different opioid moiety) [see Dosage and Administration (2) ] .
+
+5.8 Serotonin Syndrome with Concomitant Use of Serotonergic Drugs
+
+Cases of serotonin syndrome, a potentially life-threatening condition, have been reported during concomitant use of fentanyl with serotonergic drugs. Serotonergic drugs include selective serotonin reuptake inhibitors (SSRIs), serotonin and norepinephrine reuptake inhibitors (SNRIs), tricyclic antidepressants (TCAs), triptans, 5-HT3 receptor antagonists, drugs that affect the serotonergic neurotransmitter system (e.g., mirtazapine, trazadone, tramadol), certain muscle relaxants (i.e., cyclobenzaprine, metaxalone), and drugs that impair metabolism of serotonin (including MAO inhibitors, both those intended to treat psychiatric disorders and also others, such as linezolid and intravenous methylene blue) [see Drug Interactions (7) ] . This may occur within the recommended dosage range.
+
+Serotonin syndrome symptoms may include mental status changes (e.g., agitation, hallucinations, coma), autonomic instability (e.g., tachycardia, labile blood pressure, hyperthermia), neuromuscular aberrations (e.g., hyperreflexia, incoordination, rigidity), and/or gastrointestinal symptoms (e.g., nausea, vomiting, diarrhea) and can be fatal. The onset of symptoms generally occurs within several hours to a few days of concomitant use but may occur later than that. Discontinue Fentanyl Citrate Injection if serotonin syndrome is suspected.
+
+5.9 Adrenal Insufficiency
+
+------------------------------------------------------------
+
+If concomitant use is necessary, consider dosage reduction of Fentanyl Citrate Injection until stable drug effects are achieved [see Dosage and Administration (2.1) ] . Monitor patients at frequent intervals for respiratory depression and sedation.
+
+If a CYP3A4 inhibitor is discontinued, consider increasing the Fentanyl Citrate Injection dosage until stable drug effects are achieved. Monitor for signs of opioid withdrawal.
+
+Examples: 
+
+Macrolide antibiotics (e.g., erythromycin), azole-antifungal agents (e.g., ketoconazole), protease inhibitors (e.g., ritonavir), grapefruit juice
+
+CYP3A4 Inducers 
+
+Clinical Impact: 
+
+The concomitant use of Fentanyl Citrate Injection and CYP3A4 inducers can decrease the plasma concentration of fentanyl [see Clinical Pharmacology (12.3) ] , resulting in decreased efficacy or onset of a withdrawal syndrome in patients who have developed physical dependence to fentanyl [see Warnings and Precautions (5.3) ] .
+
+After stopping a CYP3A4 inducer, as the effects of the inducer decline, the fentanyl plasma concentration will increase [see Clinical Pharmacology (12.3) ] , which could increase or prolong both the therapeutic effects and adverse reactions and may cause serious respiratory depression.
+
+Intervention: 
+
+If concomitant use is necessary, consider increasing the Fentanyl Citrate Injection dosage until stable drug effects are achieved. Monitor for signs of opioid withdrawal. If a CYP3A4 inducer is discontinued, consider Fentanyl Citrate Injection dosage reduction and monitor for signs of respiratory depression.
+
+Examples: 
+
+Rifampin, carbamazepine, phenytoin
+
+Benzodiazepines and Other Central Nervous System (CNS) Depressants 
+
+Clinical Impact: 
+
+The concomitant use of Fentanyl Citrate Injection with CNS depressants may result in decreased pulmonary artery pressure and may cause hypotension. Even small dosages of diazepam may cause cardiovascular depression when added to high dose or anesthetic dosages of Fentanyl Citrate Injection. As postoperative analgesia, concomitant use of Fentanyl Citrate Injection can increase the risk of hypotension, respiratory depression, profound sedation, coma, and death.
+
+Intervention: 
+
+As postoperative analgesia, start with a lower dose of Fentanyl Citrate Injection and monitor patients for signs of respiratory depression, sedation, and hypotension. Fluids or other measures to counter hypotension should be available [see Warnings and Precautions (5.4) ] .
+
+Examples: 
+
+Benzodiazepines and other sedatives/hypnotics, anxiolytics, barbiturates, tranquilizers, muscle relaxants, general anesthetics, antipsychotics, other opioids, alcohol.
+
+Serotonergic Drugs 
+
+Clinical Impact: 
+
+The concomitant use of opioids with other drugs that affect the serotonergic neurotransmitter system has resulted in serotonin syndrome [see Warnings and Precautions (5.8) ] . 
+
+Intervention: 
+
+If concomitant use is warranted, carefully observe the patient, particularly during treatment initiation and dose adjustment. Discontinue Fentanyl Citrate Injection if serotonin syndrome is suspected. 
+
+Examples: 
+
+Selective serotonin reuptake inhibitors (SSRIs), serotonin and norepinephrine reuptake inhibitors (SNRIs), tricyclic antidepressants (TCAs), triptans, 5-HT3 receptor antagonists, drugs that effect the serotonin neurotransmitter system (e.g., mirtazapine, trazodone, tramadol), certain muscle relaxants (i.e., cyclobenzaprine, metaxalone), monoamine oxidase (MAO) inhibitors (those intended to treat psychiatric disorders and also others, such as linezolid and intravenous methylene blue).
+
+Monoamine Oxidase Inhibitors 
+
+Clinical Impact: 
+
+MAOI interactions with opioids may manifest as serotonin syndrome [see Warnings and Precautions (5.8) ] or opioid toxicity (e.g., respiratory depression, coma) [see Warnings and Precautions (5.2) ] .
+
+Intervention: 
+
+The use of Fentanyl Citrate Injection is not recommended for patients taking MAOIs or within 14 days of stopping such treatment. 
+
+Examples: 
+
+Phenelzine, tranylcypromine, linezolid
+
+Mixed Agonist/Antagonist and Partial Agonist Opioid Analgesics 
+
+Clinical Impact: 
+
+May reduce the analgesic effect of Fentanyl Citrate Injection and/or precipitate withdrawal symptoms.
+
+Intervention :
+
+Avoid concomitant use.
+
+Examples: 
+
+Butorphanol, nalbuphine, pentazocine, buprenorphine.
+
+Muscle Relaxants 
+
+Clinical Impact: 
+
+Fentanyl may enhance the neuromuscular blocking action of skeletal muscle relaxants and produce an increased degree of respiratory depression.
+
+Intervention: 
+
+Monitor patients for signs of respiratory depression that may be greater than otherwise expected and decrease the dosage of Fentanyl Citrate Injection and/or the muscle relaxant as necessary.
+
+  Examples: 
+
+ Cyclobenzaprine, metaxalone
+
+Diuretics 
+
+Clinical Impact: 
+
+Opioids can reduce the efficacy of diuretics by inducing the release of antidiuretic hormone.
+
+Intervention: 
+
+Monitor patients for signs of diminished diuresis and/or effects on blood pressure and increase the dosage of the diuretic as needed.
+
+Anticholinergic Drugs 
+
+Clinical Impact: 
+
+The concomitant use of anticholinergic drugs may increase risk of urinary retention and/or severe constipation, which may lead to paralytic ileus.
+
+Intervention :
+
+Monitor patients for signs of urinary retention or reduced gastric motility when Fentanyl Citrate Injection is used concomitantly with anticholinergic drugs.
+
+Neuroleptics 
+
+Clinical Impact: 
+
+Elevated blood pressure, with and without pre-existing hypertension, has been reported following administration of Fentanyl Citrate Injection combined with a neuroleptic [see Warnings and Precautions (5.14) ] .
+
+Intervention: 
+
+ECG monitoring is indicated when a neuroleptic agent is used in conjunction with Fentanyl Citrate Injection as an anesthetic premedication, for the induction of anesthesia, or as an adjunct in the maintenance of general or regional anesthesia.
+
+Nitrous oxide 
+
+Clinical Impact: 
+
+Nitrous oxide has been reported to produce cardiovascular depression when given with higher doses of Fentanyl Citrate Injection.
+
+Intervention: 
+
+Monitor patients for signs of cardiovascular depression that may be greater than otherwise expected.
+
+Concomitant Use of CNS Depressants : May decrease pulmonary arterial pressure and may cause hypotension. See FPI for management instructions. For post-operative pain, start with the lowest effective dosage and monitor for potentiation of CNS depressant effects. ( 5.4 , 7 )
+
+Mixed Agonist/Antagonist and Partial Agonist Opioid Analgesics : Avoid use with Fentanyl Citrate Injection because they may reduce the analgesic effect of Fentanyl Citrate Injection or precipitate withdrawal symptoms. ( 7 )
+
+8 USE IN SPECIFIC POPULATIONS
+
+------------------------------------------------------------
+
+Use of opioid analgesics for an extended period of time during pregnancy may cause neonatal opioid withdrawal syndrome. Available data with Fentanyl Citrate Injection in pregnant women are insufficient to inform a drug-associated risk for major birth defects and miscarriage or adverse maternal outcomes. There are adverse outcomes reported with fetal exposure to opioid analgesics (see Clinical Considerations) . In animal reproduction studies, fentanyl administration to pregnant rats during organogenesis was embryocidal at doses within the range of the human recommended dosing. No evidence of malformations was noted in animal studies completed to date [see Data] .
+
+The background risk of major birth defects and miscarriage for the indicated population is unknown. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2 to 4% and 15 to 20%, respectively.
+
+Clinical Considerations 
+
+
+------------------------------------------------------------
+
+Fetal/Neonatal Adverse Reactions 
+
+
+------------------------------------------------------------
+
+  Use of opioid analgesics for an extended period of time during pregnancy for medical or nonmedical purposes can result in physical dependence in the neonate and neonatal opioid withdrawal syndrome shortly after birth.
+
+
+------------------------------------------------------------
+
+Neonatal opioid withdrawal syndrome presents as irritability, hyperactivity and abnormal sleep pattern, high pitched cry, tremor, vomiting, diarrhea and failure to gain weight. The onset, duration, and severity of neonatal opioid withdrawal syndrome vary based on the specific opioid used, duration of use, timing and amount of last maternal use, and rate of elimination of the drug by the newborn. Observe newborns for symptoms of neonatal opioid withdrawal syndrome and manage accordingly.
+
+Labor or Delivery 
+
+
+------------------------------------------------------------
+
+There are insufficient data to support the use of fentanyl in labor or delivery. Therefore, such use is not recommended. Opioids cross the placenta and may produce respiratory depression and psycho-physiologic effects in neonates. An opioid overdose reversal agent, such as naloxone or nalmefene, must be available for reversal of opioid-induced respiratory depression in the neonate. Fentanyl Citrate Injection is not recommended for use in pregnant women during or immediately prior to labor, when other analgesic techniques are more appropriate. Opioid analgesics, including Fentanyl Citrate Injection, can prolong labor through actions which temporarily reduce the strength, duration, and frequency of uterine contractions. However, this effect is not consistent and may be offset by an increased rate of cervical dilation, which tends to shorten labor. Monitor neonates exposed to opioid analgesics during labor for signs of excess sedation and respiratory depression.
+
+Data 
+
+Animal Data 
+
+Fentanyl has been shown to be embryocidal in pregnant rats at doses of 30 mcg/kg intravenously (0.05 times the human dose of 100 mcg/kg on a mg/m 2 basis) and 160 mcg/kg subcutaneously (0.26 times the human dose of 100 mcg/kg on a mg/m 2 basis). There was no evidence of teratogenicity reported.
+
+No evidence of malformations or adverse effects on the fetus was reported in a published study in which pregnant rats were administered fentanyl continuously via subcutaneously implanted osmotic minipumps at doses of 10, 100, or 500 mcg/kg/day starting 2-weeks prior to breeding and throughout pregnancy. The high dose was approximately 0.81 times the human dose of 100 mcg/kg on a mg/m 2 basis.   
+
+8.2 Lactation
+
+------------------------------------------------------------
+
+8.4 Pediatric Use
+
+
+------------------------------------------------------------
+
+The safety and efficacy of Fentanyl Citrate Injection in pediatric patients under two years of age has not been established.
+
+
+------------------------------------------------------------
+
+Rare cases of unexplained clinically significant methemoglobinemia have been reported in premature neonates undergoing emergency anesthesia and surgery which included combined use of fentanyl, pancuronium and atropine. A direct cause and effect relationship between the combined use of these drugs and the reported cases of methemoglobinemia has not been established.
+
+8.5 Geriatric Use
+
+Elderly patients (aged 65 years or older) may have increased sensitivity to fentanyl. In general, use caution when selecting a dosage for an elderly patient, usually starting at the low end of the dosing range, reflecting the greater frequency of decreased hepatic, renal, or cardiac function and of concomitant disease or other drug therapy.
+
+Respiratory depression is the chief risk for elderly patients treated with opioids, and has occurred after large initial doses were administered to patients who were not opioid-tolerant or when opioids were co-administered with other agents that depress respiration. Titrate the dosage of Fentanyl Citrate Injection slowly in geriatric patients and monitor closely for signs of central nervous system and respiratory depression [see Warnings and Precautions (5.2) ] .
+
+Fentanyl is known to be substantially excreted by the kidney, and the risk of adverse reactions to this drug may be greater in patients with impaired renal function. Because elderly patients are more likely to have decreased renal function, care should be taken in dose selection, and it may be useful to monitor renal function.
+
+8.6 Hepatic Impairment
+
+------------------------------------------------------------
+
+The minimum effective analgesic concentration will vary widely among patients, especially among patients who have been previously treated with opioid agonists. The minimum effective analgesic concentration of fentanyl for any individual patient may increase over time due to an increase in pain, the development of a new pain syndrome and/or the development of analgesic tolerance [see Dosage and Administration (2.1) ] .
+
+The onset of action of fentanyl is almost immediate when the drug is given intravenously; however, the maximal analgesic effect may not be noted for several minutes. The usual duration of action of the analgesic effect is 30 to 60 minutes after a single intravenous dose of up to 100 mcg. Following intramuscular administration, the onset of action is from seven to eight minutes, and the duration of action is one to two hours.
+
+Concentration – Adverse Reaction Relationships
+
+
+------------------------------------------------------------
+
+There is a relationship between increasing fentanyl plasma concentration and increasing frequency of dose-related opioid adverse reactions such as nausea, vomiting, CNS effects, and respiratory depression. In opioid-tolerant patients, the situation may be altered by the development of tolerance to opioid-related adverse reactions [see Dosage and Administration (2.1) ] .
+
+The onset of action of fentanyl is almost immediate when the drug is given intravenously; however, the maximal respiratory depressant effect may not be noted for several minutes. As with longer acting narcotic analgesics, the duration of the respiratory depressant effect of fentanyl may be longer than the analgesic effect. The following observations have been reported concerning altered respiratory response to CO 2 stimulation following administration of fentanyl citrate:
+
+Diminished sensitivity to CO 2 stimulation may persist longer than depression of respiratory rate. (Altered sensitivity to CO 2 stimulation has been demonstrated for up to four hours following a single dose of 600 mcg fentanyl to healthy volunteers.) Fentanyl frequently slows the respiratory rate, duration and degree of respiratory depression being dose related.
+
+The peak respiratory depressant effect of a single intravenous dose of fentanyl citrate is noted 5 to 15 minutes following injection [see Warnings and Precautions (5.2) ] .
+
+12.3 Pharmacokinetics

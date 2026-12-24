@@ -157,7 +157,7 @@ const probe = pg => pg.evaluate(() => {
 });
 
 (async () => {
-  const b = await chromium.launch({ executablePath:'/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+  const b = await chromium.launch({ executablePath: process.env.PW_CHROME || '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
 
   // ── 1 · THE SIGNED-IN PATIENT HOME IS ON THE PRODUCT'S GROUND ───────────
   console.log('\n── 1 · authenticated patient home: one design system ──');

@@ -177,7 +177,7 @@ const CREATE = (opts = {}) => `(async () => {
   t('...and neither is the create path',
     !/insert\([\s\S]{0,400}markSent/.test(NPC));
 
-  const b = await chromium.launch({ executablePath:'/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+  const b = await chromium.launch({ executablePath: process.env.PW_CHROME || '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
   try {
     /* ── 2. FROM THE DASHBOARD ──────────────────────────────────────────── */
     console.log('\n2. FROM THE DASHBOARD');

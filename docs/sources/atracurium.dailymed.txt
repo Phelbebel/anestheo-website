@@ -1,0 +1,732 @@
+DRUG       : atracurium
+SOURCE     : DailyMed (FDA Structured Product Label)
+LABEL      : ATRACURIUM BESYLATE INJECTION, SOLUTION [MEITHEAL PHARMACEUTICALS INC.]
+SET ID     : efe90ee2-fe9e-421f-9e54-2961085d3b12
+PUBLISHED  : Dec 06, 2024
+DOCUMENT   : HUMAN PRESCRIPTION DRUG LABEL
+URL        : https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=efe90ee2-fe9e-421f-9e54-2961085d3b12
+RETRIEVED  : 2026-12-20
+
+================================================================
+
+DOSAGE AND ADMINISTRATION 
+).
+
+Repeated administration of maintenance doses of atracurium has no cumulative effect on the duration of neuromuscular block if recovery is allowed to begin prior to repeat dosing. Moreover, the time needed to recover from repeat doses does not change with additional doses. Repeat doses can therefore be administered at relatively regular intervals with predictable results. After an initial dose of 0.4 to 0.5 mg/kg under balanced anesthesia, the first maintenance dose (suggested maintenance dose is 0.08 to 0.10 mg/kg) is generally required within 20 to 45 minutes, and subsequent maintenance doses are usually required at approximately 15 to 25 minute intervals.
+
+Once recovery from atracurium's neuromuscular blocking effects begins, it proceeds more rapidly than recovery from d-tubocurarine, metocurine, and pancuronium. Regardless of the atracurium dose, the time from start of recovery (from complete block) to complete (95%) recovery is approximately 30 minutes under balanced anesthesia, and approximately 40 minutes under halothane, enflurane or isoflurane. Repeated doses have no cumulative effect on recovery rate.
+
+Reversal of neuromuscular block produced by atracurium can be achieved with an anticholinesterase agent such as neostigmine, edrophonium, or pyridostigmine, in conjunction with an anticholinergic agent such as atropine or glycopyrrolate. Under balanced anesthesia, reversal can usually be attempted approximately 20 to 35 minutes after an initial atracurium besylate dose of 0.4 to 0.5 mg/kg, or approximately 10 to 30 minutes after a 0.08 to 0.10 mg/kg maintenance dose, when recovery of muscle twitch has started. Complete reversal is usually attained within 8 to 10 minutes of the administration of reversing agents. Rare instances of breathing difficulties, possibly related to incomplete reversal, have been reported following attempted pharmacologic antagonism of atracurium-induced neuromuscular block. As with other agents in this class, the tendency for residual neuromuscular block is increased if reversal is attempted at deep levels of block or if inadequate doses of reversal agents are employed.
+
+The pharmacokinetics of atracurium in humans are essentially linear within the 0.3 to 0.6 mg/kg dose range. The elimination half-life is approximately 20 minutes. THE DURATION OF NEUROMUSCULAR BLOCK PRODUCED BY ATRACURIUM BESYLATE DOES NOT CORRELATE WITH PLASMA PSEUDOCHOLINESTERASE LEVELS AND IS NOT ALTERED BY THE ABSENCE OF RENAL FUNCTION. This is consistent with the results of in vitro studies which have shown that atracurium is inactivated in plasma via two nonoxidative pathways: ester hydrolysis, catalyzed by nonspecific esterases; and Hofmann elimination, a nonenzymatic chemical process which occurs at physiological pH. Some placental transfer occurs in humans.
+
+Radiolabel studies demonstrated that atracurium undergoes extensive degradation in cats, and that neither kidney nor liver plays a major role in this elimination. Biliary and urinary excretion were the major routes of excretion of radioactivity (totaling >90% of the labeled dose within 7 hours of dosing), of which atracurium represented only a minor fraction. The metabolites in bile and urine were similar, including products of Hofmann elimination and ester hydrolysis.
+
+Elderly patients may have slightly altered pharmacokinetic parameters compared to younger patients, with a slightly decreased total plasma clearance which is offset by a corresponding increase in volume of distribution. The net effect is that there has been no significant difference in clinical duration and recovery from neuromuscular block observed between elderly and younger patients receiving atracurium besylate.
+
+Atracurium is a less potent histamine releaser than d-tubocurarine or metocurine. Histamine release is minimal with initial atracurium besylate doses up to 0.5 mg/kg, and hemodynamic changes are minimal within the recommended dose range. A moderate histamine release and significant falls in blood pressure have been seen following 0.6 mg/kg of atracurium besylate. The histamine and hemodynamic responses were poorly correlated. The effects were generally short-lived and manageable, but the possibility of substantial histamine release in sensitive individuals or in patients in whom substantial histamine release would be especially hazardous (e.g., patients with significant cardiovascular disease) must be considered.
+
+It is not known whether the prior use of other nondepolarizing neuromuscular blocking agents has any effect on the activity of atracurium. The prior use of succinylcholine decreases by approximately 2 to 3 minutes the time to maximum block induced by atracurium besylate, and may increase the depth of block. Atracurium should be administered only after a patient recovers from succinylcholine-induced neuromuscular block.
+
+INDICATIONS AND USAGE
+
+------------------------------------------------------------
+
+CONTRAINDICATIONS
+
+Atracurium besylate is contraindicated in patients known to have a hypersensitivity to it. Use of atracurium besylate from multiple dose vials containing benzyl alcohol as a preservative is contraindicated in patients with a known hypersensitivity to benzyl alcohol.
+
+WARNINGS
+
+------------------------------------------------------------
+
+Atracurium besylate injection 10 mL multiple dose vials contain benzyl alcohol. In neonates, benzyl alcohol has been associated with an increased incidence of neurological and other complications which are sometimes fatal. Atracurium besylate 5 mL single use vials do not contain benzyl alcohol (see 
+
+------------------------------------------------------------
+
+PRECAUTIONS, Pediatric Use 
+).
+
+Anaphylaxis
+
+Severe anaphylactic reactions to neuromuscular blocking agents, including atracurium besylate, have been reported. These reactions have in some cases been life-threatening and fatal. Due to the potential severity of these reactions, the necessary precautions, such as the immediate availability of appropriate emergency treatment, should be taken. Precautions should also be taken in those individuals who have had previous anaphylactic reactions to other neuromuscular blocking agents since cross-reactivity between neuromuscular blocking agents, both depolarizing and non-depolarizing, has been reported in this class of drugs.
+
+Risk of Death Due to Medication Errors
+
+Administration of atracurium besylate injection results in paralysis, which may lead to respiratory arrest and death; this progression may be more likely to occur in a patient for whom it is not intended. Confirm proper selection of intended product and avoid confusion with other injectable solutions that are present in critical care and other clinical settings. If another healthcare provider is administering the product, ensure that the intended dose is clearly labeled and communicated.
+
+PRECAUTIONS
+
+------------------------------------------------------------
+
+Atracurium besylate (0.3 mg/kg) has been administered to 26 pregnant women during delivery by cesarean section. No harmful effects were attributable to atracurium in any of the neonates, although small amounts of atracurium were shown to cross the placental barrier. The possibility of respiratory depression in the neonate should always be considered following cesarean section during which a neuromuscular blocking agent has been administered. In patients receiving magnesium sulfate, the reversal of neuromuscular block may be unsatisfactory and the dose of atracurium besylate should be lowered as indicated.
+
+Nursing Mothers
+
+It is not known whether this drug is excreted in human milk. Because many drugs are excreted in human milk, caution should be exercised when atracurium besylate is administered to a nursing woman.
+
+
+------------------------------------------------------------
+
+Pediatric Use
+
+
+------------------------------------------------------------
+
+Safety and effectiveness in pediatric patients below the age of 1 month have not been established.
+
+Geriatric Use
+
+Since marketing in 1983, uncontrolled clinical experience and limited data from controlled trials have not identified differences in effectiveness, safety, or dosage requirements between healthy elderly and younger patients (see 
+CLINICAL PHARMACOLOGY 
+
+------------------------------------------------------------
+
+DOSAGE AND ADMINISTRATION 
+).
+
+ADVERSE REACTIONS
+
+Observed in Controlled Clinical Studies
+
+Atracurium was well tolerated and produced few adverse reactions during extensive clinical trials. Most adverse reactions were suggestive of histamine release. In studies including 875 patients, atracurium was discontinued in only one patient (who required treatment for bronchial secretions) and six other patients required treatment for adverse reactions attributable to atracurium (wheezing in one, hypotension in five). Of the five patients who required treatment for hypotension, three had a history of significant cardiovascular disease. The overall incidence rate for clinically important adverse reactions, therefore, was 7/875 or 0.8%.
+
+Table 1 includes all adverse reactions reported attributable to atracurium during clinical trials with 875
+
+patients.
+
+Table 1: Percent of Patients Reporting Adverse Reactions
+
+* Includes the recommended initial dosage range for most patients.
+
+Adverse Reaction 
+
+Initial Atracurium Dose (mg/kg) 
+
+0.00-0.30
+(n = 485)
+
+0.31-0.50*
+(n = 366)
+
+≥0.60
+(n = 24)
+
+Total
+(n = 875)
+
+Skin Flush
+
+1.0%
+
+8.7%
+
+29.2%
+
+5.0%
+
+Erythema
+
+0.6%
+
+0.5%
+
+0%
+
+0.6%
+
+Itching
+
+0.4%
+
+0%
+
+0%
+
+0.2%
+
+Wheezing/Bronchial Secretions
+
+0.2%
+
+0.3%
+
+0%
+
+0.2%
+
+Hives
+
+0.2%
+
+0%
+
+0%
+
+0.1%
+
+Most adverse reactions were of little clinical significance unless they were associated with significant hemodynamic changes. Table 2 summarizes the incidences of substantial vital sign changes noted during atracurium clinical trials with 530 patients, without cardiovascular disease, in whom these parameters were assessed.
+
+Table 2: Percent of Patients Showing >30% Vital Sign Changes Following Administration of Atracurium
+
+* Includes the recommended initial dosage range for most patients.
+
+Vital Sign Change 
+
+Initial Atracurium Dose (mg/kg) 
+
+0.00-0.30
+(n = 365)
+
+0.31-0.50*
+(n = 144)
+
+≥0.60
+(n = 21)
+
+Total
+(n = 530)
+
+Mean Arterial Pressure
+
+Increase
+
+1.9%
+
+2.8%
+
+0%
+
+2.1%
+
+Decrease
+
+1.1%
+
+2.1%
+
+14.3%
+
+1.9%
+
+Heart Rate
+
+Increase
+
+1.6%
+
+2.8%
+
+4.8%
+
+2.1%
+
+Decrease
+
+0.8%
+
+0%
+
+0%
+
+0.6%
+
+Observed in Clinical Practice
+
+Based on initial clinical practice experience in approximately 3 million patients who received atracurium in the U.S. and in the United Kingdom, spontaneously reported adverse reactions were uncommon (approximately 0.01% to 0.02%). The following adverse reactions are among the most frequently reported, but there are insufficient data to support an estimate of their incidence:
+
+General: Allergic reactions (anaphylactic or anaphylactoid responses) which, in rare instances, were severe (e.g., cardiac arrest)
+
+Musculoskeletal: Inadequate block, prolonged block
+
+Cardiovascular: Hypotension, vasodilatation (flushing), tachycardia, bradycardia
+
+Respiratory: Dyspnea, bronchospasm, laryngospasm
+
+Integumentary: Rash, urticaria, reaction at injection site
+
+There have been rare spontaneous reports of seizures in ICU patients following long-term infusion of atracurium to support mechanical ventilation. There are insufficient data to define the contribution, if any, of atracurium and/or its metabolite laudanosine (see 
+PRECAUTIONS, Long-Term Use in Intensive Care Unit (ICU) 
+).
+
+There have been post-marketing reports of severe allergic reactions (anaphylactic and anaphylactoid reactions) associated with use of neuromuscular blocking agents, including atracurium besylate. These reactions, in some cases, have been life-threatening and fatal. Because these reactions were reported voluntarily from a population of uncertain size, it is not possible to reliably estimate their frequency (see 
+WARNINGS 
+
+------------------------------------------------------------
+
+Three pediatric patients (3 weeks, 4 and 5 months of age) unintentionally received doses of 0.8 mg/kg to 1 mg/kg of atracurium besylate. The time to 25% recovery (50 to 55 minutes) following these doses, which were 5 to 6 times the ED 95 dose, was moderately longer than the corresponding time observed following doses 2 to 2.5 times the atracurium ED 95 dose in infants (22 to 36 minutes). Cardiovascular changes were minimal. Nonetheless the possibility of cardiovascular changes must be considered in the case of overdose.
+
+An adult patient (17 years of age) unintentionally received an initial dose of 1.3 mg/kg of atracurium besylate. The time from injection to 25% recovery (83 minutes) was approximately twice that observed following maximum recommended doses in adults (35 to 45 minutes). The patient experienced moderate hemodynamic changes (13% increase in mean arterial pressure and 27% increase in heart rate) which persisted for 40 minutes and did not require treatment.
+
+The intravenous LD 50 s determined in non-ventilated male and female albino mice and male Wistar rats were 1.9, 2.01 and 1.31 mg/kg, respectively. Deaths occurred within 2 minutes and were caused by respiratory paralysis. The subcutaneous LD 50 determined in non-ventilated male Wistar rats was 282.8 mg/kg. Tremors, ptosis, loss of reflexes and respiratory failure preceded death which occurred 45 to 120 minutes after injection.
+
+
+------------------------------------------------------------
+
+DOSAGE AND ADMINISTRATION
+
+To avoid distress to the patient, atracurium should not be administered before unconsciousness has been induced. Atracurium should not be mixed in the same syringe, or administered simultaneously through the same needle, with alkaline solutions (e.g., barbiturate solutions).
+
+Atracurium besylate should be administered intravenously. DO NOT GIVE ATRACURIUM BESYLATE BY INTRAMUSCULAR ADMINISTRATION. Intramuscular administration of atracurium besylate may result in tissue irritation and there are no clinical data to support this route of administration.
+
+As with other neuromuscular blocking agents, the use of a peripheral nerve stimulator will permit the most advantageous use of atracurium besylate, minimizing the possibility of overdosage or underdosage, and assist in the evaluation of recovery.
+
+Bolus Doses for Intubation and Maintenance of Neuromuscular Block
+
+Adults
+
+An atracurium besylate dose of 0.4 to 0.5 mg/kg (1.7 to 2.2 times the ED 95 ), given as an intravenous bolus injection, is the recommended initial dose for most patients. With this dose, good or excellent conditions for nonemergency intubation can be expected in 2 to 2.5 minutes in most patients, with maximum neuromuscular block achieved approximately 3 to 5 minutes after injection. Clinically required neuromuscular block generally lasts 20 to 35 minutes under balanced anesthesia. Under balanced anesthesia, recovery to 25% of control is achieved approximately 35 to 45 minutes after injection, and recovery is usually 95% complete approximately 60 minutes after injection.
+
+Atracurium is potentiated by isoflurane or enflurane anesthesia. The same initial atracurium besylate dose of 0.4 to 0.5 mg/kg may be used for intubation prior to administration of these inhalation agents; however, if atracurium is first administered under steady-state of isoflurane or enflurane, the initial atracurium besylate dose should be reduced by approximately one-third, i.e., to 0.25 to 0.35 mg/kg, to adjust for the potentiating effects of these anesthetic agents. With halothane, which has only a marginal (approximately 20%) potentiating effect on atracurium, smaller dosage reductions may be considered.
+
+Atracurium besylate doses of 0.08 to 0.10 mg/kg are recommended for maintenance of neuromuscular block during prolonged surgical procedures. The first maintenance dose will generally be required 20 to 45 minutes after the initial atracurium besylate injection, but the need for maintenance doses should be determined by clinical criteria. Because atracurium lacks cumulative effects, maintenance doses may be administered at relatively regular intervals for each patient, ranging approximately from 15 to 25 minutes under balanced anesthesia, slightly longer under isoflurane or enflurane. Higher atracurium doses (up to 0.2 mg/kg) permit maintenance dosing at longer intervals.
+
+
+------------------------------------------------------------
+
+Pediatric Patients
+
+
+------------------------------------------------------------
+
+No atracurium dosage adjustments are required for pediatric patients two years of age or older. An atracurium besylate dose of 0.3 to 0.4 mg/kg is recommended as the initial dose for infants (1 month to 2 years of age) under halothane anesthesia. Maintenance doses may be required with slightly greater frequency in infants and children than in adults.
+
+Special Considerations
+
+An initial atracurium besylate dose of 0.3 to 0.4 mg/kg, given slowly or in divided doses over one minute, is recommended for adults, children, or infants with significant cardiovascular disease and for adults, children, or infants with any history (e.g., severe anaphylactoid reactions or asthma) suggesting a greater risk of histamine release.
+
+Dosage reductions must be considered also in patients with neuromuscular disease, severe electrolyte disorders, or carcinomatosis in which potentiation of neuromuscular block or difficulties with reversal have been demonstrated. There has been no clinical experience with atracurium in these patients, and no specific dosage adjustments can be recommended. No atracurium dosage adjustments are required for patients with renal disease.
+
+An initial atracurium besylate dose of 0.3 to 0.4 mg/kg is recommended for adults following the use of succinylcholine for intubation under balanced anesthesia. Further reductions may be desirable with the use of potent inhalation anesthetics. The patient should be permitted to recover from the effects of succinylcholine prior to atracurium administration. Insufficient data are available for recommendation of a specific initial atracurium dose for administration following the use of succinylcholine in children and infants.
+
+Use by Continuous Infusion
+
+Infusion in the Operating Room (OR)
+
+
+------------------------------------------------------------
+
+After administration of a recommended initial bolus dose of atracurium besylate injection (0.3 to 0.5 mg/kg), a diluted solution of atracurium besylate can be administered by continuous infusion to adults and pediatric patients aged 2 or more years for maintenance of neuromuscular block during extended surgical procedures.
+
+Infusion of atracurium should be individualized for each patient. The rate of administration should be adjusted according to the patient's response as determined by peripheral nerve stimulation. Accurate dosing is best achieved using a precision infusion device.
+
+
+------------------------------------------------------------
+
+Infusion of atracurium should be initiated only after early evidence of spontaneous recovery from the bolus dose. An initial infusion rate of 9 to 10 mcg/kg/min may be required to rapidly counteract the spontaneous recovery of neuromuscular function. Thereafter, a rate of 5 to 9 mcg/kg/min should be adequate to maintain continuous neuromuscular block in the range of 89% to 99% in most pediatric and adult patients under balanced anesthesia. Occasional patients may require infusion rates as low as 2 mcg/kg/min or as high as 15 mcg/kg/min.
+
+The neuromuscular blocking effect of atracurium administered by infusion is potentiated by enflurane or isoflurane and, to a lesser extent, by halothane. Reduction in the infusion rate of atracurium should, therefore, be considered for patients receiving inhalation anesthesia. The rate of atracurium infusion should be reduced by approximately one-third in the presence of steady-state enflurane or isoflurane anesthesia; smaller reductions should be considered in the presence of halothane.
+
+In patients undergoing cardiopulmonary bypass with induced hypothermia, the rate of infusion of atracurium required to maintain adequate surgical relaxation during hypothermia (25° to 28°C) has been shown to be approximately half the rate required during normothermia.
+
+Spontaneous recovery from neuromuscular block following discontinuation of atracurium infusion may be expected to proceed at a rate comparable to that following administration of a single bolus dose.
+
+Infusion in the Intensive Care Unit (ICU)
+
+The principles for infusion of atracurium in the OR are also applicable to use in the ICU.
+
+
+------------------------------------------------------------
+
+An infusion rate of 11 to 13 mcg/kg/min (range: 4.5 to 29.5) should provide adequate neuromuscular block in adult patients in an ICU. Limited information suggests that infusion rates required for pediatric patients in the ICU may be higher than in adult patients. There may be wide interpatient variability in dosage requirements and these requirements may increase or decrease with time (see 
+PRECAUTIONS, Long-Term Use in Intensive Care Unit (ICU) 
+). Following recovery from neuromuscular block, readministration of a bolus dose may be necessary to quickly re-establish neuromuscular block prior to reinstitution of the infusion.
+
+Infusion Rate Tables
+
+The amount of infusion solution required per minute will depend upon the concentration of atracurium in the infusion solution, the desired dose of atracurium, and the patient's weight. The following tables provide guidelines for delivery, in mL/hr (equivalent to microdrops/min when 60 microdrops = 1 mL), of atracurium solutions in concentrations of 0.2 mg/mL (20 mg in 100 mL) or 0.5 mg/mL (50 mg in 100 mL) with an infusion pump or a gravity flow device.
+
+Table 3: Atracurium Besylate Infusion Rates for a Concentration of 0.2 mg/mL
+
+Patient
+Weight
+(kg)
+
+Drug Delivery Rate (mcg/kg/min) 
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+13
+
+Infusion Delivery Rate (mL/hr) 
+
+30
+
+45
+
+54
+
+63
+
+72
+
+81
+
+90
+
+99
+
+108
+
+117
+
+35
+
+53
+
+63
+
+74
+
+84
+
+95
+
+105
+
+116
+
+126
+
+137
+
+40
+
+60
+
+72
+
+84
+
+96
+
+108
+
+120
+
+132
+
+144
+
+156
+
+45
+
+68
+
+81
+
+95
+
+108
+
+122
+
+135
+
+149
+
+162
+
+176
+
+50
+
+75
+
+90
+
+105
+
+120
+
+135
+
+150
+
+165
+
+180
+
+195
+
+55
+
+83
+
+99
+
+116
+
+132
+
+149
+
+165
+
+182
+
+198
+
+215
+
+60
+
+90
+
+108
+
+126
+
+144
+
+162
+
+180
+
+198
+
+216
+
+234
+
+65
+
+98
+
+117
+
+137
+
+156
+
+176
+
+195
+
+215
+
+234
+
+254
+
+70
+
+105
+
+126
+
+147
+
+168
+
+189
+
+210
+
+231
+
+252
+
+273
+
+75
+
+113
+
+135
+
+158
+
+180
+
+203
+
+225
+
+248
+
+270
+
+293
+
+80
+
+120
+
+144
+
+168
+
+192
+
+216
+
+240
+
+264
+
+288
+
+312
+
+90
+
+135
+
+162
+
+189
+
+216
+
+243
+
+270
+
+297
+
+324
+
+351
+
+100
+
+150
+
+180
+
+210
+
+240
+
+270
+
+300
+
+330
+
+360
+
+390
+
+Table 4: Atracurium Besylate Infusion Rates for a Concentration of 0.5 mg/mL
+
+Patient
+Weight
+(kg)
+
+Drug Delivery Rate (mcg/kg/min) 
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+13
+
+Infusion Delivery Rate (mL/hr) 
+
+30
+
+18
+
+22
+
+25
+
+29
+
+32
+
+36
+
+40
+
+43
+
+47
+
+35
+
+21
+
+25
+
+29
+
+34
+
+38
+
+42
+
+46
+
+50
+
+55
+
+40
+
+24
+
+29
+
+34
+
+38
+
+43
+
+48
+
+53
+
+58
+
+62
+
+45
+
+27
+
+32
+
+38
+
+43
+
+49
+
+54
+
+59
+
+65
+

@@ -1,0 +1,592 @@
+DRUG       : dexmedetomidine
+SOURCE     : DailyMed (FDA Structured Product Label)
+LABEL      : DEXMEDETOMIDINE INJECTION, SOLUTION, CONCENTRATE [MYLAN INSTITUTIONAL LLC]
+SET ID     : ebdfe2e8-30ca-4f18-935a-41bcbbce4937
+PUBLISHED  : Dec 11, 2026
+DOCUMENT   : HUMAN PRESCRIPTION DRUG LABEL
+URL        : https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ebdfe2e8-30ca-4f18-935a-41bcbbce4937
+RETRIEVED  : 2026-12-20
+REJECTED   : IGALMI (DEXMEDETOMIDINE) FILM [BIOXCEL THERAPEUTICS, INC.]  [excluded product or form] | DEXMEDETOMIDINE HYDROCHLORIDE POWDER [GRINDEKS JOINT STOCK COMPANY]  [not identified as a parenteral product] | DEXMEDESED (DEXMEDETOMIDINE HYDROCHLORIDE) INJECTION, SOLUTION [DECHRA VETERINARY PRODUCTS, LLC]  [excluded product or form] | DEXVETRA (DEXMEDETOMIDINE HYDROCHLORIDE) INJECTION, SOLUTION [PARNELL TECHNOLOGIES PTY LTD]  [excluded product or form] | SEDEXODINE (DEXMEDETOMIDINE HYDROCHLORIDE) INJECTION, SOLUTION [MWI ANIMAL HEALTH]  [excluded product or form] | DEXMEDVET (DEXMEDETOMIDINE HYDROCHLORIDE) INJECTION, SOLUTION [CRONUS PHARMA LLC]  [excluded product or form]
+
+================================================================
+
+• Sedation of non-intubated pediatric patients aged 1 month to less than 18 years prior to and during non-invasive procedures. ( 1.2 )
+
+1.1 Intensive Care Unit Sedation 
+
+Dexmedetomidine injection is indicated for sedation of initially intubated and mechanically ventilated adult patients during treatment in an intensive care setting. Dexmedetomidine injection should be administered by continuous infusion not to exceed 24 hours.
+
+Dexmedetomidine injection has been continuously infused in mechanically ventilated adult patients prior to extubation, during extubation, and post-extubation. It is not necessary to discontinue dexmedetomidine injection prior to extubation.
+
+1.2 Procedural Sedation 
+
+------------------------------------------------------------
+
+Dexmedetomidine injection is indicated for sedation of non-intubated pediatric patients aged 1 month to less than 18 years prior to and during non-invasive procedures . 
+
+
+------------------------------------------------------------
+
+2 DOSAGE AND ADMINISTRATION 
+
+• Individualize and titrate dexmedetomidine injection dosing to desired clinical effect. ( 2.1 )
+
+• Administer dexmedetomidine injection using a controlled infusion device. ( 2.1 )
+
+• Dilute the 200 mcg/2 mL (100 mcg/mL) vial contents in 0.9% sodium chloride solution to achieve required concentration (4 mcg/mL) prior to administration. ( 2.4 )
+
+• 
+For Adult Intensive Care Unit Sedation : Initiate at one mcg/kg over 10 minutes, followed by a maintenance infusion of 0.2 mcg/kg/ 
+hour 
+ to 0.7 mcg/kg/ 
+hour 
+. ( 2.2 )
+
+• 
+For Adult Procedural Sedation : Initiate at one mcg/kg over 10 
+minutes 
+, followed by a maintenance infusion initiated at 0.6 mcg/kg/ 
+hour 
+ and titrated to achieve desired clinical effect with doses ranging from 0.2 mcg/kg/ 
+hour 
+ to 1 mcg/kg/ 
+hour 
+. ( 2.2 )
+
+• 
+
+------------------------------------------------------------
+
+For Sedation of Pediatric Patients During Non-invasive Procedures : Patients 1 month to less than 2 years old initiate at 1.5 mcg/kg over 10 
+minutes   followed by a maintenance infusion of 1.5 mcg/kg/ 
+hour   and titrated to achieve desired clinical effect with dosage ranging from 0.5 mcg/kg/ 
+hour   to 1.5 mcg/kg/ 
+hour 
+; patients 2 to less than 18 years old initiate at 2 mcg/kg over 10 
+minutes   followed by a maintenance infusion of 1.5 mcg/kg/ 
+hour   and titrated to achieve desired clinical effect with dosage ranging from 0.5 mcg/kg/ 
+hour   to 1.5 mcg/kg/ 
+hour 
+. ( 2.2 )
+
+• 
+Alternative Doses : Recommended for patients over 65 years of age and awake fiberoptic intubation patients. ( 2.2 )
+
+2.1 Administration Instructions 
+
+------------------------------------------------------------
+
+DOSAGE AND ADMINISTRATION 
+
+Initiation of Intensive Care Unit Sedation 
+
+For adult patients: a loading infusion of one mcg/kg over 10 
+minutes 
+.
+
+For adult patients being converted from alternate sedative therapy: a loading dose may not be required.
+
+For patients over 65 years of age: Consider a dose reduction [see Use in Specific Populations (8.5) ] .
+
+For adult patients with impaired hepatic function: Consider a dose reduction [see Use in Specific Populations (8.6) , Clinical Pharmacology (12.3) ] .
+
+Maintenance of Intensive Care Unit Sedation 
+
+For adult patients: a maintenance infusion of 0.2 mcg/kg/ 
+hour 
+to 0.7 mcg/kg/ 
+hour 
+. The rate of the maintenance infusion should be adjusted to achieve the desired level of sedation.
+
+For patients over 65 years of age: Consider a dose reduction [see Use in Specific Populations (8.5) ] .
+
+For adult patients with impaired hepatic function: Consider a dose reduction [see Use in Specific Populations (8.6) , Clinical Pharmacology (12.3) ] .
+
+Initiation of Procedural Sedation 
+
+For adult patients: a loading infusion of one mcg/kg over 10 
+minutes 
+. For less invasive procedures such as ophthalmic surgery, a loading infusion of 0.5 mcg/kg given over 10 
+minutes 
+may be suitable.
+
+For awake fiberoptic intubation in adult patients: a loading infusion of one mcg/kg over 10 
+minutes 
+.
+
+For patients over 65 years of age: a loading infusion of 0.5 mcg/kg over 10 
+minutes 
+  [see Use in Specific Populations (8.5) ] .
+
+For adult patients with impaired hepatic function: Consider a dose reduction [see Use in Specific Populations (8.6) , Clinical Pharmacology (12.3) ] .
+
+Maintenance of Procedural Sedation 
+
+For adult patients: the maintenance infusion is generally initiated at 0.6 mcg/kg/ 
+hour 
+and titrated to achieve desired clinical effect with doses ranging from 0.2 mcg/kg/ 
+hour 
+to 1 mcg/kg/ 
+hour 
+. Adjust the rate of the maintenance infusion to achieve the targeted level of sedation.
+
+For awake fiberoptic intubation in adult patients: a maintenance infusion of 0.7 mcg/kg/ 
+hour 
+is recommended until the endotracheal tube is secured.
+
+For patients over 65 years of age: Consider a dose reduction [see Use in Specific Populations (8.5) ] .
+
+For adult patients with impaired hepatic function: Consider a dose reduction [see Use in Specific Populations (8.6) , Clinical Pharmacology (12.3) ] .
+
+
+------------------------------------------------------------
+
+Table 2: Recommended Dosage in Pediatric Patients 
+
+INDICATION 
+
+
+------------------------------------------------------------
+
+DOSAGE AND ADMINISTRATION 
+
+Initiation of Sedation During Non-invasive Procedures 
+
+
+------------------------------------------------------------
+
+For pediatric patients: 
+
+• 1 month to less than 2 years: a loading infusion of 1.5 mcg/kg over 10 
+minutes 
+.
+
+• 2 to less than 18 years: a loading infusion of 2 mcg/kg over 10 
+minutes 
+.
+
+Consider a reduction in dosage if clinically indicated.
+
+Maintenance of Sedation During Non-invasive Procedures 
+
+
+------------------------------------------------------------
+
+For pediatric patients: 
+
+• 1 month to less than 18 years: the maintenance infusion is generally initiated at 1.5 mcg/kg/ 
+hour   and titrated to achieve desired clinical effect with dosage ranging from 0.5 mcg/kg/ 
+hour   to 1.5 mcg/kg/ 
+hour 
+.
+
+As clinically warranted, titrate the maintenance dose to individual patient clinical response.
+
+2.3 Dosage Adjustment 
+
+------------------------------------------------------------
+
+3 DOSAGE FORMS AND STRENGTHS 
+
+Dexmedetomidine Injection USP, 200 mcg/2 mL (100 mcg/mL) is a clear and colorless solution in a single-dose vial, to be used after dilution.
+
+Dexmedetomidine Injection, 200 mcg/2 mL (100 mcg/mL) in a single-dose vial. To be used after dilution. ( 3 )
+
+
+------------------------------------------------------------
+
+4 CONTRAINDICATIONS 
+
+None.
+
+None. ( 4 )
+
+5 WARNINGS AND PRECAUTIONS 
+
+------------------------------------------------------------
+
+In pediatric patients, mild transient withdrawal symptoms of emergence delirium or agitation were seen after discontinuation of short-term infusions of dexmedetomidine injection (< 2 hours) [see Adverse Reactions (6.1) ]. 
+
+5.6 Diabetes Insipidus 
+
+Cases of diabetes insipidus (DI) have been reported with use of dexmedetomidine in the setting of sedation. Signs of DI in this setting include polyuria (output > 125 mL/hr), diluted urine (osmolality < 300 mOsm/kg), and hypernatremia (serum sodium > 145 mmol/L). If unrecognized, this condition can lead to hemodynamic instability including unstable blood pressure and increased risk of other cardiovascular sequelae. 
+
+In reported cases, signs of DI have spontaneously resolved following discontinuation of dexmedetomidine, with resolution often occurring after 24 hours. Monitor urine output and laboratory data for signs of DI during and after dexmedetomidine administration. If DI is suspected, adjust fluid management, provide supportive care, and consider discontinuing dexmedetomidine. If such care is insufficient, or in a setting where dexmedetomidine is used for an extended treatment period, consider expert consultation to assist with patient management .
+
+5.7 Tolerance and Tachyphylaxis 
+
+------------------------------------------------------------
+
+Since dexmedetomidine clearance decreases with severity of hepatic impairment, dose reduction should be considered in patients with impaired hepatic function [see Dosage and Administration (2.2 , 2.3) ] . 
+
+6 ADVERSE REACTIONS 
+
+The following clinically significant adverse reactions are described elsewhere in the labeling:
+
+• Hypotension, bradycardia and sinus arrest [see Warnings and Precautions (5.2) ] 
+
+• Transient hypertension [see Warnings and Precautions (5.3) ] 
+
+• The most common adverse reactions (incidence > 2%) in adults are hypotension, bradycardia, and dry mouth. ( 6.1 )
+
+
+------------------------------------------------------------
+
+• The most common adverse reactions (incidence > 5%) in pediatric patients aged 1 month to less than 17 years are bradypnea, bradycardia, hypertension, and hypotension. ( 6.1 )
+
+• Adverse reactions in adults, associated with infusions > 24 hours in duration include ARDS, respiratory failure, and agitation. ( 6.1 )
+
+To report SUSPECTED ADVERSE REACTIONS, contact 
+Mylan at 1-877-446-3679 (1-877-4-INFO-RX) 
+or FDA at 1-800-FDA-1088 or www.fda.gov/medwatch. 
+
+6.1 Clinical Trials Experience 
+
+------------------------------------------------------------
+
+Pediatric Sedation for Magnetic Resonance Imaging 
+
+
+------------------------------------------------------------
+
+Adverse reaction information is derived from a trial for sedation of pediatric procedural during a non-invasive procedure [see Clinical Studies (14.2) ] in which 122 pediatric patients aged 1 month to less than 17 years undergoing magnetic resonance imaging (MRI) scans received dexmedetomidine injection. In pediatric patients 1 month to less than 2 years old, the median total dose for the dexmedetomidine injection low, middle, and high dose treatment groups was 8.30, 18.90, and 22.75 mcg, respectively. The median duration of treatment ranged from 52.5 to 69 minutes across treatment groups. In pediatric patients 2 to less than 17 years old, the median total dose for the dexmedetomidine injection low, middle, and high dose treatment groups was 21.30, 43.90, and 80.25 mcg, respectively. The median duration of treatment ranged from 56.5 to 66 minutes across treatment groups.
+
+
+------------------------------------------------------------
+
+All-causality treatment-emergent adverse reactions occurring in the combined age group of pediatric patients during the procedure at an incidence of > 5% are provided in Table 8. The most frequent treatment-emergent adverse events were bradypnea, bradycardia, hypertension, and hypotension [see Warnings and Precautions (5.2 , 5.3) ] . In the combined age group and in each age group, increased incidence in bradycardia and hypertension was observed with increasing dexmedetomidine injection dose. Mild transient withdrawal symptoms of emergence delirium or agitation occurred in 3 of 122 patients after discontinuation of dexmedetomidine injection infusion [see Warnings and Precautions (5.5) ] . All reported treatment-emergent adverse reactions were mild to moderate in severity and the majority resolved without medical intervention. No subject in the study required airway intervention, including a jaw thrust or insertion of a nasal or oral airway. A similar profile was observed in the pediatric patients 1 month to less than 2 years old and in pediatric patients 2 to less than 17 years old. Pre-specified criteria for the vital signs to be reported as adverse events are footnoted below the table.
+
+
+------------------------------------------------------------
+
+Table 8: Treatment-Emergent Adverse Events with Incidence > 5%–Pediatric Patients During Noninvasive Procedure 
+
+
+------------------------------------------------------------
+
+N = Number of pediatric patients evaluable for adverse events.
+
+Dexmedetomidine
+Injection
+Low Dose
+(N = 42) 
+
+------------------------------------------------------------
+
+Number (%) of Pediatric Patients 
+
+n (%) 
+
+n (%) 
+
+n (%) 
+
+n (%) 
+
+Adverse Event 
+
+Bradypnea Bradypnea was defined as respiratory rate < 1 st centile of the age adjusted normal range. 
+
+33 (79)
+
+27 (64)
+
+22 (58)
+
+82 (67)
+
+Bradycardia Bradycardia was defined as a decrease in HR of 30% from baseline or absolute HR ≤ 1 st centile of the age adjusted normal range. 
+
+24 (57)
+
+24 (57)
+
+27 (71)
+
+75 (62)
+
+
+------------------------------------------------------------
+
+Hypertension For pediatric patients 1 month to less than 1 year old, hypertension was defined as supine systolic blood pressure ≥ 104 mm/Hg and/or diastolic blood pressure ≥ 56 mmHg measurements. For pediatric patients 1 to less than 17 years old: hypertension was defined as supine systolic blood pressure and/or diastolic blood pressure measurements ≥ 95 th percentile for gender, age, and height. 
+
+11 (26)
+
+17 (41)
+
+18 (47)
+
+46 (38)
+
+Hypotension Hypotension was defined as a decrease in systolic blood pressure ≥ 30% from baseline. 
+
+13 (31)
+
+11 (26)
+
+6 (16)
+
+30 (25)
+
+Hypoxia Hypoxia was defined as oxygen saturation < 90% for any duration. 
+
+6 (14)
+
+3 (7)
+
+1 (3)
+
+10 (8)
+
+Diastolic Hypertension 
+
+3 (7)
+
+3 (7)
+
+4 (11)
+
+10 (8)
+
+Systolic Hypertension 
+
+1 (2)
+
+5 (12)
+
+3 (8)
+
+9 (7)
+
+Tachycardia
+
+3 (7)
+
+1 (2)
+
+1 (3)
+
+5 (4)
+
+6.2 Postmarketing Experience 
+
+------------------------------------------------------------
+
+8.4 Pediatric Use 
+
+Sedation for Non-Invasive Procedures 
+
+
+------------------------------------------------------------
+
+The safety and efficacy of dexmedetomidine injection have been established in pediatric patients 1 month to less than 18 years of age for sedation during non-invasive procedures. Use in this age group is based on one randomized double-blind, dose-ranging safety and efficacy trial in non-intubated pediatric patients 1 month to less than 17 years of age who required sedation prior to undergoing MRI scans [see Clinical Studies (14.2) ] . An increase in frequency of bradypnea, bradycardia, hypertension and hypotension was observed in pediatric patients treated with dexmedetomidine injection [see Adverse Reactions (6.1) ]. The overall safety profile of dexmedetomidine injection in pediatric patients was consistent with the known safety profile in adults [see Adverse Reactions (6.1) ] .
+
+
+------------------------------------------------------------
+
+The safety and effectiveness of dexmedetomidine injection have not been established in pediatric patients less than 1 month of age.
+
+ICU Sedation 
+
+
+------------------------------------------------------------
+
+The safety and efficacy of dexmedetomidine injection have not been established in pediatric patients for ICU sedation. One assessor-blinded trial in pediatric patients and two open label studies in neonates were conducted to assess efficacy for ICU sedation. These studies did not meet their primary efficacy endpoints and the safety data submitted were insufficient to fully characterize the safety profile of dexmedetomidine injection for these patient populations.
+
+8.5 Geriatric Use 
+
+Intensive Care Unit Sedation 
+
+
+------------------------------------------------------------
+
+A total of 729 patients in the clinical studies were 65 years of age and over. A total of 200 patients were 75 years of age and over. In patients greater than 65 years of age, a higher incidence of bradycardia and hypotension was observed following administration of dexmedetomidine injection [see Warnings and Precautions (5.2) ] . Therefore, a dose reduction may be considered in patients over 65 years of age [see Dosage and Administration (2.2 , 2.3) , Clinical Pharmacology (12.3) ] .
+
+Procedural Sedation 
+
+A total of 131 patients in the clinical studies were 65 years of age and over. A total of 47 patients were 75 years of age and over. Hypotension occurred in a higher incidence in dexmedetomidine injection-treated patients 65 years or older (72%) and 75 years or older (74%) as compared to patients < 65 years (47%). A reduced loading dose of 0.5 mcg/kg given over 10 minutes is recommended and a reduction in the maintenance infusion should be considered for patients greater than 65 years of age.
+
+8.6 Hepatic Impairment 
+
+------------------------------------------------------------
+
+Since dexmedetomidine clearance decreases with increasing severity of hepatic impairment, dose reduction should be considered in patients with impaired hepatic function [see Dosage and Administration (2.2 , 2.3) , Clinical Pharmacology (12.3) ]. 
+
+9 DRUG ABUSE AND DEPENDENCE 
+
+9.1 Controlled Substance 
+
+------------------------------------------------------------
+
+Pediatric Patients 
+
+
+------------------------------------------------------------
+
+A population PK analysis was conducted with data collected from mechanically ventilated pediatric patients less than 17 years of age from 4 clinical studies. A linear 2-compartment model was found to best characterize the pooled dexmedetomidine concentration data. Mean PK parameters for each age group are summarized in Table 11.
+
+
+------------------------------------------------------------
+
+Table 11: Geometric Mean Point Estimates and 95% Confidence Intervals of PK Parameters by Pediatric Age Group 
+
+Abbreviations: CL = plasma clearance, Vc = volume of the central compartment.
+
+Age Group 
+
+N 
+
+------------------------------------------------------------
+
+Although dexmedetomidine injection is dosed to effect, it may be necessary to consider dose reduction in subjects with hepatic impairment [see Dosage and Administration (2.2) , 
+
+Warnings and Precautions (5.9) 
+
+]. 
+
+Patients with Renal Impairment 
+
+Dexmedetomidine pharmacokinetics (C max , T max , AUC, t 1/2 , CL, and V ss ) were not significantly different in patients with severe renal impairment (creatinine clearance: < 30 mL/min) compared to healthy subjects.
+
+Drug Interaction Studies 
+
+In vitro studies 
+
+In vitro studies in human liver microsomes demonstrated no evidence of cytochrome P450 mediated drug interactions that are likely to be of clinical relevance. 
+
+13 NONCLINICAL TOXICOLOGY 
+
+------------------------------------------------------------
+
+Pediatric Patients 
+
+
+------------------------------------------------------------
+
+The safety and efficacy of dexmedetomidine injection for sedation of non-intubated pediatric patients aged 1 month to less than 17 years undergoing MRI scans was evaluated in one randomized, double-blind, dose-ranging, dose-controlled multicenter clinical trial utilizing 3 different dexmedetomidine injection dosages. The sedative properties of dexmedetomidine injection were evaluated by age group and by the percent of pediatric patients at the high dose level versus the low dose level who did not require concomitant propofol to complete the MRI scan.
+
+
+------------------------------------------------------------
+
+A total of 122 pediatric patients were randomized to the dexmedetomidine injection low dose group (42 of 122), the middle dose group (42 of 122) or the high dose treatment group (38 of 122). All patients received a dexmedetomidine injection loading dose infusion over 10 minutes followed by a maintenance infusion for the duration of the MRI scan (Table 17). If an adequate level of sedation was not achieved within 5 minutes after the start of the dexmedetomidine injection maintenance infusion, patients could receive concomitant propofol as needed based on clinical judgment to achieve and/or maintain adequate sedation.
+
+Table 17: Dexmedetomidine Injection Loading and Maintenance Doses 
+
+Age 
+
+High Dose 
+
+Middle Dose 
+
+Low Dose 
+
+Loading
+Dose
+(10 min) 
+
+Maintenance
+Dose 
+
+Loading
+Dose
+(10 min) 
+
+Maintenance
+Dose 
+
+Loading
+Dose
+(10 min) 
+
+Maintenance
+Dose 
+
+1 month to less than 2 years
+
+1.5 mcg/kg
+
+1.5 mcg/kg/h
+
+1 mcg/kg
+
+1 mcg/kg/h
+
+0.5 mcg/kg
+
+0.5 mcg/kg/h
+
+2 to less than 17 years
+
+2 mcg/kg
+
+1.5 mcg/kg/h
+
+1.2 mcg/kg
+
+1 mcg/kg/h
+
+0.5 mcg/kg
+
+0.5 mcg/kg/h
+
+
+------------------------------------------------------------
+
+The primary efficacy results from this pediatric procedural sedation study are summarized in Table 18. In the combined age group, the percent of pediatric patients not requiring concomitant propofol was 14.3% (6/42) in the low dose group and 63.2% (24/38) in the high dose group. The percentage of patients at the dexmedetomidine injection high dose who completed the MRI without concomitant propofol was statistically greater than the percentage in the dexmedetomidine injection low dose group (p < 0.001).
+
+
+------------------------------------------------------------
+
+Table 18: Percent of Pediatric Patients not Requiring Concomitant Propofol by Age Group and Overall 
+
+Age Group 
+
+High Dose 
+
+Middle
+Dose 
+
+Low Dose 
+
+High Dose vs. Low Dose 
+
+n (%)
+95% CI 
+
+------------------------------------------------------------
+
+Secondarily, the sedative properties were also evaluated by examining the percent of time at a target sedation score using the Pediatric Sedation State Scale (PSSS). The PSSS is a validated 6-point scale specifically designed for evaluating pediatric patients undergoing sedation for diagnostic and therapeutic procedures. The PSSS measures the effectiveness and quality of procedural sedation in children. The target sedation level was indicated by a PSSS score of 2 (i.e., patient is quiet [asleep or awake], not moving during procedure, has no frown [or brow furrow] indicating pain or anxiety and no verbalization of any complaint).
+
+
+------------------------------------------------------------
+
+In the dexmedetomidine injection high dose group, pediatric patients in both the combined and individual age group were at the target sedation rating scale score (PSSS of 2) for a mean > 87% of the time during the dexmedetomidine injection maintenance infusion. In both the combined and individual age group, an increase in the percentage of time at the target sedation rating scale score (PSSS of 2) was observed with increasing dexmedetomidine injection dosage.
+
+16 HOW SUPPLIED/STORAGE AND HANDLING 
+
+Dexmedetomidine Injection USP, 200 mcg/2 mL (100 mcg/mL) is clear and colorless and is available in:
+
+NDC 67457-251-02
+
+------------------------------------------------------------
+
+• Advise breastfeeding mothers who were exposed to dexmedetomidine injection to monitor breastfed neonates for irritability [see Use in Specific Populations (8.2) ] .
+
+Sterile, Non-pyrogenic
+
+Preservative Free 
+
+Manufactured for:
+
+Mylan Institutional LLC
+
+Morgantown, WV 26505 U.S.A.
+
+Manufactured by:
+
+Mylan Institutional
+
+Galway, Ireland
+
+Revised: 5/2026
+MI:DEXDIJ:R15

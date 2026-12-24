@@ -1,0 +1,203 @@
+DRUG       : mivacurium
+SOURCE     : electronic Medicines Compendium (UK SmPC)
+LABEL      : Mivacurium 2mg/ml injection
+URL        : https://www.medicines.org.uk/emc/product/948/smpc
+RETRIEVED  : 2026-12-20
+
+================================================================
+
+Contraindications 
+
+Excipients 
+
+Storage precautions 
+
+Print SmPC information 
+
+Expand All 
+
+1. Name of the medicinal product Mivacurium 2mg/ml injection
+
+2. Qualitative and quantitative composition Each 1ml of Mivacurium 2mg/ml injection contains 2mg of mivacurium (equivalent to 2.14mg of mivacurium chloride)
+For a full list of excipients, see section 6.1.
+
+3. Pharmaceutical form Liquid for injection
+
+4. Clinical particulars 
+4.1 Therapeutic indications Mivacurium is a highly selective, short-acting, non-depolarising neuromuscular blocking agent with a fast recovery profile. Mivacurium is used as an adjunct to general anaesthesia to relax skeletal muscles and to facilitate tracheal intubation and mechanical ventilation in adults, children and infants 2 months and over . 
+This formulation contains no antimicrobial preservative and is intended for single patient use.
+
+
+------------------------------------------------------------
+
+4.2 Posology and method of administration Use by Injection In Adults 
+Mivacurium is administered by intravenous injection. The mean dose required to produce 95% suppression of the adductor pollicis single twitch response to ulnar nerve stimulations (ED95) is 0.07 mg/kg (range 0.06 to 0.09) in adults receiving narcotic anaesthesia.
+The recommended bolus dose range for healthy adults is 0.07-0.25 mg/kg. The duration of neuromuscular blockade is related to the dose. Doses of 0.07, 0.15, 0.20 and 0.25 mg/kg produce clinically effective block for approximately 13, 16, 20 and 23 minutes respectively.
+Doses of up to 0.15 mg/kg may be administered over 5 to 15 seconds. Higher doses should be administered over 30 seconds in order to minimise the possibility of occurrence of cardiovascular effects.
+The following dose regimens are recommended for tracheal intubation:
+I A dose of 0.2 mg/kg, administered over 30 seconds, produces good to excellent conditions for tracheal intubation within 2 to 2.5 minutes.
+II A dose of 0.25 mg/kg administered as a divided dose (0.15 mg/kg followed 30 seconds later by 0.1 mg/kg) produces good to excellent conditions for tracheal intubation within 1.5 to 2.0 minutes of completion of administration of the first dose portion.
+With mivacurium, significant train-of-four fade is not seen during onset. It is often possible to intubate the trachea before complete abolition of the train-of-four response of the adductor pollicis muscle has occurred.
+Full block can be prolonged by maintenance doses of mivacurium. Doses of 0.1 mg/kg administered during narcotic anaesthesia each provide approximately 15 minutes of additional clinically effective block. Successive supplementary doses do not give rise to accumulation of neuromuscular blocking effect.
+The neuromuscular blocking action of mivacurium is potentiated by isoflurane or enflurane anaesthesia. If steady-state anaesthesia with isoflurane or enflurane has been established, the recommended initial mivacurium dose should be reduced by up to 25%. Halothane appears to have only a minimal potentiating effect on mivacurium and dose reduction of mivacurium is probably not necessary.
+Once spontaneous recovery is underway it is complete in approximately 15 minutes and is independent of the dose of mivacurium administered.
+The neuromuscular block produced by mivacurium can be reversed with standard doses of anticholinesterase agents. However, because spontaneous recovery after mivacurium is rapid, a reversal may not be routinely required as it shortens recovery time by only 5-6 minutes.
+Use as an Infusion in Adults 
+Continuous infusion of mivacurium may be used to maintain neuromuscular block. Upon early evidence of spontaneous recovery from an initial mivacurium dose, an infusion rate of 8 to 10 micrograms/kg/min (0.5 to 0.6 mg/kg/hr) is recommended. 
+The initial infusion rate should be adjusted according to the patient's response to peripheral nerve stimulation and clinical criteria. Adjustments of the infusion rate should be made and should be increments of approximately 1 microgram/kg/min (0.06 mg/kg/hr). In general, a given rate should be maintained for at least 3 minutes before a rate change is made. On average, an infusion rate of 6 to 7 micrograms/kg/minute will maintain neuromuscular block within the range of 89% to 99% for extended periods in adults receiving narcotic anaesthesia. During steady-state isoflurane or enflurane anaesthesia, reduction in the infusion rate by up to 40% should be considered. A study has shown that the mivacurium infusion rate requirement should be reduced by up to 50% with sevoflurane. With halothane, smaller reductions in infusion rate may be required.
+Spontaneous recovery after mivacurium infusion is independent of the duration of infusion and comparable to recovery reported for single doses.
+Continuous infusion of mivacurium has not been associated with the development of tachyphylaxis or cumulative neuromuscular blockade.
+Mivacurium (2 mg/ml) may be used undiluted for infusion.
+Mivacurium is compatible with the following infusion fluids.
+Sodium chloride intravenous infusion (0.9% w/v)
+Glucose intravenous infusion (5% w/v)
+Sodium chloride (0.18% w/v) and glucose (4% w/v) intravenous infusion
+Lactated Ringer's Injection United States Pharmacopoeia (USP)
+When diluted with the listed infusion solutions in the proportion of 1 plus 3 (i.e. to give 0.5 mg/ml) mivacurium injection has been shown to be chemically and physically stable for at least 48 hours at 30 o C. However, since the product contains no antimicrobial preservative, dilution should be carried out immediately prior to use, administration should commence as soon as possible thereafter, and any remaining solution should be discarded.
+Doses in Infants and Children Aged 2 Months - 12 Years 
+Mivacurium has a faster onset, shorter clinically effective duration of action and more rapid spontaneous recovery profile in infants and children than in adults.
+The ED95 in infants aged 2 to 6 months is approximately 0.07 mg/kg; and in infants and children aged 7 months to 12 years is approximately 0.1 mg/kg.
+Pharmacodynamic data for recommended initial doses in infants and children are summarised in the following table:
+Age 
+
+Dose for Tracheal Intubation 
+
+Time to Maximum Neuromuscular Block (min) 
+
+Duration of Clinically Effective Block (min) 
+
+2 - 6 months A 
+
+0.15 mg/kg
+
+1.4
+
+9
+
+7 months - 12 years B 
+
+0.2 mg/kg
+
+1.7
+
+9
+
+A Data obtained during halothane anaesthesia.
+B Data obtained during halothane or narcotic anaesthesia.
+Since maximum block is usually achieved within 2 minutes following administration of these doses, tracheal intubation should be possible within this time.
+Infants and children generally require more frequent maintenance doses and higher infusion rate than adults. Pharmacodynamic data for maintenance doses are summarised in the table below together with recommended infusion rates:
+Age 
+
+Maintenance Dose 
+
+Duration of Clinically Effective Block (min) 
+
+Average Infusion Rate Required to Maintain 89-99% Neuromuscular Block 
+
+2 months - 12 years A 
+
+0.1 mg/kg
+
+6 - 9
+
+11 – 14 mcg/kg/min
+(0.7 - 0.9 mg/kg/hr)
+
+A Data obtained during halothane or narcotic anaesthesia.
+The neuromuscular blocking action of mivacurium is potentiated by inhalational agents. A study has shown that the mivacurium infusion rate requirement should be reduced by up to 70% with sevoflurane in children aged 2 – 12 years.
+Once spontaneous recovery is underway, it is complete in approximately 10 minutes.
+
+------------------------------------------------------------
+
+Dose in Neonates and Infants < 2 Months of Age 
+
+------------------------------------------------------------
+
+The safety and efficacy of mivacurium in neonates and infants < 2 months has not yet been established. Currently available data are described in section 5.1, but no recommendation on posology can be made.
+Dose in the Elderly 
+In elderly patients receiving single bolus doses of mivacurium, the onset time, duration of action and recovery rate may be extended relative to younger patients by 20 to 30%. Elderly patients may also require decreased infusion rates or smaller or less frequent maintenance bolus doses.
+Dose in Patients with Cardiovascular Disease 
+In patients with clinically significant cardiovascular disease, the initial dose of mivacurium should be administered over 60 seconds. Mivacurium has been administered in this way with minimal haemodynamic effects to patients undergoing cardiac surgery.
+Dose in Patients with Reduced Renal Function 
+In patients with end-stage renal failure the clinically effective duration of block produced by 0.15 mg/kg is approximately 1.5 times longer than in patients with normal renal function. Subsequently, dosage should be adjusted according to individual clinical response.
+Prolonged and intensified neuromuscular blockade may also occur in patients with acute or chronic renal failure as a result of reduced levels of plasma cholinesterase (see section 4.4 Special Warnings and Precautions for Use).
+Dose in Patients with Reduced Hepatic Function 
+In patients with end-stage liver failure the clinically effective duration of block produced by 0.15 mg/kg is approximately three times longer than in patients with normal hepatic function. This prolongation is related to the markedly reduced plasma cholinesterase activity seen in these patients. Subsequently, dosage should be adjusted according to individual clinical response.
+Dose in Patients with Reduced Plasma Cholinesterase Activity 
+Mivacurium is metabolised by plasma cholinesterase. Plasma cholinesterase activity may be diminished in the presence of genetic abnormalities of plasma cholinesterase (e.g. patients heterozygous or homozygous for the atypical plasma cholinesterase gene), in various pathological conditions (see section 4.4 Special
+Warnings and Precautions for Use) and by the administration of certain drugs (see interactions with other medicaments). The possibility of prolonged neuromuscular block following administration of mivacurium must be considered in patients with reduced plasma cholinesterase activity. Mild reductions (i.e. within 20% of the lower limit of the normal range) are not associated with clinically significant effects on duration (See Contra-indications and Special Warnings and Precautions for information about use in patients who are homozygous or heterozygous for the plasma cholinesterase gene).
+Dose in Obese Patients 
+In obese patients (those weighing 30% or more above their ideal bodyweight for height), the initial dose of mivacurium should be based upon ideal bodyweight and not actual bodyweight.
+Instructions to open the ampoule 
+See Section 6.6 Special precautions for disposal and other handling for further information.
+Monitoring 
+In common with all neuromuscular blocking agents, monitoring of neuromuscular function is recommended during the use of mivacurium in order to individualise dosage requirements. 
+
+
+------------------------------------------------------------
+
+4.3 Contraindications Mivacurium should not be administered to patients known to have allergic hypersensitivity to the drug.
+Mivacurium is contraindicated in patients known or suspected of being homozygous for the atypical plasma cholinesterase gene (see section 4.4 Special warnings and precautions for use).
+
+4.4 Special warnings and precautions for use In common with all the other neuromuscular blocking agents, mivacurium paralyses the respiratory muscles as well as the other skeletal muscles but has no effect on consciousness. Mivacurium should be administered only by or under close supervision of an experienced anaesthetist with adequate facilities for endotracheal intubation and artificial ventilation.
+Prolonged and intensified neuromuscular blockade following mivacurium may occur secondary to reduced plasma cholinesterase activity in the following states or pathological conditions:
+• Physiological variation as in pregnancy and the puerperium (see Pregnancy and Lactation).
+
+------------------------------------------------------------
+
+• Genetically determined abnormalities of plasma cholinesterase (see below and Contraindications).
+• Severe generalised tetanus, tuberculosis and other severe or chronic infections.
+• Chronic debilitating disease, malignancy, chronic anaemia and malnutrition.
+• Myxoedema and collagen diseases.
+• Decompensated heart disease.
+• Peptic ulcer.
+• Burns (see below).
+
+------------------------------------------------------------
+
+• End-stage hepatic failure, (see Dosage and Administration).
+
+------------------------------------------------------------
+
+• Acute, chronic or end-stage renal failure (see Dosage and Administration).
+• Iatrogenic: following plasma exchange, plasmapheresis, cardiopulmonary bypass, and as a result of concomitant drug therapy (see Interactions).
+
+------------------------------------------------------------
+
+In common with suxamethonium/succinylcholine, adult and paediatric patients homozygous for the atypical plasma cholinesterase gene (1 in 2500 patients) are extremely sensitive to the neuromuscular blocking effect of Mivacurium. In three such adults patients, a small dose of 0.03 mg/kg (approximately the ED 10-20 in genotypically normal patients) produced complete neuromuscular block for 26 to 128 minutes. 
+In patients heterozygous for the atypical plasma cholinesterase gene, the clinically effective duration of block of mivacurium 0.15 mg/kg is approximately 10 min longer than in control patients.
+Once spontaneous recovery had begun, neuromuscular block in these patients was antagonised with conventional doses of neostigmine.
+Patients with burns may develop resistance to non-depolarising neuromuscular blocking agents and require increased doses. However such patients may also have reduced plasma cholinesterase activity, requiring dose reduction.
+Consequently burn patients should be given a test dose of 0.015-0.020 mg/kg mivacurium followed by appropriate dosing guided by monitoring of block with a nerve stimulator.
+Caution should be exercised in administering mivacurium to patients with a history suggestive of an increased sensitivity to the effects of histamine e.g. asthma. If mivacurium is used in this group of patients it should be administered over 60 seconds.
+High rates of cross-sensitivity (greater than 50%) between neuromuscular blocking agents have been reported. Therefore, where possible, before administering mivacurium, hypersensitivity to other neuromuscular blocking agents should be excluded. Mivacurium should only be used when absolutely essential in susceptible patients. Patients who experience a hypersensitivity reaction under general anaesthesia should be tested subsequently for hypersensitivity to other neuromuscular blockers.
+Mivacurium should be administered over a period of 60 seconds to patients who may be unusually sensitive to falls in arterial blood pressure, for example those who are hypovolaemic.
+In adults, doses of mivacurium ≥ 0.2 mg/kg (≥ 3 x ED95) have been associated with histamine release when administered by rapid bolus injection. However, the slower administration of the 0.2 mg/kg mivacurium dose and the divided administration of the 0.25 mg/kg mivacurium dose minimised the cardiovascular effects of these doses. Cardiovascular safety did not appear to be compromised in children given a rapid bolus dose of 0.2 mg/kg in clinical studies.
+
+------------------------------------------------------------
+
+The use in neonates and infants < 2 months is not recommended due to limited data. (see also section 4.2 and 5.1)
+Mivacurium does not have significant vagal or ganglion blocking properties in the recommended dosage range. Recommended doses of mivacurium consequently have no clinically significant effects on heart rate and will not counteract the bradycardia produced by many anaesthetic agents or by vagal stimulation during surgery.
+In common with other non-depolarising neuromuscular blocking agents, increased sensitivity to mivacurium can be expected in patients with Myasthenia Gravis, other forms of neuromuscular disease and cachectic patients. Severe acid base or electrolyte abnormalities may increase or reduce sensitivity to mivacurium.
+Mivacurium solution is acidic (approximately pH 4.5) and should not be mixed in the same syringe or administered simultaneously through the same needle as highly alkaline solutions (e.g. barbiturate solutions). It has been shown to be compatible with some commonly used peri-operative drugs supplied as acidic solutions e.g. fentanyl, alfentanil, sufentanil, droperidol and midazolam. Where other anaesthetic agents are administered through the same indwelling needle or cannula as used for mivacurium, and compatibility has not been demonstrated, it is recommended that each drug is flushed through with physiological saline.
+Studies in malignant hyperthermia-susceptible pigs, indicated that mivacurium does not trigger this syndrome. Mivacurium has not been studied in malignant hyperthermia-susceptible patients.
+No data are available on the long-term use of mivacurium in patients undergoing mechanical ventilation in the intensive care unit.
+Reversal of Neuromuscular Block: as with other neuromuscular blocking agents, evidence of spontaneous recovery should be observed prior to administration of reversal agent (e.g. neostigmine). The use of a peripheral nerve stimulator to evaluate recovery prior to and following reversal of neuromuscular block is strongly recommended.
+Pharmaceutical Precautions – see section 6.2 Incompatibilities and section 6.4 Special precautions for disposal and other handling
+
+4.5 Interaction with other medicinal products and other forms of interaction The neuromuscular block produced by mivacurium may be increased by the concomitant use of inhalational anaesthetics such as enflurane, isoflurane , sevoflurane and halothane.
+Mivacurium has been safely administered following succinylcholine facilitated intubation. Evidence of spontaneous recovery from succinylcholine should be observed prior to administration of mivacurium.
+In common with all non-depolarising neuromuscular blocking agents, the magnitude and/or duration of non-depolarising neuromuscular block may be increased and infusion requirements may be reduced as a result of interaction with; 
+• antibiotics, including the aminoglycosides, polymyxins, spectinomycin, tetracyclines, lincomycin and clindamycin 
+• anti-arrhythmic drugs: propranolol, calcium channel blockers, lidocaine procainamide and quinidine
+• diuretics: furosemide and possibly thiazides, mannitol and acetazolamide 
+• magnesium salts 
+• ketamine
+• lithium salts
+• ganglion blocking drugs: trimetaphan, hexamethonium
+Drugs that may reduce plasma cholinesterase activity may also prolong the neuromuscular blocking action of mivacurium. These include anti-mitotic drugs, monoamine oxidase inhibitors, ecothiophate iodine, pancuronium, organophosphates, anticholinesterases, certain hormones, bambuterol and selective serotonin reuptake inhibitors.
+Rarely, certain drugs may aggravate or unmask latent Myasthenia Gravis or actually induce a Myasthenic syndrome: increased sensitivity to mivacurium would be consequent on such a development. Such drugs include various antibiotics, beta-blockers (propranolol, oxprenolol), antiarrhythmic drugs (procainamide, quinidine), antirheumatic drugs (chloroquine, D-pencillamine), trimetaphan, chlorpromazine, steroids, phenytoin and lithium.
+The administration of combinations of non-depolarising neuromuscular blocking agents in conjunction with mivacurium may produce a degree of neuromuscular blockade in excess of that which might be expected from an equipotent total dose of mivacurium. Any synergistic effect may vary between different drug combinations.
+A depolarising muscle relaxant such as suxamethonium chloride should not be administered to prolong the neuromuscular blocking effects of non-depolarising agents, as this may result in a prolonged and complex block which can be difficult to reverse with anticholinesterase drugs.
+
+4.6 Fertility, pregnancy and lactation Fertility studies have not been performed

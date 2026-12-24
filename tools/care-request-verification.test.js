@@ -196,7 +196,7 @@ const rpc = (pg, fn, args) => pg.evaluate(([f,a]) =>
                                    code: r.error ? r.error.code : null })), [fn, args||{}]);
 
 (async () => {
-  const b = await chromium.launch({ executablePath:'/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+  const b = await chromium.launch({ executablePath: process.env.PW_CHROME || '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
 
   // ── 1 · PENDING ─────────────────────────────────────────────────────────
   console.log('\n── 1 · a pending account reaches the chooser and nothing else ──');

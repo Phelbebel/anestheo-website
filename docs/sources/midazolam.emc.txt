@@ -1,0 +1,332 @@
+DRUG       : midazolam
+SOURCE     : electronic Medicines Compendium (UK SmPC)
+LABEL      : Midazolam 1 mg/ml solution for injection/infusion
+URL        : https://www.medicines.org.uk/emc/product/13192/smpc
+RETRIEVED  : 2026-12-20
+
+================================================================
+
+Contraindications 
+
+Excipients 
+
+Storage precautions 
+
+Print SmPC information 
+
+Expand All 
+
+1. Name of the medicinal product Midazolam 1 mg/ml solution for injection/infusion
+
+2. Qualitative and quantitative composition 1 ml of solution contains 1 mg of midazolam (as hydrochloride).
+One ampoule with 5 ml of solution contains 5 mg of midazolam.
+Excipient with a known effect 
+Each ml of solution contains 3.5 mg sodium.
+For the full list of excipients, see section 6.1.
+
+3. Pharmaceutical form Solution for injection/infusion.
+Clear, colourless solution.
+pH 2.9 – 3.7
+Osmolality 275 – 305 mOsmol/kg
+
+4. Clinical particulars 
+4.1 Therapeutic indications Midazolam is a short-acting hypnotic with the following indications for use:
+
+------------------------------------------------------------
+
+4.2 Posology and method of administration Posology 
+STANDARD DOSAGES
+Midazolam is a potent sedative agent that requires slow administration and titration. Titration is strongly recommended to safely obtain the desired level of sedation according to clinical needs, physical status, age, and concomitant medication. For patients over 60 years of age, debilitated patients or chronically ill patients and children the medicine should be administered with care and the risk factors related to each patient should be evaluated on an individual basis. Standard dosages are provided in the table below. Additional information is provided in the text following the table.
+Indication 
+
+Adults <60 years 
+
+Adults ≥60 years / debilitated or chronically ill patients 
+
+Children 
+
+Conscious sedation 
+
+IV 
+
+------------------------------------------------------------
+
+IV in neonates <32 weeks gestational age 
+0.03 mg/kg/h
+
+------------------------------------------------------------
+
+IV in neonates >32 weeks and children up to 6 months 
+0.06 mg/kg/h
+IV in patients >6 months of age 
+Loading dose: 0.05 - 0.2 mg/kg
+Maintenance dose:
+0.06 - 0.12 mg/kg/h
+
+CONSCIOUS SEDATION DOSAGE
+
+------------------------------------------------------------
+
+Paediatric population 
+Intravenous administration: doses of midazolam are titrated slowly until the desired clinical effect is reached. The initial dose is administered in 2 to 3 minutes. To fully evaluate the sedative effect, one should wait another 2 to 5 minutes before beginning with the procedure or repeating the dose. If it is necessary to increase the sedative effect, continue to administer additional low doses until the appropriate sedation level is reached. For infants and children under 5 years of age, significantly higher doses may be required (mg/kg) compared to older children and adolescents.
+• Children under 6 months of age: children under 6 months of age are especially predisposed to develop airway obstruction and hypoventilation. Therefore, conscious sedation is not recommended in children under 6 months of age.
+• Patients 6 months to 5 years of age: the initial dose is 0.05 to 0.1 mg/kg. To reach the desired effect, it may be necessary to administer a dose up to 0.6 mg/kg. However, the total dosage should not exceed 6 mg. Higher doses may cause prolonged sedation and risk of hypoventilation.
+• Children 6 to 12 years of age: the initial dose is 0.025 to 0.05 mg/kg. It may be necessary to administer a total dosage of 0.4 mg/kg (10 mg as the maximum dosage). Higher doses may cause prolonged sedation and risk of hypoventilation.
+• Children 12 to 16 years of age: use the recommended dosages for adults.
+Rectal administration : the total dosage of midazolam is usually 0.3 to 0.5 mg/kg. The solution contained in the ampoule is administered rectally by means of a plastic applicator attached to a syringe. If the volume to be administered is too small, water may be added for a total volume of 10 ml. The whole dose should be administered at once. Avoid repeated rectal administration.
+Rectal administration is not recommended in children under 6 months, due to limited data concerning this age group.
+Intramuscular administration: doses range from 0.05 to 0.15 mg/kg. Usually the total dose greater than 10.0 mg is not required. The intramuscular route should only be used in exceptional cases.
+Rectal administration should be preferred, as intramuscular injection is painful.
+In children weighing less than 15 kg midazolam solutions with a concentration higher than 1 mg/ml are not recommended. Higher concentrations should be diluted to 1 mg/ml.
+ANAESTHESIA DOSAGE
+
+------------------------------------------------------------
+
+Paediatric population 
+
+------------------------------------------------------------
+
+Neonates and children up to 6 months of age:
+This medicine is not recommended in children under 6 months of age, due to limited data.
+Children over 6 months of age 
+Rectal administration: The total dosage of midazolam (usually in the range of 0.3 to 0.5 mg/kg) should be administered 15 to 30 minutes before the induction of anaesthesia. The solution contained in the ampoule is administered rectally by means of a plastic applicator attached to a syringe. If the volume to be administered is too small, water may be added for a total volume of 10 ml.
+Intramuscular administration: Intramuscular administration is painful; therefore this method of administration should only be used in exceptional cases. Rectal administration is preferred. The proven and safe dosage range for intramuscular administration is 0.08 to 0.2 mg/kg. Children between 1 to 15 years of age require proportionally higher dosages per body weight than adults.
+In children less than 15 kg of body weight midazolam solutions with a concentration higher than 1 mg/ml are not recommended. Higher concentrations should be diluted to 1 mg/ml.
+INDUCTION
+
+------------------------------------------------------------
+
+Paediatric population 
+
+------------------------------------------------------------
+
+Neonates and children up to 6 months of age: 
+
+------------------------------------------------------------
+
+Midazolam is administered as an intravenous continuous infusion. The initial dose for neonates born before 32 weeks of gestation is 0.03 mg/kg/h (0.5 µg/kg/min), and in neonates born after 32 weeks of gestation as well as children up to 6 months of age 0.06 mg/kg/h (1 µg/kg/min).
+
+------------------------------------------------------------
+
+Intravenous loading doses are not recommended in preterm infants, neonates and children up to 6 months of age; rather the infusion rate should be higher during the first hours to reach therapeutic concentrations. The infusion rate should be frequently and carefully re-evaluated to select the lowest possible effective dose and to prevent accumulation of the drug, especially over the first 24 hours.
+Careful monitoring of breathing rate and oxygen saturation is required.
+Children over 6 months of age: 
+Intubated and ventilated children should be administered a loading dose of 0.05 to 0.2 mg/kg IV, slowly over 2 to 3 minutes, to achieve the desired clinical effect.
+Midazolam should not be administered as a rapid intravenous injection. Following the loading dose, midazolam is administered as continuous infusion at a rate of 0.06 to 0.12 mg/kg/h (1 to 2 µg/kg/min). As necessary, the infusion rate can be increased or reduced (generally, 25% of the initial or following infusion rate), or additional doses of midazolam are intravenously administered to maintain or increase the desired effect.
+If the midazolam infusion is initiated in haemodynamically unstable patients, the usual loading dose should be titrated with low doses and the patient should be monitored for haemodynamic alterations (e.g. hypotension). These patients are more sensitive towards midazolam's depressive effect on respiration, and careful monitoring of respiratory rate and oxygen saturation is required.
+
+------------------------------------------------------------
+
+In premature infants, neonates and children with body weight below 15 kg it is not recommended to use midazolam solutions with a concentration above 1 mg/ml. Higher concentrations should be diluted to 1 mg/ml.
+Special populations 
+Renal impairment 
+In patients with severe renal impairment (creatinine clearance below 30 ml/min) midazolam may be accompanied by more pronounced and prolonged sedation possibly including clinically relevant respiratory and cardiovascular depression. 
+Midazolam should therefore be dosed carefully in this patient population and titrated for the desired effect (see section 4.4).
+In patients with renal failure (creatinine clearance <10 ml/min) the pharmacokinetics of unbound midazolam following a single intravenous dose is similar to that reported in healthy volunteers. However, after prolonged infusion in intensive care unit (ICU) patients, the mean duration of the sedative effect in the renal failure population was considerably increased most likely due to accumulation of 1'-hydroxy-midazolam glucuronide (see sections 4.4 and 5.2).
+Hepatic impairment 
+Hepatic impairment reduces the clearance of intravenously administered midazolam with a subsequent increase in terminal half-life. This may lead to a stronger and prolonged clinical effect. The required dose of midazolam may be reduced and vital signs should be properly monitored. (See section 4.4).
+
+------------------------------------------------------------
+
+Paediatric population 
+See above and section 4.4.
+Method of administration 
+For intravenous, intramuscular and rectal use.
+For instructions on dilution of the medicinal product before administration, see section 6.6.
+
+
+------------------------------------------------------------
+
+4.3 Contraindications Hypersensitivity to midazolam, benzodiazepines or to any of the excipients listed in section 6.1.
+Use of this drug for conscious sedation in patients with severe respiratory failure or acute respiratory depression.
+
+4.4 Special warnings and precautions for use Midazolam should be administered only by experienced physicians in a setting fully equipped for the monitoring and support of respiratory and cardiovascular function, or by persons specifically trained in the recognition and management of adverse reactions, including respiratory and cardiac resuscitation. Severe cardiorespiratory adverse reactions have been reported, including respiratory depression, apnoea, respiratory arrest and/or cardiac arrest. Such life-threatening complications are more likely to occur when the injection is given too rapidly or when a high dosage is administered (see section 4.8).
+Benzodiazepines are not recommended for the primary treatment of psychotic illness.
+Special caution is required for conscious sedation in patients with impaired respiratory function. 
+
+------------------------------------------------------------
+
+Paediatric patients under 6 months of age are especially predisposed to develop airway obstruction and hypoventilation. Therefore it is essential to titrate the dosage with small increments to clinical effect and to carefully monitor respiratory rate and oxygen saturation.
+After midazolam is administered as premedication, the patient should be kept under careful observation as individual sensitivity varies and symptoms of overdose may occur.
+Special caution is required when administering midazolam to high-risk patients:
+- adult patients over 60 years of age
+- chronically ill or debilitated patients, e.g.:
+
+- patients with chronic respiratory insufficiency
+- patients with chronic renal failure
+- patients with impaired hepatic function (benzodiazepines may precipitate or exacerbate encephalopathy in patients with severe hepatic impairment)
+- patients with impaired cardiac function
+
+------------------------------------------------------------
+
+- paediatric patients, especially those with cardiovascular instability.
+
+Lower doses should be administered to high-risk patients (see section 4.2) and they should be continuously monitored for early signs of alterations of vital functions.
+As with any medicine that has CNS depressant and/or muscle-relaxant properties, special caution is required when administering midazolam to patients with myasthenia gravis.
+Tolerance 
+Some loss of efficacy has been reported when using midazolam as long-term sedation in intensive care unit.
+Dependence 
+When midazolam is used in long-term sedation in intensive care, possible development of physical dependence should be taken into account. The risk of developing dependence increases with higher doses and longer duration of treatment; it is also higher in patients with a medical history of alcohol and/or drug abuse (see section 4.8).
+Withdrawal symptoms 
+Physical dependence may develop during prolonged treatment with midazolam in intensive care. Therefore, abrupt termination of treatment leads to withdrawal symptoms. The following symptoms may occur: headaches, diarrhoea, muscle pain, anxiety, tension, restlessness, confusion, irritability, sleep disturbances, mood changes, hallucinations and convulsions. In severe cases, the following symptoms may occur: depersonalisation, numbness and tingling of the extremities, hypersensitivity to light, noise and physical contact. Since the risk of withdrawal symptoms is higher after abrupt termination of treatment, it is recommended to decrease doses gradually.
+Amnesia 
+Anterograde amnesia may occur with therapeutic doses, with the risk increasing at higher dosages (in some situations this effect is very desirable, primarily prior and during surgical and diagnostic procedures), the duration of which is directly related to the administered dose. Prolonged amnesia may cause problems in outpatients who are discharged after the procedure. After receiving midazolam parenterally, patients should be discharged from the hospital or sent to a consulting room only if accompanied by an attendant.
+Paradoxical reactions 
+Paradoxical reactions such as restlessness, agitation, irritability, involuntary movements (including tonic/clonic convulsions and muscle tremor), hyperactivity, hostility, delusion, anger, aggressiveness, anxiety, nightmares, hallucinations, psychoses, inappropriate behaviour and other adverse behavioural effects, paroxysmal excitement and assault have been reported with midazolam use. Such reactions may occur when high doses are used and/or the medicine is administered rapidly. Such reactions are more prevalent in children and elderly patients. In the event of these reactions discontinuation of the drug should be considered.
+Altered elimination of midazolam 
+Altered elimination of midazolam may be caused by compounds that inhibit or induce isoenzyme CYP3A4, and the midazolam dose may need to be adjusted accordingly (see section 4.5).
+
+------------------------------------------------------------
+
+Midazolam elimination time may also be extended in patients with liver dysfunction and low cardiac output and in neonates (see section 5.2).
+Sleep apnoea 
+Midazolam ampoules should be used with extreme caution in patients with sleep apnoea syndrome and patients should be regularly monitored.
+
+------------------------------------------------------------
+
+Preterm infants and neonates 
+Due to an increased risk of apnoea, extreme caution is required when sedating preterm and former preterm non-intubated children. Careful monitoring of breathing rate and oxygen saturation is required.
+
+------------------------------------------------------------
+
+Rapid injection should be avoided in neonates.
+
+------------------------------------------------------------
+
+Neonates have immature organs and/or reduced organ function and are therefore more sensitive to profound and/or prolonged respiratory effects of midazolam.
+Adverse haemodynamic reactions have been reported in children with cardiovascular instability; rapid intravenous administration should be avoided in these patients.
+
+------------------------------------------------------------
+
+Paediatric patients less than 6 months 
+For these patients, midazolam is indicated for sedation in the intensive care unit only.
+
+------------------------------------------------------------
+
+Children under 6 months of age are especially predisposed to developing airway obstructions and hypoventilation. Therefore titration with small increments until the clinical effect is reached, and careful monitoring of respiratory rate and oxygen saturation are required (see also the section 'Preterm infants and neonates' above).
+Concomitant use of alcohol / CNS depressants 
+The concomitant use of midazolam with alcohol or/and CNS depressants should be avoided. Concomitant use may increase the clinical effect of midazolam, causing profound sedation that could result in coma or death, or clinically relevant respiratory depression (see section 4.5).
+Risk from concomitant use of opioids 
+Concomitant use of Midazolam and opioids may result in sedation, respiratory depression, coma and death. Because of these risks, concomitant prescribing of sedative medicines such as benzodiazepines or related drugs such as Midazolam with opioids should be reserved for patients for whom alternative treatment options are not possible. If a decision is made to prescribe Midazolam concomitantly with opioids, the lowest effective dose should be used, and the duration of treatment should be as short as possible (see also general dose recommendation in section 4.2).
+The patients should be followed closely for signs and symptoms of respiratory depression and sedation. In this respect, it is strongly recommended to inform patients and their caregivers (where applicable) to be aware of these symptoms (see section 4.5).
+Medical history of alcohol or drug abuse 
+Use of midazolam as well as other benzodiazepines should be avoided for patients with history of alcohol or drug abuse.
+Discharging criteria 
+After receiving midazolam, patients may be discharged from hospital or sent to a consulting room only when it is recommended by the attending physician and if accompanied by an attendant. The patient should not be left unattended after discharge.
+Excipients 
+In daily dose up to 6.5 ml this medicinal product contains less than 1 mmol sodium (23 mg), that is to say essentially 'sodium-free'. If daily dose 6.6 ml or more is administered (equivalent to more than 1 mmol sodium) the following should be taken into account: This medicinal product contains 3.5 mg sodium per ml of solution, equivalent to 0.18 % of the WHO recommended maximum daily intake of 2 g sodium for an adult.
+
+4.5 Interaction with other medicinal products and other forms of interaction Pharmacokinetic interactions 
+
+------------------------------------------------------------
+
+The administration of high doses of midazolam in the last trimester of pregnancy, during labour or when used as an induction agent of anaesthesia for caesarean section has been reported to produce maternal or foetal adverse effects (inhalation risk in mother, irregularities in the foetal heart rate, hypotonia, poor sucking, hypothermia and respiratory depression in the neonate). 
+Moreover, infants born from mothers who received benzodiazepines chronically during the latter stage of pregnancy may have developed physical dependence and may be at some risk of developing withdrawal symptoms in the postnatal period.
+Consequently, midazolam should not be used during pregnancy unless clearly necessary. It is preferable to avoid using it for caesarean section.
+
+------------------------------------------------------------
+
+The risk for neonate should be taken into account in case of administration of midazolam for any surgery near the term.
+Breast-feeding 
+Midazolam passes in low quantities into breast milk. Nursing mothers should be advised to discontinue breast-feeding for 24 hours following administration of midazolam.
+Fertility 
+No data on fertility are available. 
+
+4.7 Effects on ability to drive and use machines Midazolam has a major influence on the ability to drive and use machines.
+Sedation, amnesia, impaired attention and impaired muscular function may adversely affect the ability to drive or use machines. Prior to receiving midazolam, the patient should be warned not to drive a vehicle or operate a machine until completely recovered. The physician should decide when these activities may be resumed. It is recommended that the patient is accompanied when returning home after discharge.
+If insufficient sleep occurs or alcohol is consumed, the likelihood of impaired alertness may be increased (see section 4.5).
+
+4.8 Undesirable effects Frequency categories according to the MedDRA convention are as follows: 
+
+------------------------------------------------------------
+
+Convulsions have been reported in premature infants and neonates
+Drug withdrawal convulsions
+
+Cardiac disorders 
+
+frequency not known
+
+Cardiac arrest, bradycardia, Kounis syndrome***
+
+Vascular disorders 
+
+frequency not known
+
+Hypotension, vasodilatation, thrombophlebitis, thrombosis
+
+Respiratory disorders 
+
+frequency not known
+
+Respiratory depression, apnoea, respiratory arrest, dyspnea, laryngospasm, hiccups
+
+Gastrointestinal disorders 
+
+frequency not known
+
+Nausea, vomiting, constipation, dry mouth
+
+Skin and subcutaneous tissue disorders 
+
+frequency not known
+
+Skin rash, urticaria, pruritus
+
+General disorders and administration site reactions 
+
+frequency not known
+
+Fatigue, injection site erythema, injection site pain
+
+Injury, poisoning and procedural complications 
+
+frequency not known
+
+Falls, fractures****
+
+Social circumstances 
+
+frequency not known 
+
+Assault*
+
+* Paradoxical reactions have been reported among children and the elderly, in particular (see section 4.4).
+** Anterograde amnesia may persist until the end of the procedure and a few isolated cases prolonged amnesia have been reported (see section 4.4).
+*** Particularly after parenteral administration.
+**** There have been reports of falls and fractures in benzodiazepine users. The risk of falls and fractures is higher for those taking concomitant sedatives (including alcoholic beverages) and in elderly patients.
+Renal impairment: There is a greater likelihood of adverse drug reactions in patients with severe renal impairment (see section 4.2).
+Dependence: midazolam may cause development of physical dependence, even if used in therapeutic doses. Discontinuation (especially abrupt discontinuation) of treatment after prolonged intravenous administration may cause withdrawal symptoms, including drug withdrawal convulsions (see section 4.4). Cases of drug abuse have been reported.
+Severe cardiorespiratory adverse reactions have occurred. Life-threatening complications are more prevalent in adults over 60 years of age and patients with pre-existing respiratory insufficiency or impaired cardiac function, particularly when the administration rate is too rapid or the dose is high (see section 4.4).
+Reporting of suspected adverse reactions 
+Reporting suspected adverse reactions after authorisation of the medicinal product is important. It allows continued monitoring of the benefit/risk balance of the medicinal product. Healthcare professionals are asked to report any suspected adverse reactions via the Yellow Card Scheme, Website: www.mhra.gov.uk/yellowcard or search for MHRA Yellow Card in the Google Play or Apple App Store.
+
+4.9 Overdose Symptoms 
+
+------------------------------------------------------------
+
+Paediatric population 
+While the absorption rate of rectally administered midazolam is similar in children and adults, the bioavailability is lower in children (5 - 18%). Compared to adults, the elimination half-life after intravenous and rectal administration is shorter (1 - 1.5 hours) in children 3 to 10 years of age. This difference corresponds to the elevated metabolic clearance in children.
+
+------------------------------------------------------------
+
+Neonates 
+
+------------------------------------------------------------
+
+In neonates the elimination half-life is on average 6-12 hours, probably due to liver immaturity and the clearance is reduced. Neonates with asphyxia-related hepatic and renal impairment are at risk of generating unexpectedly high serum midazolam concentration due to a significantly decreased and variable clearance (see section 4.4).
+Obese 
+The mean half-life is greater in obese than in non-obese patients (5.9 vs 2.3 hours). This is due to an increase of approximately 50% in the volume of distribution corrected for total body weight. The clearance is not significantly different in obese and non-obese patients.
+Patients with hepatic impairment 
+The elimination half-life in cirrhotic patients may be longer and the clearance smaller as compared to those in healthy volunteers (see section 4.4).
+Patients with renal impairment 
+The pharmacokinetics of unbound midazolam are not altered in patients with severe renal impairment. The pharmacologically mildly active major midazolam metabolite, 1'-hydroxymidazolam glucuronide, which is excreted through the kidney, accumulates in patients with severe renal impairment. This accumulation produces a prolonged sedation. Midazolam should therefore be administered carefully and titrated to the desired effect (see section 4.4).
+Critically ill patients 
+The elimination half-life of midazolam is prolonged up to six times in the critically ill patients.
+Patients with cardiac insufficiency 
+The elimination half-life in patients with congestive heart failure is longer than that in healthy subjects (see section 4.4).
+
+5.3 Preclinical safety data There are no further relevant preclinical data for the prescribing doctor beyond the information set out in other sections of the summary of product characteristics.
+
+6. Pharmaceutical particulars 
+6.1 List of excipients Hydrochloric acid concentrated

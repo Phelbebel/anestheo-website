@@ -84,7 +84,7 @@ const NEW = { proc:'Orthopedic Surgery', date:'2026-12-24', hospital:'General Ho
               surgeon:'Dr Aroyan', anes:'Spinal' };
 
 (async () => {
-  const b = await chromium.launch({ executablePath:'/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+  const b = await chromium.launch({ executablePath: process.env.PW_CHROME || '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
 
   for (const width of [390, 1440]) {
     console.log('\n══════════ ' + width + 'px ══════════');

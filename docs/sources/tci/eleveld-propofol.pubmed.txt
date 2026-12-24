@@ -1,0 +1,22 @@
+MODEL: eleveld-propofol
+DRUG: propofol
+PMID: 29661412
+URL: https://pubmed.ncbi.nlm.nih.gov/29661412/
+DOI: 10.1016/j.bja.2018.01.018
+CITATION: PubMed PMID 29661412: Eleveld DJ, Colin P, Absalom AR, Struys MMRF. Pharmacokinetic-pharmacodynamic model for propofol for broad application in anaesthesia and sedation. British journal of anaesthesia 2018;120(5):942-959.
+RETRIEVED: 2026-12-21
+WHY THIS PAPER: The general-purpose propofol model. Pooled data, so its bounds are the pooled cohort, not one study.
+
+==== ABSTRACT (PubMed, verbatim) ====
+BACKGROUND: Pharmacokinetic (PK) and pharmacodynamic (PD) models are used in target-controlled-infusion (TCI) systems to determine the optimal drug administration to achieve a desired target concentration in a central or effect-site compartment. Our aim was to develop a PK-PD model for propofol that can predict the bispectral index (BIS) for a broad population, suitable for TCI applications.
+
+METHODS: Propofol PK data were obtained from 30 previously published studies, five of which also contained BIS observations. A PK-PD model was developed using NONMEM. Weight, age, post-menstrual age (PMA), height, sex, BMI, and presence/absence of concomitant anaesthetic drugs were explored as covariates. The predictive performance was measured across young children, children, adults, elderly, and high-BMI individuals, and in simulated TCI applications.
+
+RESULTS: Overall, 15 433 propofol concentration and 28 639 BIS observations from 1033 individuals (672 males and 361 females) were analysed. The age range was from 27 weeks PMA to 88 yr, and the weight range was 0.68-160 kg. The final model uses age, PMA, weight, height, sex, and presence/absence of concomitant anaesthetic drugs as covariates. A 35-yr-old, 170 cm, 70 kg male (without concomitant anaesthetic drugs) has a V1, V2, V3, CL, Q2, Q3, and ke0 of 6.28, 25.5, 273 litres, 1.79, 1.75, 1.11 litres min-1, and 0.146 min-1, respectively. The propofol TCI administration using the model matches well with recommendations for all age groups considered for both anaesthesia and sedation.
+
+CONCLUSIONS: We developed a PK-PD model to predict the propofol concentrations and BIS for broad, diverse population. This should be useful for TCI in anaesthesia and sedation.
+
+==== COHORT PHRASES FOUND IN THE ABSTRACT ====
+- age range was from 27 weeks PMA to 88 yr
+- 68-160 kg
+- children, children, adults, elderly, and high-BMI individu

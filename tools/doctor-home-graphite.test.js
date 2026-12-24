@@ -125,7 +125,7 @@ const CONTRAST = `(() => {
 const MAIN_AH = (MAIN_HTML.match(/^\.ah\{--bd:[^\n]*\n[^\n]*\n[^\n]*$/m) || [''])[0];
 
 (async () => {
-  const b = await chromium.launch({ executablePath:'/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+  const b = await chromium.launch({ executablePath: process.env.PW_CHROME || '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
 
   /* ── 1 · the doctor home is graphite ────────────────────────────────── */
   console.log('\n1 · The doctor index home renders on the graphite ground');

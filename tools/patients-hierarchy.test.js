@@ -69,7 +69,7 @@ const TILES = `(() => [...document.querySelectorAll('#ph-guest .ph-grid .ph-tile
   href: n.getAttribute('href'), tag: n.tagName })))()`;
 
 (async () => {
-  const b = await chromium.launch({ executablePath:'/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+  const b = await chromium.launch({ executablePath: process.env.PW_CHROME || '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
 
   /* ── 1 · the grid holds only supporting resources ───────────────────── */
   console.log('\n1 · How Anestheo helps — four resources, no features');

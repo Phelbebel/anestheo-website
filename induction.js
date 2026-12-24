@@ -597,7 +597,21 @@
     });
   }
   function ctx(){ return root.patientContext || null; }
-  function weight(){ var c = ctx(); return c && c.anthropometrics ? c.anthropometrics.weight : null; }
+  /* ── THE WEIGHT A CARD MAY MULTIPLY BY ────────────────────────────────
+     anthropometrics.weight is WHAT WAS TYPED and is shown back unchanged;
+     anthropometrics.weightUsable is what the validator accepted. Every card
+     on this board multiplies a per-kg rule by this number, so it has to be
+     the validated one: reading the raw field printed an intubating dose for
+     an eight-year-old recorded at 500 kg from the same patient panel that
+     said the weight was outside any plausible human range. Contexts that
+     predate weightUsable fall back to the typed value, so nothing that does
+     not publish the key changes behaviour. */
+  function weight(){
+    var c = ctx(); if (!c || !c.anthropometrics) return null;
+    var a = c.anthropometrics;
+    return Object.prototype.hasOwnProperty.call(a, 'weightUsable')
+      ? a.weightUsable : a.weight;
+  }
   /* WHO the patient is, not just how heavy. The workstation used to send the
      model a weight alone, which is why a child was shown adult doses scaled
      down. The threshold lives in patientContext and the eligibility rule
@@ -762,12 +776,46 @@
     var key = rowKey || roleKey;
     return table[key] || table[roleKey] || ['induction', LEGACY()];
   }
+  /* ── THE PEDIATRIC ANSWER COMES FIRST, FOR A PEDIATRIC PATIENT ──────────
+     A CHILD IS NOT A SMALL ADULT AND THE TWO STORES ARE NOT A FALLBACK CHAIN
+     IN BOTH DIRECTIONS. clinical-index.js is the legacy formulary: it carries
+     four pediatric records in all, so for an infant almost every card it
+     answers is a withheld one. pediatric-catalog.js carries 42 records
+     written from pediatric sources, by age band, with the neonatal position
+     stated for each.
+
+     So for a patient the engine classifies as pediatric, BOTH stores are
+     asked and the pediatric store is told what the legacy one said. It fills
+     a withheld slot — with a dose where it has an approved one, with the
+     specific reason otherwise — and it declines to overwrite a legacy dose
+     that is already showing unless the owner has published a record for this
+     patient. That is how a sixteen- and seventeen-year-old keep the adult
+     coverage the clinical owner required be preserved, and how no draft
+     number ever displaces a reviewed one. The rule itself is written out in
+     pediatric-resolve.js, in one place, next to the code that applies it.
+
+     WHAT IT NEVER DOES IS THE REVERSE. No adult record is ever rescaled,
+     relabelled or offered for a child by this function or by anything it
+     calls. Where the pediatric store has no reviewed dose the card says which
+     reason applies, and stays empty.                                        */
+  function pediatricRow(id, contexts, legacy){
+    var PRv = root.PediatricResolve;
+    if (!PRv || !PRv.ready || !PRv.ready()) return null;
+    try {
+      return PRv.row(id, PRv.patientFrom(ctx()), contexts,
+                     !!(legacy && !legacy.withheld));
+    }
+    catch(e){ console.warn('[induction] pediatric row for ' + id + ' unavailable', e); return null; }
+  }
   function contextRow(roleKey, id, rowKey){
     var CC = root.ClinicalContent;
     if (!CC || !CC.doseRowForContext) return null;
-    try { return CC.doseRowForContext(CC.byId(id), weight(), population(),
-                                      contextFor(roleKey, rowKey)); }
-    catch(e){ console.warn('[induction] context row for ' + id + ' unavailable', e); return null; }
+    var contexts = contextFor(roleKey, rowKey);
+    var legacy = null;
+    try { legacy = CC.doseRowForContext(CC.byId(id), weight(), population(), contexts); }
+    catch(e){ console.warn('[induction] context row for ' + id + ' unavailable', e); }
+    var ped = pediatricRow(id, contexts, legacy);
+    return ped || legacy;
   }
   function classColour(pclass){
     var CC = root.ClinicalContent;
@@ -1013,6 +1061,17 @@
        corner. Every child is a <span>: flow content inside a button is a
        validity error, and this file has already been bitten once by a
        <button> that could not legally contain what was put in it. */
+    /* ── A DRAFT DOSE SAYS SO ON THE CARD ──────────────────────────────
+       A pediatric number drawn from a record the clinical owner has not yet
+       approved is shown only on a private test host, and it is never shown
+       quietly: the card carries the word DRAFT where the clinician's eye
+       already is, beside the amount, not in a tooltip or a footnote. The
+       marker is part of the card's accessible name too, so it is not a
+       purely visual claim.
+       A record the owner has approved and published loses the marker from
+       the same code path, with nothing to switch off. */
+    var draftMark = (d.ped && d.draft && !d.withheld)
+      ? '<span class="tb-c-draft">DRAFT &middot; NOT APPROVED</span>' : '';
     var body =
       (on ? '<span class="tb-c-ck" aria-hidden="true">&#10003;</span>' : '') +
       '<span class="tb-c-n">' + esc(base.name) + '</span>' +
@@ -1020,7 +1079,7 @@
       (d.withheld
         ? '<span class="tb-c-cov">' + esc(d.coverage) + '</span>'
         : '<span class="tb-c-r">' + rule + '</span>' +
-          '<span class="tb-c-a">' + (amount || '') + '</span>');
+          '<span class="tb-c-a">' + (amount || '') + '</span>' + draftMark);
     /* EVERY CARD IS A CONTROL. A member without a canonical record is still
        an agent the clinician can declare they are using; what it cannot do is
        print a dose. data-drug is present only when there IS a record behind
@@ -1032,7 +1091,12 @@
                   : 'data-drug="' + esc(base.id) + '" ') +
         'data-plan-for="' + esc(pk) + '" ' +
         'aria-pressed="' + (on ? 'true' : 'false') + '" ' +
-        'aria-label="' + (on ? 'Stop using ' : 'Use ') + esc(base.name) + ' in this plan" ' +
+        (d.ped ? 'data-ped="1" ' : '') +
+        (d.pedRecord ? 'data-ped-record="' + esc(d.pedRecord) + '" ' : '') +
+        (d.ped && d.draft && !d.withheld ? 'data-ped-draft="1" ' : '') +
+        'aria-label="' + (on ? 'Stop using ' : 'Use ') + esc(base.name) + ' in this plan' +
+        (d.ped && d.draft && !d.withheld
+           ? '. Draft pediatric dose, not approved for clinical use' : '') + '" ' +
         'onclick="Induction.toggle(\'' + roleKey + '\',\'' + esc(pk) + '\')">' +
       body + '</button>';
   }

@@ -187,7 +187,7 @@ const BOARD_PROBE = `(() => {
 })()`;
 
 (async () => {
-  const b = await chromium.launch({ executablePath:'/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+  const b = await chromium.launch({ executablePath: process.env.PW_CHROME || '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
 
   /* ── 1. THE TABLET AND PHONE BOARD ──────────────────────────────────── */
   console.log('\n1. THE BOARD IS NEVER NARROWER THAN THE APPROVED CARD');

@@ -1,0 +1,33 @@
+DRUG       : alfentanil
+SOURCE     : DailyMed (FDA Structured Product Label)
+LABEL      : ALFENTA (ALFENTANIL HYDROCHLORIDE) INJECTION [TAYLOR PHARMACEUTICALS]
+SET ID     : bb56df52-5abf-47dc-ab8d-902cfe19ccb2
+PUBLISHED  : Mar 19, 2008
+DOCUMENT   : HUMAN PRESCRIPTION DRUG LABELING
+URL        : https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb56df52-5abf-47dc-ab8d-902cfe19ccb2
+RETRIEVED  : 2026-12-20
+
+================================================================
+
+CONTRAINDICATIONS
+
+ALFENTA (alfentanil hydrochloride) is contraindicated in patients with known hypersensitivity to the drug or known intolerance to other opioid agonists.
+
+WARNINGS
+
+------------------------------------------------------------
+
+Pediatric Use
+
+Adequate data to support the use of ALFENTA in children under 12 years of age are not presently available.
+
+ADVERSE REACTIONS
+
+------------------------------------------------------------
+
+DOSAGE AND ADMINISTRATION
+
+The dosage of ALFENTA (alfentanil hydrochloride) should be individualized and titrated to the desired effect in each patient according to body weight, physical status, underlying pathological condition, use of other drugs, and type and duration of surgical procedure and anesthesia. In obese patients (more than 20% above ideal total body weight), the dosage of ALFENTA should be determined on the basis of lean body weight. The dose of ALFENTA should be reduced in elderly or debilitated patients (see PRECAUTIONS ).
+Vital signs should be monitored routinely.
+See Dosage Guidelines for the use of ALFENTA: 1) by incremental injection as an analgesic adjunct to anesthesia with barbiturate/nitrous oxide/oxygen for short surgical procedures (expected duration of less than one hour); 2) by continuous infusion as a maintenance analgesic with nitrous oxide/oxygen for general surgical procedures; and 3) by intravenous injection in anesthetic doses for the induction of anesthesia for general surgical procedures with a minimum expected duration of 45 minutes; and 4) by intravenous injection as the analgesic component for monitored anesthesia care (MAC).
+DOSAGE GUIDELINES 

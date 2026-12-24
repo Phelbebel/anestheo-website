@@ -232,7 +232,7 @@ const showStage = stage => `(async () => {
 })()`;
 
 (async () => {
-  const b = await chromium.launch({ executablePath:'/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+  const b = await chromium.launch({ executablePath: process.env.PW_CHROME || '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
 
   /* ══ 1 · the card passes the right kind and id ═══════════════════════════ */
   console.log('\n1 · Record kind and id on the card');

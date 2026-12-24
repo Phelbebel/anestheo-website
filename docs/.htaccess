@@ -1,0 +1,74 @@
+# ══════════════════════════════════════════════════════════════════════════
+# ANESTHEO — /docs/ IS NOT PUBLIC
+#
+# WHY THIS FILE REPLACED netlify.toml. An earlier revision of this branch
+# shipped a netlify.toml that forced a 404 for /docs/*. That file was written
+# on an inference, and the inference was wrong. anestheo.com answers with
+#
+#     server: LiteSpeed
+#
+# and /.htaccess answers 403 rather than 404, which means an .htaccess is
+# already active there. The site is on LiteSpeed shared hosting — consistent
+# with deploy/htaccess-root-cutover, which says so in its own header — and
+# NOT on Netlify. netlify.toml was therefore inert: it protected nothing, and
+# an inert file that looks like a control is worse than no file, because
+# somebody reads it and believes the matter is settled. It has been deleted.
+#
+# WHAT WAS ACTUALLY TRUE AT THE TIME OF WRITING. On 2026-12-22,
+# https://anestheo.com/docs/ADMIN_API_INTERFACE.md returned 200 and served
+# its contents to an unauthenticated request. /docs/ itself returned 403, so
+# directory listing is off, but every file under it is readable by anyone who
+# knows or guesses its name. The pediatric review documents were not readable
+# only because this branch is unmerged. On the day it merges they become
+# readable, along with docs/pediatric-screenshots/, which shows draft doses
+# rendered on the workstation.
+#
+# deploy/htaccess-root-cutover already denies .md, .sql and dotfiles — but it
+# is deliberately NOT ACTIVE (its own header says so; it is copied to
+# public_html/.htaccess as a separate step in the cutover), and the live
+# server plainly does not have that rule, because .md files serve. It also
+# would not have covered docs/pediatric-review.html or the .png screenshots,
+# which are not source files by extension.
+#
+# WHAT THIS FILE DOES. It denies EVERY request for anything under /docs/,
+# whatever its extension, independently of whether the root cutover ever
+# happens. LiteSpeed reads nested .htaccess with Apache semantics and
+# re-reads it per request, so this takes effect on upload with no restart.
+#
+# WHAT IT STILL CANNOT DO, AND THE DECISION THAT REMAINS YOURS. An .htaccess
+# is a rule the server applies to files that are present. The stronger
+# control is for the draft clinical records and review documents not to be in
+# the uploaded tree at all — exclude docs/ from whatever copies the
+# repository to public_html. Only you can change the deploy. Until that is
+# done, this file is the control, and it depends on AllowOverride permitting
+# .htaccess in that directory, which is Hostinger's default but is not
+# something this repository can assert.
+#
+# SEPARATELY, AND NOT FIXED BY THIS FILE: pediatric-catalog.js is loaded by
+# the application and so is served from the document root by design. Its
+# records are inert — nothing renders an unapproved dose — but their text is
+# readable by anyone who fetches the file. That is unavoidable for a static
+# application that ships the data it uses.
+# ══════════════════════════════════════════════════════════════════════════
+
+# Apache 2.4 / LiteSpeed form.
+<IfModule mod_authz_core.c>
+  Require all denied
+</IfModule>
+
+# Apache 2.2 form, for a server without mod_authz_core. One of the two blocks
+# always applies, so the directory is never left open by a module mismatch.
+<IfModule !mod_authz_core.c>
+  Order allow,deny
+  Deny from all
+</IfModule>
+
+# No directory listing, in case the denial above is ever relaxed to allow one
+# specific file through.
+Options -Indexes
+
+# And keep anything that does get served out of every index and cache.
+<IfModule mod_headers.c>
+  Header set X-Robots-Tag "noindex, nofollow, noarchive, nosnippet, noimageindex"
+  Header set Cache-Control "no-store"
+</IfModule>
