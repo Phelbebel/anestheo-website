@@ -3,28 +3,26 @@
 Generated 2026-12-26 from pediatric-catalog.js. Do not edit by hand; regenerate.
 
 
-Every record below is DRAFT. None is clinician approved, none is published, none
-is actionable, and none appears to a clinician in production. The approval
-ledger in pediatric-approvals.js holds zero decisions.
+45 records. Every one is DRAFT: none is clinician approved, none is published,
+none is actionable, and none appears to a clinician in production. The ledger
+in pediatric-approvals.js holds zero decisions.
 
-TIER is computed, not asserted:
-  GREEN  two independent regulators state the figure, both license the age band,
-         no derived number, no overlap, no missing concentration.
-  AMBER  usable but with a stated reservation - a single source, a regulator
-         that declines the age, a numeric divergence between labels, or a
-         concentration the label does not give.
-  RED    a number in the record that no source prints. There are none left.
+TIER is computed from the record fields, not asserted:
+  GREEN  two independent regulators state the figure, both license the age
+         band, no derived number, no overlap, no missing concentration.
+  AMBER  usable with a stated reservation.
+  RED    a number no source prints. There are none.
 
-HOW TO ANSWER. Per record: APPROVE, REJECT, or CORRECT with the figure and the
-source. Approving a drug wholesale is not possible by design - indications are
-separate records because they carry different doses.
+Current: 5 GREEN, 40 AMBER, 0 RED.
 
-Columns: # | indication | age | dose | maximum | route | sources | regulatory | id
+Per record: APPROVE, REJECT, or CORRECT with the figure and the source.
+Approving a drug wholesale is not possible by design: indications are separate
+records because they carry different doses.
 
 
 ## Alfentanil
 
-**1. Bolus analgesia for induction of anaesthesia, supplementing propofol or an inhalational agent** - `AMBER`  
+**1. Bolus analgesia for induction of anaesthesia, supplementing propofol or an inhalational agent** — `AMBER`  
 - Age: all pediatric ages
 - Dose: 10-20 mcg/kg   Maximum: none stated   Route: IV
 - Sources: UK SmPC + US label   Regulatory: UK approved / US not-established-under-12-years
@@ -32,7 +30,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 - Record id: `alfentanil.induction.bolus`
 - Decision: ______________________________
 
-**2. Infusion to maintain analgesia during surgery in children** - `AMBER`  
+**2. Infusion to maintain analgesia during surgery in children** — `AMBER`  
 - Age: all pediatric ages
 - Dose: -   Maximum: none stated   Route: IV infusion
 - Sources: UK SmPC (single source)   Regulatory: UK approved / US not-established-under-12-years
@@ -43,7 +41,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 
 ## Atracurium
 
-**3. Tracheal intubation and skeletal muscle relaxation during surgery** - `AMBER`  
+**3. Tracheal intubation and skeletal muscle relaxation during surgery** — `AMBER`  
 - Age: from 1 months; neonates excluded
 - Dose: 0.3-0.6 mg/kg   Maximum: none stated   Route: IV
 - Sources: UK SmPC + US label   Regulatory: UK approved-from-1-month / US approved-from-1-month
@@ -51,7 +49,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 - Record id: `atracurium.intubation`
 - Decision: ______________________________
 
-**4. Maintenance of neuromuscular block by continuous infusion during long surgery** - `AMBER`  
+**4. Maintenance of neuromuscular block by continuous infusion during long surgery** — `AMBER`  
 - Age: from 2 years; neonates excluded
 - Dose: 0.3-0.6 mg/kg   Maximum: none stated   Route: IV infusion
 - Sources: UK SmPC + US label   Regulatory: UK approved-from-1-month / US approved-from-2-years
@@ -62,7 +60,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 
 ## Atropine
 
-**5. Premedication to prevent vagal reactions at intubation and during surgical manipulation** - `AMBER`  
+**5. Premedication to prevent vagal reactions at intubation and during surgical manipulation** — `AMBER`  
 - Age: neonate onwards; all pediatric ages
 - Dose: 0.01-0.02 mg/kg   Maximum: 0.6 mg single; up to 0.6 mg cumulative   Route: IV
 - Sources: UK SmPC + US label   Regulatory: UK approved / US approved
@@ -70,7 +68,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 - Record id: `atropine.premed.iv`
 - Decision: ______________________________
 
-**6. Limiting the muscarinic effects of neostigmine when reversing non-depolarising neuromuscular blockade** - `AMBER`  
+**6. Limiting the muscarinic effects of neostigmine when reversing non-depolarising neuromuscular blockade** — `AMBER`  
 - Age: neonate onwards; all pediatric ages
 - Dose: 0.02 mg/kg   Maximum: 0.6 mg single   Route: IV
 - Sources: UK SmPC (single source)   Regulatory: UK approved / US approved
@@ -78,7 +76,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 - Record id: `atropine.reversal.iv`
 - Decision: ______________________________
 
-**7. Haemodynamically compromising bradycardia, atrioventricular block, or cardiopulmonary resuscitation** - `AMBER`  
+**7. Haemodynamically compromising bradycardia, atrioventricular block, or cardiopulmonary resuscitation** — `AMBER`  
 - Age: neonate onwards; all pediatric ages
 - Dose: 0.02 mg/kg   Maximum: 0.6 mg single   Route: IV
 - Sources: UK SmPC (single source)   Regulatory: UK approved / US approved
@@ -89,7 +87,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 
 ## Dexmedetomidine
 
-**8. Sedation of a non-intubated patient before and during a non-invasive procedure** - `AMBER`  
+**8. Sedation of a non-intubated patient before and during a non-invasive procedure** — `AMBER`  
 - Age: 1 months to 2 years (exclusive); neonates excluded
 - Dose: 1.5 mcg/kg   Maximum: none stated   Route: IV infusion
 - Sources: US label + UK SmPC   Regulatory: UK no-posology-can-be-made / US approved
@@ -97,7 +95,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 - Record id: `dexmedetomidine.procedural.1mo-2y`
 - Decision: ______________________________
 
-**9. Sedation of a non-intubated patient before and during a non-invasive procedure** - `AMBER`  
+**9. Sedation of a non-intubated patient before and during a non-invasive procedure** — `AMBER`  
 - Age: 2 years to 18 years (exclusive); neonates excluded
 - Dose: 2 mcg/kg   Maximum: none stated   Route: IV infusion
 - Sources: US label + UK SmPC   Regulatory: UK no-posology-can-be-made / US approved
@@ -108,7 +106,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 
 ## Etomidate
 
-**10. Induction of general anaesthesia** - `AMBER`  
+**10. Induction of general anaesthesia** — `AMBER`  
 - Age: from 6 months; neonates excluded
 - Dose: 0.3 mg/kg   Maximum: 60 mg single   Route: IV
 - Sources: UK SmPC (single source)   Regulatory: UK approved-from-6-months / US not-recommended-under-10-years
@@ -116,7 +114,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 - Record id: `etomidate.induction.uk`
 - Decision: ______________________________
 
-**11. Induction of general anaesthesia** - `AMBER`  
+**11. Induction of general anaesthesia** — `AMBER`  
 - Age: from 10 years; neonates excluded
 - Dose: 0.2-0.6 mg/kg   Maximum: none stated   Route: IV
 - Sources: US label (single source)   Regulatory: UK approved-from-6-months / US approved-from-10-years
@@ -127,7 +125,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 
 ## Fentanyl
 
-**12. Analgesia during anaesthesia, with spontaneous respiration or assisted ventilation** - `AMBER`  
+**12. Analgesia during anaesthesia, with spontaneous respiration or assisted ventilation** — `AMBER`  
 - Age: 2 years to 11 years; neonates excluded
 - Dose: 1-3 mcg/kg   Maximum: none stated   Route: IV
 - Sources: UK SmPC + US label   Regulatory: UK approved-from-2-years / US approved-from-2-years
@@ -135,7 +133,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 - Record id: `fentanyl.intraop.2-11y`
 - Decision: ______________________________
 
-**13. Analgesia during anaesthesia** - `AMBER`  
+**13. Analgesia during anaesthesia** — `AMBER`  
 - Age: 12 years to 17 years; neonates excluded
 - Dose: 50-200 mcg   Maximum: none stated   Route: IV
 - Sources: UK SmPC + UK SmPC   Regulatory: UK approved / US approved
@@ -146,7 +144,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 
 ## Glycopyrrolate
 
-**14. Premedication to reduce secretions and block vagal reflexes before induction** - `AMBER`  
+**14. Premedication to reduce secretions and block vagal reflexes before induction** — `AMBER`  
 - Age: neonate onwards; all pediatric ages
 - Dose: 4-8 mcg/kg   Maximum: 200 mcg single   Route: IV or IM
 - Sources: UK SmPC + US label   Regulatory: UK approved / US approved
@@ -154,7 +152,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 - Record id: `glycopyrrolate.premed`
 - Decision: ______________________________
 
-**15. Intraoperative treatment of a vagal reaction or excessive secretions** - `AMBER`  
+**15. Intraoperative treatment of a vagal reaction or excessive secretions** — `AMBER`  
 - Age: neonate onwards; all pediatric ages
 - Dose: 4-8 mcg/kg   Maximum: 200 mcg single   Route: IV
 - Sources: UK SmPC + US label   Regulatory: UK approved / US approved
@@ -162,7 +160,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 - Record id: `glycopyrrolate.intraop`
 - Decision: ______________________________
 
-**16. Reversal of non-depolarising neuromuscular blockade, given with neostigmine** - `AMBER`  
+**16. Reversal of non-depolarising neuromuscular blockade, given with neostigmine** — `AMBER`  
 - Age: neonate onwards; all pediatric ages
 - Dose: 10 mcg/kg   Maximum: none stated   Route: IV
 - Sources: UK SmPC (single source)   Regulatory: UK approved / US approved
@@ -173,7 +171,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 
 ## Ketamine
 
-**17. Induction of anaesthesia by intermittent intravenous injection** - `AMBER`  
+**17. Induction of anaesthesia by intermittent intravenous injection** — `AMBER`  
 - Age: all pediatric ages
 - Dose: 1-4.5 mg/kg   Maximum: none stated   Route: IV
 - Sources: UK SmPC + US label   Regulatory: UK approved-in-children / US not-established-under-16-years
@@ -181,7 +179,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 - Record id: `ketamine.induction.iv`
 - Decision: ______________________________
 
-**18. Induction of anaesthesia by intramuscular injection** - `AMBER`  
+**18. Induction of anaesthesia by intramuscular injection** — `AMBER`  
 - Age: all pediatric ages
 - Dose: 6.5-13 mg/kg   Maximum: none stated   Route: IM
 - Sources: UK SmPC + US label   Regulatory: UK approved-in-children / US not-established-under-16-years
@@ -189,7 +187,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 - Record id: `ketamine.induction.im`
 - Decision: ______________________________
 
-**19. Maintenance of anaesthesia by continuous infusion** - `AMBER`  
+**19. Maintenance of anaesthesia by continuous infusion** — `AMBER`  
 - Age: all pediatric ages
 - Dose: 0.5-2 mg/kg   Maximum: none stated   Route: IV infusion
 - Sources: UK SmPC (single source)   Regulatory: UK approved-in-children / US not-established-under-16-years
@@ -200,7 +198,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 
 ## Lidocaine (intravenous)
 
-**20. Prevention of pain on injection of another medicine** - `AMBER`  
+**20. Prevention of pain on injection of another medicine** — `AMBER`  
 - Age: from 12 years; neonates excluded
 - Dose: 10-40 mg   Maximum: 40 mg single   Route: IV
 - Sources: UK SmPC (single source)   Regulatory: UK approved-from-12-years / US no-iv-indication-on-label
@@ -211,14 +209,14 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 
 ## Midazolam
 
-**21. Sedation, anxiolysis and amnesia before or during a procedure** - `GREEN`  
+**21. Sedation, anxiolysis and amnesia before or during a procedure** — `GREEN`  
 - Age: 6 months to 5 years; neonates excluded
 - Dose: 0.05-0.1 mg/kg   Maximum: 6 mg single; up to 0.6 mg/kg cumulative   Route: IV
 - Sources: US label + UK SmPC   Regulatory: UK approved / US approved
 - Record id: `midazolam.sedation.iv.6mo-5y`
 - Decision: ______________________________
 
-**22. Sedation, anxiolysis and amnesia before or during a procedure** - `AMBER`  
+**22. Sedation, anxiolysis and amnesia before or during a procedure** — `AMBER`  
 - Age: 6 years to 12 years; neonates excluded
 - Dose: 0.025-0.05 mg/kg   Maximum: 10 mg single; up to 0.4 mg/kg cumulative   Route: IV
 - Sources: US label + UK SmPC   Regulatory: UK approved / US approved
@@ -226,14 +224,14 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 - Record id: `midazolam.sedation.iv.6-12y`
 - Decision: ______________________________
 
-**23. Sedation, anxiolysis and amnesia before or during a procedure** - `GREEN`  
+**23. Sedation, anxiolysis and amnesia before or during a procedure** — `GREEN`  
 - Age: 12 years to 16 years; neonates excluded
 - Dose: 1-2.5 mg   Maximum: 10 mg single   Route: IV
 - Sources: US label + UK SmPC   Regulatory: UK approved / US approved
 - Record id: `midazolam.sedation.iv.12-16y`
 - Decision: ______________________________
 
-**24. Premedication by intramuscular injection before anaesthesia** - `AMBER`  
+**24. Premedication by intramuscular injection before anaesthesia** — `AMBER`  
 - Age: from 6 months; neonates excluded
 - Dose: 0.1-0.15 mg/kg   Maximum: 10 mg single; up to 0.5 mg/kg cumulative   Route: IM
 - Sources: US label + UK SmPC   Regulatory: UK approved / US approved
@@ -241,7 +239,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 - Record id: `midazolam.premed.im`
 - Decision: ______________________________
 
-**25. Continuous sedation of an intubated and ventilated neonate born before 32 weeks gestation** - `AMBER`  
+**25. Continuous sedation of an intubated and ventilated neonate born before 32 weeks gestation** — `AMBER`  
 - Age: neonate onwards; up to 6 months
 - Dose: -   Maximum: none stated   Route: IV infusion
 - Sources: UK SmPC (single source)   Regulatory: UK approved / US not-established
@@ -249,7 +247,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 - Record id: `midazolam.sedation.infusion.preterm`
 - Decision: ______________________________
 
-**26. Continuous sedation of an intubated and ventilated neonate born at or after 32 weeks gestation, or an infant up to 6 months** - `AMBER`  
+**26. Continuous sedation of an intubated and ventilated neonate born at or after 32 weeks gestation, or an infant up to 6 months** — `AMBER`  
 - Age: neonate onwards; up to 6 months
 - Dose: -   Maximum: none stated   Route: IV infusion
 - Sources: UK SmPC (single source)   Regulatory: UK approved / US not-established
@@ -257,7 +255,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 - Record id: `midazolam.sedation.infusion.term-to-6mo`
 - Decision: ______________________________
 
-**27. Continuous sedation of an intubated and ventilated child over 6 months** - `AMBER`  
+**27. Continuous sedation of an intubated and ventilated child over 6 months** — `AMBER`  
 - Age: from 6 months; neonates excluded
 - Dose: 0.05-0.2 mg/kg   Maximum: none stated   Route: IV infusion
 - Sources: UK SmPC (single source)   Regulatory: UK approved / US not-established
@@ -268,7 +266,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 
 ## Mivacurium
 
-**28. Tracheal intubation and skeletal muscle relaxation** - `AMBER`  
+**28. Tracheal intubation and skeletal muscle relaxation** — `AMBER`  
 - Age: 2 months to 6 months; neonates excluded
 - Dose: 0.15 mg/kg   Maximum: none stated   Route: IV
 - Sources: UK SmPC (single source)   Regulatory: UK approved-from-2-months / US no-us-label-found
@@ -276,7 +274,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 - Record id: `mivacurium.intubation.2-6mo`
 - Decision: ______________________________
 
-**29. Tracheal intubation and skeletal muscle relaxation** - `AMBER`  
+**29. Tracheal intubation and skeletal muscle relaxation** — `AMBER`  
 - Age: 7 months to 12 years; neonates excluded
 - Dose: 0.2 mg/kg   Maximum: none stated   Route: IV
 - Sources: UK SmPC (single source)   Regulatory: UK approved-from-2-months / US no-us-label-found
@@ -284,7 +282,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 - Record id: `mivacurium.intubation.7mo-12y`
 - Decision: ______________________________
 
-**30. Maintenance of neuromuscular block by bolus or infusion** - `AMBER`  
+**30. Maintenance of neuromuscular block by bolus or infusion** — `AMBER`  
 - Age: 2 months to 12 years; neonates excluded
 - Dose: 0.1 mg/kg   Maximum: none stated   Route: IV or IV infusion
 - Sources: UK SmPC (single source)   Regulatory: UK approved-from-2-months / US no-us-label-found
@@ -293,9 +291,20 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 - Decision: ______________________________
 
 
+## Morphine
+
+**31. Symptomatic relief of severe pain, or pre-operative use, in a child of 6 to 12 years** — `AMBER`  
+- Age: 6 years to 12 years; neonates excluded
+- Dose: 5-10 mg   Maximum: 10 mg single   Route: SC or IM
+- Sources: UK SmPC (single source)   Regulatory: UK approved-6-to-12-years-sc-im-only / US not-established-under-18-years
+- Unresolved: single source (UK only); US regulator: not-established-under-18-years
+- Record id: `morphine.severe-pain.6-12y.uk`
+- Decision: ______________________________
+
+
 ## Propofol
 
-**31. Induction of general anaesthesia** - `AMBER`  
+**32. Induction of general anaesthesia** — `AMBER`  
 - Age: 1 months to 3 years (exclusive); neonates excluded
 - Dose: 2.5-4 mg/kg   Maximum: none stated   Route: IV
 - Sources: UK SmPC + US label   Regulatory: UK approved-from-1-month / US not-recommended-under-3-years
@@ -303,14 +312,14 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 - Record id: `propofol.induction.1mo-3y`
 - Decision: ______________________________
 
-**32. Induction of general anaesthesia** - `GREEN`  
+**33. Induction of general anaesthesia** — `GREEN`  
 - Age: 3 years to 16 years; neonates excluded
 - Dose: 2.5-3.5 mg/kg   Maximum: none stated   Route: IV
 - Sources: US label + UK SmPC   Regulatory: UK approved / US approved
 - Record id: `propofol.induction.over-3y`
 - Decision: ______________________________
 
-**33. Maintenance of general anaesthesia by infusion or repeated bolus** - `AMBER`  
+**34. Maintenance of general anaesthesia by infusion or repeated bolus** — `AMBER`  
 - Age: 2 months to 16 years; neonates excluded
 - Dose: 1-4 mg/kg   Maximum: none stated   Route: IV infusion
 - Sources: US label + UK SmPC   Regulatory: UK approved-from-1-month / US approved-from-2-months
@@ -318,7 +327,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 - Record id: `propofol.maintenance.infusion`
 - Decision: ______________________________
 
-**34. Sedation for a diagnostic or surgical procedure** - `AMBER`  
+**35. Sedation for a diagnostic or surgical procedure** — `AMBER`  
 - Age: from 1 months; neonates excluded
 - Dose: 1-2 mg/kg   Maximum: none stated   Route: IV
 - Sources: UK SmPC + US label   Regulatory: UK approved-from-1-month / US not-recommended
@@ -329,7 +338,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 
 ## Remifentanil
 
-**35. Analgesic component for maintenance of general anaesthesia, with a volatile agent and nitrous oxide** - `AMBER`  
+**36. Analgesic component for maintenance of general anaesthesia, with a volatile agent and nitrous oxide** — `AMBER`  
 - Age: 1 years to 12 years; neonates excluded
 - Dose: 1 mcg/kg   Maximum: none stated   Route: IV infusion
 - Sources: UK SmPC + US label   Regulatory: UK approved-for-maintenance-only / US approved
@@ -337,7 +346,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 - Record id: `remifentanil.maintenance.1-12y`
 - Decision: ______________________________
 
-**36. Analgesic component for maintenance of general anaesthesia with nitrous oxide 70%, from birth to 2 months** - `AMBER`  
+**37. Analgesic component for maintenance of general anaesthesia with nitrous oxide 70%, from birth to 2 months** — `AMBER`  
 - Age: neonate onwards; up to 2 months
 - Dose: 1 mcg/kg   Maximum: none stated   Route: IV infusion
 - Sources: US label + UK SmPC   Regulatory: UK not-recommended-under-1-year / US approved-from-birth
@@ -348,7 +357,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 
 ## Rocuronium
 
-**37. Tracheal intubation during routine sequence induction of anaesthesia** - `AMBER`  
+**38. Tracheal intubation during routine sequence induction of anaesthesia** — `AMBER`  
 - Age: neonate onwards; up to 17 years
 - Dose: 0.6 mg/kg   Maximum: none stated   Route: IV
 - Sources: UK SmPC (single source)   Regulatory: UK approved-from-term-neonate / US approved
@@ -356,7 +365,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 - Record id: `rocuronium.intubation.routine`
 - Decision: ______________________________
 
-**38. Maintenance of neuromuscular block by intermittent bolus** - `AMBER`  
+**39. Maintenance of neuromuscular block by intermittent bolus** — `AMBER`  
 - Age: neonate onwards; up to 17 years
 - Dose: 0.15 mg/kg   Maximum: none stated   Route: IV
 - Sources: UK SmPC (single source)   Regulatory: UK approved-from-term-neonate / US approved
@@ -364,7 +373,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 - Record id: `rocuronium.maintenance.bolus`
 - Decision: ______________________________
 
-**39. Maintenance of neuromuscular block by continuous infusion** - `AMBER`  
+**40. Maintenance of neuromuscular block by continuous infusion** — `AMBER`  
 - Age: neonate onwards; up to 17 years
 - Dose: 0.6 mg/kg   Maximum: none stated   Route: IV infusion
 - Sources: UK SmPC (single source)   Regulatory: UK approved-from-term-neonate / US approved
@@ -375,14 +384,14 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 
 ## Suxamethonium
 
-**40. Tracheal intubation, in a neonate or infant** - `GREEN`  
+**41. Tracheal intubation, in a neonate or infant** — `GREEN`  
 - Age: neonate onwards; up to 6 months (exclusive)
 - Dose: 2 mg/kg   Maximum: none stated   Route: IV
 - Sources: UK SmPC + US label   Regulatory: UK approved / US approved-with-restriction
 - Record id: `suxamethonium.intubation.iv.infant`
 - Decision: ______________________________
 
-**41. Tracheal intubation, in an infant of 6 months to under 2 years** - `AMBER`  
+**42. Tracheal intubation, in an infant of 6 months to under 2 years** — `AMBER`  
 - Age: 6 months to 2 years (exclusive); neonates excluded
 - Dose: 1-2 mg/kg   Maximum: none stated   Route: IV
 - Sources: US label (single source)   Regulatory: UK no-figure-for-this-band / US approved-with-restriction
@@ -390,14 +399,14 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 - Record id: `suxamethonium.intubation.iv.6mo-2y`
 - Decision: ______________________________
 
-**42. Tracheal intubation, in an older child or adolescent** - `GREEN`  
+**43. Tracheal intubation, in an older child or adolescent** — `GREEN`  
 - Age: from 2 years; neonates excluded
 - Dose: 1 mg/kg   Maximum: none stated   Route: IV
 - Sources: UK SmPC + US label   Regulatory: UK approved / US approved-with-restriction
 - Record id: `suxamethonium.intubation.iv.child`
 - Decision: ______________________________
 
-**43. Tracheal intubation where no suitable vein is accessible (UK SmPC)** - `AMBER`  
+**44. Tracheal intubation where no suitable vein is accessible (UK SmPC)** — `AMBER`  
 - Age: neonate onwards; all pediatric ages
 - Dose: up to 4 mg/kg   Maximum: 150 mg single   Route: IM
 - Sources: UK SmPC (single source)   Regulatory: UK approved / US see-the-us-record
@@ -405,7 +414,7 @@ Columns: # | indication | age | dose | maximum | route | sources | regulatory | 
 - Record id: `suxamethonium.intubation.im.uk`
 - Decision: ______________________________
 
-**44. Tracheal intubation where no suitable vein is accessible (US label)** - `AMBER`  
+**45. Tracheal intubation where no suitable vein is accessible (US label)** — `AMBER`  
 - Age: neonate onwards; all pediatric ages
 - Dose: 3-4 mg/kg   Maximum: 150 mg single   Route: IM
 - Sources: US label (single source)   Regulatory: UK see-the-uk-record / US approved-with-restriction

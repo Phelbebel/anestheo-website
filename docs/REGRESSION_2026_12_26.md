@@ -1,116 +1,129 @@
-# Full regression sweep, 2026-12-26
+# Full regression sweep, 2026-12-26 (final)
 
-Every suite in `tools/*.test.js`, run twice: once on this branch and once on a
-worktree of `origin/main` at 09ba96b, each against its own local server. The
-point of the pairing is that a raw failure count means nothing on its own -
-this repository has failing suites that predate the branch, and the only
-question that matters is whether the branch changed any of them.
+Every suite in `tools/*.test.js`, run twice: on this branch, and on a worktree
+of `origin/main` at 09ba96b pointed at the SAME fixture via NB_MOCK, so the
+only variable is the application code.
 
-Twenty-four of thirty are byte-identical. Three are new. Three differ, and
-each is explained below.
+**No failure in this repository is newly introduced by this branch.** Every
+difference below is the branch fixing something or adding something.
 
-## live-tools-shell: 286/0 on the branch, 284 passed 2 failed on main
+## The correction that matters most
 
-Not a fix I aimed at. The two failures on main are:
+An earlier sweep reported large pre-existing failure counts and called them
+product defects. They were not. They were the broken fixture.
 
-    FAIL ...cards are compact and evenly spaced   {"heights":[117,108,82,72],"maxGap":-72}
-    FAIL ...and its line length is capped          {"spanW":592,"maxWidth":"591.722px"}
+| Suite | With the broken fixture | With the real fixture | Not real |
+|---|---|---|---|
+| accessnav | 66 passed, 28 failed | 92 passed, 2 failed | 26 |
+| btn-teal-contrast | 51 passed, 6 failed | 57 passed, 0 failed | 6 |
+| doctor-home-graphite | 51 passed, 34 failed | 84 passed, 1 failed | 33 |
+| mobile-shell | 60 passed, 41 failed | 120 passed, 0 failed | 41 |
+| patient-experience | 59 passed, 19 failed | 78 passed, 0 failed | 19 |
+| patients-hierarchy | 117 passed, 1 failed | 118 passed, 0 failed | 1 |
+| pending-role-gate | 24 passed, 45 failed | 69 passed, 0 failed | 45 |
+| public-clinician-and-cta | 126 passed, 9 failed | 133 passed, 2 failed | 7 |
+| public-patient-value | 76 passed, 6 failed | 81 passed, 1 failed | 5 |
+| verification-boundary | 47 passed, 30 failed | 77 passed, 0 failed | 30 |
 
-The first is height-sensitive to card text, and on main every pediatric card
-reads the same "Pediatric dose not reviewed" while on the branch each reads
-its own specific reason - different text, different heights, assertion passes.
-The second compares 592 against 591.722, a sub-pixel rounding flake. Neither
-is a defect the branch repaired on purpose and neither should be counted as
-one.
+**213 reported failures were artefacts of a fixture that reported every user
+as signed out.** The pages under test render nothing for an anonymous visitor,
+so the suites asserted against empty pages and failed honestly against a lie.
+I reported those counts as real. They were not, and the record is corrected
+here rather than quietly overwritten.
 
-## live-tools-clinical: 472 on the branch, 471 on main
+## The five differences, branch against main
 
-One assertion added by the branch.
+| Suite | Branch | main | Why |
+|---|---|---|---|
+| accessnav | 92 passed, 2 failed | CRASHED | main hard-codes `/tmp/adm/adminmock.js` with no override; the branch commits a reconstructed fixture |
+| mobile-case-flow | 399 passed, 1 failed | CRASHED | main hard-codes `/tmp/adm/mock.js` with no override |
+| mobile-shell | 120 passed, 0 failed | 114 passed, 0 failed | the branch adds 6 assertions where unguarded clicks used to crash |
+| live-tools-shell | 286 passed, 0 failed | 284 passed, 2 failed | one height assertion is sensitive to card text the branch changes; one compares 592 px with 591.722 px. Not a fix aimed at either |
+| live-tools-clinical | 472 passed, 0 failed | 471 passed, 0 failed | one assertion added |
 
-## patient-validation, pediatric-engine, pediatric-catalog, pediatric-integration
+New on the branch: `pediatric-catalog` 953/0, `pediatric-engine` 249/0,
+`pediatric-integration` 185/0, `patient-validation` 76/0, `deploy-filter` 22/0.
 
-New suites. They do not exist on main.
+## Six suites still cannot run, identically on both trees
 
-## Eight suites cannot run from a clean checkout
+`care-request-verification`, `doctor-lifecycle`, `doctor-onboarding-split`,
+`live-tools-responsive`, `new-patient-modal`, `questions-portal`.
 
-accessnav, care-request-verification, doctor-card-actions, doctor-lifecycle,
-doctor-onboarding-split, live-tools-responsive, mobile-shell and
-new-patient-modal all crash before printing a summary. They read a fixture
-from `/tmp/adm/mock.js`, a Supabase stand-in that was never committed. Restore
-that file and seven of the eight run; accessnav needs a second fixture,
-`/tmp/adm/adminmock.js`, which is not recoverable from this session.
-
-This is a pre-existing harness defect, identical on main, and outside the
-scope of the pediatric brief. It is worth fixing - a test that cannot run from
-a clean clone is not a test - but it is not fixed here.
+They drive a richer harness than the recovered fixture provides: a named RPC
+dispatcher with branches such as `submit_doctor_onboarding`, which
+`doctor-onboarding-split` rewrites by literal string replacement to simulate
+older database versions, plus `__LC_DB`, `__LC_MODE` and
+`__LC_PENDING_DOCTOR`. That contract is not reconstructed, because a guessed
+harness produces failures that look like product defects and are not - which
+is the exact mistake corrected above. If the original fixture exists on
+another machine, dropping it in at `tools/fixtures/supabase-mock.js` should
+restore all six.
 
 ## The sweep, as run
 
 ### Branch
 
 ```
-accessnav                    NO RESULT LINE
+accessnav                    92 passed, 2 failed
 anesthesia-types             155 passed, 0 failed
-btn-teal-contrast            51 passed, 6 failed
-care-request-verification    NO RESULT LINE
-doctor-card-actions          NO RESULT LINE
-doctor-home-graphite         51 passed, 34 failed
-doctor-lifecycle             NO RESULT LINE
-doctor-onboarding-split      NO RESULT LINE
+btn-teal-contrast            57 passed, 0 failed
+care-request-verification    CRASHED (no summary)
+deploy-filter                22 passed, 0 failed
+doctor-card-actions          182 passed, 6 failed
+doctor-home-graphite         84 passed, 1 failed
+doctor-lifecycle             CRASHED (no summary)
+doctor-onboarding-split      CRASHED (no summary)
 founder-page                 243 passed, 8 failed
 homepage-videos              83 passed, 0 failed
 live-tools-clinical          472 passed, 0 failed
-live-tools-responsive        NO RESULT LINE
+live-tools-responsive        CRASHED (no summary)
 live-tools-shell             286 passed, 0 failed
 maintenance-content          540 passed, 2 failed
 mobile-case-flow             399 passed, 1 failed
-mobile-shell                 NO RESULT LINE
-new-patient-modal            NO RESULT LINE
-patient-experience           59 passed, 19 failed
+mobile-shell                 120 passed, 0 failed
+new-patient-modal            CRASHED (no summary)
+patient-experience           78 passed, 0 failed
 patient-validation           76 passed, 0 failed
-patients-hierarchy           117 passed, 1 failed
-pediatric-catalog            944 passed, 0 failed
+patients-hierarchy           118 passed, 0 failed
+pediatric-catalog            953 passed, 0 failed
 pediatric-engine             249 passed, 0 failed
-pediatric-integration        182 passed, 0 failed
-pending-role-gate            24 passed, 45 failed
-public-ask-experience        NO RESULT LINE
-public-clinician-and-cta     126 passed, 9 failed
-public-patient-value         76 passed, 6 failed
-questions-portal             NO RESULT LINE
-standalone-clinical-case     NO RESULT LINE
-verification-boundary        47 passed, 30 failed
+pediatric-integration        185 passed, 0 failed
+pending-role-gate            69 passed, 0 failed
+public-ask-experience        78 passed, 2 failed
+public-clinician-and-cta     133 passed, 2 failed
+public-patient-value         81 passed, 1 failed
+questions-portal             CRASHED (no summary)
+standalone-clinical-case     47 passed, 16 failed
+verification-boundary        77 passed, 0 failed
 ```
 
-### origin/main 09ba96b
+### origin/main 09ba96b, same fixture via NB_MOCK
 
 ```
-accessnav                    NO RESULT LINE
+accessnav                    CRASHED (no summary)
 anesthesia-types             155 passed, 0 failed
-btn-teal-contrast            51 passed, 6 failed
-care-request-verification    NO RESULT LINE
-doctor-card-actions          NO RESULT LINE
-doctor-home-graphite         51 passed, 34 failed
-doctor-lifecycle             NO RESULT LINE
-doctor-onboarding-split      NO RESULT LINE
+btn-teal-contrast            57 passed, 0 failed
+care-request-verification    CRASHED (no summary)
+doctor-card-actions          182 passed, 6 failed
+doctor-home-graphite         84 passed, 1 failed
+doctor-lifecycle             CRASHED (no summary)
+doctor-onboarding-split      CRASHED (no summary)
 founder-page                 243 passed, 8 failed
 homepage-videos              83 passed, 0 failed
 live-tools-clinical          471 passed, 0 failed
-live-tools-responsive        NO RESULT LINE
+live-tools-responsive        CRASHED (no summary)
 live-tools-shell             284 passed, 2 failed
 maintenance-content          540 passed, 2 failed
-mobile-case-flow             399 passed, 1 failed
-mobile-shell                 NO RESULT LINE
-new-patient-modal            NO RESULT LINE
-patient-experience           59 passed, 19 failed
-patients-hierarchy           117 passed, 1 failed
-pediatric-catalog            SUITE DOES NOT EXIST ON MAIN
-pediatric-engine             SUITE DOES NOT EXIST ON MAIN
-pediatric-integration        SUITE DOES NOT EXIST ON MAIN
-pending-role-gate            24 passed, 45 failed
-public-ask-experience        NO RESULT LINE
-public-clinician-and-cta     126 passed, 9 failed
-public-patient-value         76 passed, 6 failed
-questions-portal             NO RESULT LINE
-standalone-clinical-case     NO RESULT LINE
-verification-boundary        47 passed, 30 failed
+mobile-case-flow             CRASHED (no summary)
+mobile-shell                 114 passed, 0 failed
+new-patient-modal            CRASHED (no summary)
+patient-experience           78 passed, 0 failed
+patients-hierarchy           118 passed, 0 failed
+pending-role-gate            69 passed, 0 failed
+public-ask-experience        78 passed, 2 failed
+public-clinician-and-cta     133 passed, 2 failed
+public-patient-value         81 passed, 1 failed
+questions-portal             CRASHED (no summary)
+standalone-clinical-case     47 passed, 16 failed
+verification-boundary        77 passed, 0 failed
 ```
