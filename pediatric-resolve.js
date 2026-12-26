@@ -105,6 +105,11 @@
     'remifentanil.maintenance.birth-2mo': { phases:['maintenance','tiva','infusion'], primary:'infusion' },
     'alfentanil.induction.bolus':       { phases:['induction','peri-induction'], primary:'dose' },
     'alfentanil.maintenance.infusion':  { phases:['maintenance','tiva','infusion'], primary:'infusion' },
+    /* Morphine, added 2026-12-26. Routed to peri-induction and NOT to
+       'induction': the licensed indication is severe pain and pre-operative
+       use by the subcutaneous or intramuscular route, which is not the
+       intravenous induction question the cockpit's induction row asks. */
+    'morphine.severe-pain.6-12y.uk':    { phases:['peri-induction','premedication'], primary:'dose' },
 
     /* ── alpha-2 ─────────────────────────────────────────────────────── */
     'dexmedetomidine.procedural.1mo-2y': { phases:['peri-induction','sedation'], primary:'dose' },

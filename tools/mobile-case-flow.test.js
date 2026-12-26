@@ -22,7 +22,7 @@
 const { chromium } = require('playwright');
 const fs = require('fs');
 
-const MOCK = fs.readFileSync('/tmp/adm/mock.js', 'utf8');
+const MOCK = fs.readFileSync(process.env.NB_MOCK || require('path').join(__dirname, 'fixtures', 'supabase-mock.js'), 'utf8');
 const BASE = process.env.LT_BASE || 'http://127.0.0.1:8890';
 const VIEWS = [[390, 844], [393, 852], [430, 932]];
 

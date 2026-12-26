@@ -32,7 +32,7 @@
  */
 const { chromium } = require('/home/user/anestheo-website/node_modules/playwright-core');
 const fs = require('fs');
-const MOCK = fs.readFileSync(process.env.NB_MOCK || '/tmp/adm/mock.js', 'utf8');
+const MOCK = fs.readFileSync(process.env.NB_MOCK || require('path').join(__dirname, 'fixtures', 'supabase-mock.js'), 'utf8');
 const BASE = 'http://127.0.0.1:8890';
 
 /* THE CARD COUNT COMES FROM THE CATALOG, NOT FROM MEMORY.

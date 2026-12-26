@@ -1,0 +1,74 @@
+DRUG       : morphine-30
+SOURCE     : electronic Medicines Compendium (UK SmPC)
+LABEL      : Morphine Sulfate 30mg in 1ml Solution for Injection
+URL        : https://www.medicines.org.uk/emc/product/3573/smpc
+RETRIEVED  : 2026-12-26
+
+================================================================
+
+4.1 Therapeutic indications Morphine is used for the symptomatic relief of severe pain; relief of dyspnoea of left ventricular failure and pulmonary oedema; pre-operative use.
+ 4.2 Posology and method of administration Posology 
+ Adults 
+ The dosage should be based on the severity of the pain and the response and tolerance of the patient. The usual adult subcutaneous or intramuscular dose is 10 mg every 4 hours if necessary, but may range from 5 mg to 20 mg.
+ The usual adult intravenous dose is 2.5 mg to 15 mg not more than 4 hourly, where necessary, but dosage and dosing interval must be titrated against the patient's response and adjustments made until analgesia is achieved.
+ Elderly 
+ Because of the depressant effect on respiration, caution is necessary when giving morphine to the elderly. A reduction of dose is advisable.
+ Paediatric Population 
+ Not recommended for children under 6 years
+ For children 6 -12 years (after risk/benefit assessment)
+ 5 - 10 mg by subcutaneous or intramuscular routes only
+ Hepatic impairment: 
+ A reduction in dosage should be considered in hepatic impairment.
+ Renal impairment: 
+ The dosage should be reduced in moderate to severe renal impairment.
+ For concomitant illnesses/conditions where dose reduction may be appropriate see section 4.4 
+ Method of administration 
+ By intramuscular, subcutaneous or intravenous injection.
+ The subcutaneous route is not suitable for oedematous patients.
+ The epidural or intrathecal routes must not be used as the product contains a preservative.
+ Treatment goals and discontinuation 
+ Before initiating treatment with Morphine Sulfate Solution for Injection, a treatment strategy including treatment duration and treatment goals, and a plan for end of the treatment, should be agreed together with the patient, in accordance with pain management guidelines. During treatment, there should be frequent contact between the physician and the patient to evaluate the need for continued treatment, consider discontinuation and to adjust dosages if needed. When a patient no longer requires therapy with Morphine Sulfate Solution for Injection it may be advisable to taper the dose gradually to prevent symptoms of withdrawal. In absence of adequate pain control, the possibility of hyperalgesia, tolerance and progression of underlying disease should be considered (see section 4.4).
+ Duration of treatment 
+ Morphine Sulfate Solution for Injection should not be used longer than necessary.
+ 4.3 Contraindications Hypersensitivity to the active substance or to any of the excipients listed in section 6.1 
+ Acute respiratory depression 
+ Asthma attack or Chronic Obstructive Airways Disease
+ Acute alcoholism
+ Biliary colic (see section 4.4)
+ Head injuries, comatose patients or increased intracranial pressure. The sedation and pupillary changes produced may interfere with accurate monitoring of the patient.
+ Heart failure secondary to lung disease
+ Monoamine oxidase inhibitors (including moclobemide), or within two weeks of their withdrawal
+ Risk of paralytic ileus
+ Phaeochromocytoma (due to the risk of pressor response to histamine release).
+ Acute diarrhoeal conditions associated with antibiotic-induced pseudomembranous colitis or diarrhoea caused by poisoning (until the toxic material has been eliminated)
+ 4.4 Special warnings and precautions for use Repeated use can cause tolerance and dependence. Caution in use should be exercised and a reduction in dose may be advisable in the elderly and in the following cases:
+ Hypotension
+ Hypothyroidism
+ Depressed respiratory reserve
+ Prostatic hypertrophy
+ Hepatic or renal impairment (avoid or reduce dose)
+ Convulsive disorders
+ Asthma (avoid during attack) 
+ Adrenocortical insufficiency
+ Urethral stricture
+ Inflammatory or obstructive bowel disorders
+ Opioids such as morphine should either be avoided in patients with biliary disorders or they should be given with an antispasmodic.
+ Hepatobiliary disorders 
+ Morphine may cause dysfunction and spasm of the sphincter of Oddi, thus raising intrabiliary pressure and increasing the risk of biliary tract symptoms and pancreatitis.
+ Therefore, in patients with biliary tract disorders morphine may exacerbate pain (use in biliary colic is a contraindication, see 4.3). 
+ In patients given morphine after cholecystectomy, biliary pain has been induced.
+ Palliative care - in the control of pain in terminal illness, these conditions should not necessarily be a deterrent to use.
+ Risk from concomitant use of sedative medicines such as benzodiazepines or related drugs: 
+ Concomitant use of Morphine Sulfate Solution for Injection and sedative medicines such as benzodiazepines or related drugs may result in sedation, respiratory depression, coma and death. Because of these risks, concomitant prescribing with these sedative medicines should be reserved for patients for whom alternative treatment options are not possible. If a decision is made to prescribe Morphine Sulfate Solution for Injection concomitantly with sedative medicines, the lowest effective dose should be used, and the duration of treatment should be as short as possible. 
+ The patients should be followed closely for signs and symptoms of respiratory depression and sedation. In this respect, it is strongly recommended to inform patients and their caregivers to be aware of these symptoms (see section 4.5).
+ Acute chest syndrome (ACS) in patients with sickle cell disease (SCD) 
+ Due to a possible association between ACS and morphine use in SCD patients treated with morphine during a vaso-occlusive crisis, close monitoring for ACS symptoms is warranted.
+ Adrenal insufficiency 
+ Opioid analgesics may cause reversible adrenal insufficiency requiring monitoring and glucocorticoid replacement therapy. Symptoms of adrenal insufficiency may include e.g. nausea, vomiting, loss of appetite, fatigue, weakness, dizziness, or low blood pressure.
+ Decreased Sex Hormones and Increased prolactin 
+ Long-term use of opioid analgesics may be associated with decreased sex hormone levels and increased prolactin. Symptoms include decreased libido, impotence or amenorrhea
+ Hyperalgesia that does not respond to a further dose increase of morphine may occur in particular in high doses. A morphine dose reduction or change in opioid may be required.
+ Morphine has an abuse potential similar to other strong agonist opioids and should be used with particular caution in patients with a history of alcohol or drug abuse.
+ Opioid Use Disorder (abuse and dependence) 
+ Tolerance and physical and/or psychological dependence may develop upon repeated administration of opioids such as Morphine Sulfate Solution for Injection.
+ Repeated use of Morphine Sulfate Solution for Injection can lead to Opioid Use Disorder (OUD). A higher dose and longer duration of opioid treatment, can increase the risk of developing OUD. Abuse or intentional misuse of Morphine Sulfate Solution for Injection may result in overdose and/or death. The risk of

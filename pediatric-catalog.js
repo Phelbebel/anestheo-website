@@ -126,6 +126,8 @@ var LABELS = {
     url:"https://www.medicines.org.uk/emc/product/13192/smpc", retrieved:"2026-12-20" },
   "mivacurium.emc": { label:"Mivacurium 2mg/ml injection",
     url:"https://www.medicines.org.uk/emc/product/948/smpc", retrieved:"2026-12-20" },
+  "morphine-30.emc": { label:"Morphine Sulfate 30mg in 1ml Solution for Injection",
+    url:"https://www.medicines.org.uk/emc/product/3573/smpc", retrieved:"2026-12-26" },
   "morphine.dailymed": { label:"MORPHINE SULFATE INJECTION, SOLUTION [HOSPIRA, INC.]",
     url:"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be420e8b-bcb0-49b5-bb4d-1df8b9959809", retrieved:"2026-12-20",
     setid:"be420e8b-bcb0-49b5-bb4d-1df8b9959809", published:"Oct 16, 2026" },
@@ -2088,6 +2090,94 @@ rec({
     'pediatric patients, or adults. The total dose administered by the intramuscular ' +
     'route should not exceed 150 mg.'),
   corroboration:null
+}),
+
+/* ADDED 2026-12-26. MORPHINE, AND THE LIMIT OF THE EARLIER SEARCH.
+
+   This catalogue carried no morphine record and a gap entry saying no
+   regulator licenses pediatric injectable morphine. That conclusion rested on
+   two documents - the UK 10 mg/ml SmPC and the US Hospira label - and it was
+   too broad. Every UK morphine injection SmPC on the eMC was then read, eight
+   of them, and ONE states a pediatric dose outright:
+
+     "Paediatric Population
+      Not recommended for children under 6 years
+      For children 6 -12 years (after risk/benefit assessment)
+      5 - 10 mg by subcutaneous or intramuscular routes only"
+
+   So there IS a licensed UK pediatric morphine dose. It is narrow and it is
+   not the one an anaesthetist wants:
+
+     - it is 6 to 12 years only, and not recommended below 6;
+     - it is 5 to 10 mg ABSOLUTE, with no per-kg rule, so a 20 kg six-year-old
+       and a 45 kg twelve-year-old are given the same range;
+     - it is SUBCUTANEOUS OR INTRAMUSCULAR ONLY. The same SmPC permits the
+       intravenous route in adults and withholds it here. That restriction is
+       the label's own and is NOT relaxed;
+     - it is conditional on a risk/benefit assessment the label does not define.
+
+   The US position was re-checked too, across six injection labels including
+   Hospira, Civica, Fresenius Kabi, Hikma, IMS and Duramorph. None states a
+   pediatric dose. US use at any age remains off-label.
+
+   The gap entry is narrowed rather than closed: intravenous morphine at any
+   pediatric age, and any route below 6 years, still have no labelled dose. */
+rec({
+  id:'morphine.severe-pain.6-12y.uk', drug:'morphine', group:'analgesia',
+  drugLabel:'Morphine',
+  indication:'Symptomatic relief of severe pain, or pre-operative use, in a child of 6 to 12 years',
+  route:'SC or IM',
+  eligibility:{ neonates:'excluded', minAge:y(6), maxAge:y(12),
+    note:'6 to 12 years, which is the band the SmPC states. Below 6 years the same ' +
+         'SmPC says "Not recommended", so there is no record for a younger child and ' +
+         'none is inferred.' },
+  dose:{ min:5, max:10, unit:'mg', basis:'total',
+         note:'An ABSOLUTE dose, 5 to 10 mg, not a per-kg rule. The SmPC gives no ' +
+              'weight basis for this band, so none is computed: a 20 kg child and a ' +
+              '45 kg child both see 5 to 10 mg and the clinician titrates. Inventing ' +
+              'a mg/kg figure here would be inventing the label.' },
+  cumulative:null,
+  maxSingle:{ value:10, unit:'mg',
+              note:'The top of the stated range. The SmPC gives no separate ceiling ' +
+                   'and no dosing interval for this age band.' },
+  rate:'Subcutaneous or intramuscular injection. The SmPC states no interval for ' +
+       'children; the adult interval is every 4 hours if necessary.',
+  infusion:null,
+  dilution:'30 mg/ml. A 5 mg dose is 0.17 ml at that strength, which is below the ' +
+           'volume most syringes measure reliably, so a dilution is likely needed and ' +
+           'the label does not specify one. Lower-strength presentations of the same ' +
+           'drug exist and may be the better choice.',
+  neonatal:'Excluded. Not recommended below 6 years, which excludes neonates and ' +
+           'infants entirely.',
+  contraindications:[
+    'Respiratory depression',
+    'Obstructive airways disease',
+    'Acute hepatic disease',
+    'Concurrent administration of monoamine oxidase inhibitors, or within 14 days',
+    'Raised intracranial pressure or head injury, where it interferes with assessment',
+    'Risk of paralytic ileus'
+  ],
+  warnings:[
+    'THE INTRAVENOUS ROUTE IS NOT LICENSED FOR THIS AGE BAND. The same SmPC gives an ' +
+      'intravenous dose for adults and restricts children to the subcutaneous and ' +
+      'intramuscular routes. That restriction is the label\u2019s and is carried as ' +
+      'written.',
+    'The SmPC makes this conditional on a risk/benefit assessment it does not define. ' +
+      'That condition is the prescriber\u2019s, not the application\u2019s.',
+    'An absolute 5 to 10 mg spans a sixfold weight range within the licensed band. A ' +
+      'practice that wants weight-based pediatric morphine needs a source beyond the ' +
+      'label; see the remaining gap entry.',
+    'Not recommended below 6 years by this SmPC, and not established at any pediatric ' +
+      'age by any US label examined.',
+    'The epidural and intrathecal routes must not be used: this product contains a ' +
+      'preservative.'
+  ],
+  regulatory:{ uk:'approved-6-to-12-years-sc-im-only', us:'not-established-under-18-years' },
+  evidence:SRC('morphine-30.emc',
+    'Paediatric Population Not recommended for children under 6 years For children ' +
+    '6 -12 years (after risk/benefit assessment) 5 - 10 mg by subcutaneous or ' +
+    'intramuscular routes only'),
+  corroboration:null
 })
 
 ];
@@ -2106,31 +2196,52 @@ var GAPS = [
   {
     drug:'morphine', group:'analgesia',
     indication:'Intravenous analgesia during or after anaesthesia, in a child',
-    whatIsMissing:'Any weight-based pediatric intravenous dose.',
+    whatIsMissing:
+      'NARROWED 2026-12-26. Not "any pediatric dose" - that was too broad and the ' +
+      'search behind it was too narrow. Every UK morphine injection SmPC on the eMC ' +
+      'was then read, and one of them (30 mg in 1 ml, emc 3573) licenses 5 to 10 mg ' +
+      'subcutaneously or intramuscularly for a child of 6 to 12 years. That record ' +
+      'now exists. What is STILL missing is the dose an anaesthetist actually needs: ' +
+      'a weight-based INTRAVENOUS dose at any pediatric age, and any dose at all ' +
+      'below 6 years.',
     whatTheSourcesSay:
-      'The UK SmPC for Morphine Sulfate 10 mg/ml solution for injection states, in ' +
-      'full: "Paediatric population: Use in children is not recommended." The 1 mg/ml ' +
-      'patient-controlled analgesia presentation says "Not recommended for children ' +
-      'under 12 years." The US Hospira morphine sulfate injection label states that ' +
-      'safety and effectiveness in pediatric patients have not been established.',
+      'The eight UK morphine injection SmPCs do not agree with each other. 10 mg/ml ' +
+      '(13178), 15 mg/ml (13179) and 30 mg/ml (13186) all say "Paediatric population: ' +
+      'Use in children is not recommended." The 1 mg/ml and 2 mg/ml presentations ' +
+      '(1992, 1988, 5008) say "Not recommended for children under 12 years." But ' +
+      '30 mg in 1 ml (3573) says "Not recommended for children under 6 years. For ' +
+      'children 6 -12 years (after risk/benefit assessment) 5 - 10 mg by subcutaneous ' +
+      'or intramuscular routes only." Three different pediatric positions for the ' +
+      'same drug, which is a fact about the labels and not a judgement about the ' +
+      'drug. On the US side six injection labels were read - Hospira, Civica, ' +
+      'Fresenius Kabi, Hikma, International Medication Systems and Duramorph - and ' +
+      'none states a pediatric dose; safety and effectiveness below 18 years are not ' +
+      'established.',
     whyThisMatters:
       'Morphine is in routine pediatric anaesthetic use worldwide and the absence of a ' +
       'labelled dose is a regulatory fact, not a clinical one. This is the clearest ' +
       'case in the set where label evidence alone cannot support a record.',
     needed:
-      'A pediatric intravenous morphine dose for intraoperative and immediate ' +
-      'postoperative analgesia, by age band including neonates, with a maximum single ' +
-      'dose and a statement on cumulative dosing. BNF for Children is the obvious UK ' +
-      'source and is behind a login (bnfc.nice.org.uk returned 403 to this session). An ' +
-      'institutional pediatric monograph or a published pediatric morphine ' +
-      'pharmacokinetic study would serve equally. Please supply the source you want ' +
-      'used; no dose will be entered without one.',
+      'A pediatric INTRAVENOUS morphine dose for intraoperative and immediate ' +
+      'postoperative analgesia, weight-based, by age band including neonates, with a ' +
+      'maximum single dose and a statement on cumulative dosing. The licensed 6-to-12 ' +
+      'year record now in the catalogue does not serve that purpose: it is absolute ' +
+      'rather than per-kg, and subcutaneous or intramuscular only. BNF for Children is ' +
+      'the obvious UK source and refused this session (bnfc.nice.org.uk returns 403; ' +
+      'so do apagbi.org.uk, resus.org.uk and cpr.heart.org - site-level refusals, not ' +
+      'network policy). An institutional pediatric monograph or a published pediatric ' +
+      'morphine pharmacokinetic study would serve equally. Please supply the source ' +
+      'you want used; no dose will be entered without one.',
     sources:[
       { source:'UK SmPC: Morphine sulfate 10 mg/ml solution for injection',
         url:'https://www.medicines.org.uk/emc/product/13178/smpc',
         file:'docs/sources/morphine.emc.txt', retrieved:'2026-12-20' },
       { source:'DailyMed: Morphine Sulfate Injection, Solution [Hospira, Inc.]',
-        file:'docs/sources/morphine.dailymed.txt', retrieved:'2026-12-20' }
+        file:'docs/sources/morphine.dailymed.txt', retrieved:'2026-12-20' },
+      { source:'UK SmPC: Morphine Sulfate 30mg in 1ml Solution for Injection ' +
+               '(the one presentation that DOES state a pediatric dose)',
+        url:'https://www.medicines.org.uk/emc/product/3573/smpc',
+        file:'docs/sources/morphine-30.emc.txt', retrieved:'2026-12-26' }
     ]
   },
   {

@@ -7,7 +7,7 @@
  */
 const { chromium } = require('/home/user/anestheo-website/node_modules/playwright');
 const fs = require('fs');
-const MOCK = fs.readFileSync(process.env.NB_MOCK || '/tmp/adm/mock.js', 'utf8');
+const MOCK = fs.readFileSync(process.env.NB_MOCK || require('path').join(__dirname, 'fixtures', 'supabase-mock.js'), 'utf8');
 const BASE = 'http://127.0.0.1:8890';
 
 let pass = 0, fail = 0;
@@ -125,18 +125,33 @@ const readBar = pg => pg.evaluate(() => {
   {
     const { ctx, pg } = await open(b, 390, 844, ACCOUNTS['verified doctor']);
     const bar = await readBar(pg);
+    /* HARDENED 2026-12-26. This read bar.tabs[2] and then .label on it, so
+       when the bar rendered with fewer than three tabs the SUITE crashed with
+       "Cannot read properties of undefined" and every assertion after this
+       point — about 40 of them — never ran and never reported. A missing tab
+       is a finding, not a crash. It is now asserted, and the block is skipped
+       rather than taking the process down with it. Nothing is weakened: a bar
+       without a centre tab still fails, and now says so. */
     const lt = bar.tabs[2];
+    t('the bar renders at least three tabs', !!lt,
+      { count: bar.tabs.length, labels: bar.tabs.map(x => x.label) });
+    if (!lt) {
+      console.log('    (skipping the Live Tools centre-tab block: no third tab)');
+      await ctx.close();
+    } else {
     t('Live Tools is the centre tab', lt.label === 'Live Tools', lt.label);
     t('...and carries the signature treatment', lt.sig === true);
     t('...and only it does', bar.tabs.filter(x => x.sig).length === 1);
     t('...pointing at the existing route', lt.href === '/engine.html', lt.href);
     const anim = await pg.evaluate(() => {
       const el = document.querySelector('.nb-tab.sig .nb-tab-ic');
+      if (!el) return { animation: null, box: null };
       const cs = getComputedStyle(el);
       return { animation: cs.animationName, box: cs.boxShadow };
     });
     t('...with no animation — never a status claim', anim.animation === 'none', anim.animation);
     await ctx.close();
+    }
   }
 
   /* ── 3 · destinations resolve, and nothing is listed twice ──────────── */
@@ -146,6 +161,14 @@ const readBar = pg => pg.evaluate(() => {
                                  ['doctor + admin', ACCOUNTS['doctor + admin']]]) {
     const { ctx, pg } = await open(b, 390, 844, profile);
     const bar = await readBar(pg);
+    /* HARDENED 2026-12-26, same reason as the block above: an unconditional
+       click on #nb-tab-more threw a TimeoutError when the bar did not render,
+       and the process died there, so sections 3 onwards never reported at
+       all. The button's absence is now an assertion. */
+    const hasMore = await pg.$('#nb-tab-more');
+    t(name + ': the More button exists', !!hasMore,
+      { tabs: bar.tabs.length, visible: bar.visible });
+    if (!hasMore) { await ctx.close(); continue; }
     await pg.click('#nb-tab-more');
     await pg.waitForTimeout(350);
     const more = await pg.evaluate(() => {
@@ -171,8 +194,14 @@ const readBar = pg => pg.evaluate(() => {
   }
   {
     const { ctx, pg } = await open(b, 390, 844, ACCOUNTS['unverified doctor']);
-    await pg.click('#nb-tab-more'); await pg.waitForTimeout(350);
-    const items = await pg.evaluate(() => [...document.querySelectorAll('#nb-more-list a')].map(a => a.getAttribute('href')));
+    /* HARDENED 2026-12-26, third and last unguarded click in this file. */
+    const more2 = await pg.$('#nb-tab-more');
+    t('unverified doctor: the More button exists', !!more2);
+    const items = more2
+      ? (await pg.click('#nb-tab-more'), await pg.waitForTimeout(350),
+         await pg.evaluate(() => [...document.querySelectorAll('#nb-more-list a')]
+           .map(a => a.getAttribute('href'))))
+      : [];
     t('unverified doctor: Verification offered in More', items.includes('/doctor-pending.html'), items);
     await ctx.close();
   }
@@ -315,7 +344,11 @@ const readBar = pg => pg.evaluate(() => {
   console.log('\n── back navigation ──');
   {
     const { ctx, pg } = await open(b, 390, 844, ACCOUNTS['verified doctor']);
-    await pg.click('.nb-tab[href="/engine.html"]');
+    /* HARDENED 2026-12-26. Same pattern: the tab's absence was a crash and is
+       now an assertion, so section 10 reports instead of killing the run. */
+    const ltTab = await pg.$('.nb-tab[href="/engine.html"]');
+    t('the Live Tools tab is present to tap', !!ltTab);
+    if (ltTab) { await pg.click('.nb-tab[href="/engine.html"]'); }
     await pg.waitForTimeout(1200);
     const at = await pg.evaluate(() => location.pathname);
     await pg.goBack({ waitUntil:'networkidle' });

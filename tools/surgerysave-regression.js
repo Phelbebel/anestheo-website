@@ -21,7 +21,7 @@
    ═══════════════════════════════════════════════════════════════════════════ */
 const { chromium } = require('/home/user/anestheo-website/node_modules/playwright');
 const fs = require('fs');
-const MOCK = fs.readFileSync('/tmp/adm/mock.js', 'utf8');
+const MOCK = fs.readFileSync(process.env.NB_MOCK || require('path').join(__dirname, 'fixtures', 'supabase-mock.js'), 'utf8');
 const BASE = 'http://127.0.0.1:8890';
 
 let pass = 0, fail = 0;
