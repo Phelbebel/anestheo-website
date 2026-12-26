@@ -82,6 +82,8 @@ var LABELS = {
     setid:"efe90ee2-fe9e-421f-9e54-2961085d3b12", published:"Dec 06, 2024" },
   "atracurium.emc": { label:"Atracurium Besilate 10 mg/ml Solution for Injection/Infusion",
     url:"https://www.medicines.org.uk/emc/product/12628/smpc", retrieved:"2026-12-20" },
+  "atropine-600.emc": { label:"Atropine Sulfate Injection 600mcg in 1 ml (ampoules)",
+    url:"https://www.medicines.org.uk/emc/product/3695/smpc", retrieved:"2026-12-26" },
   "atropine.dailymed": { label:"ATROPINE SULFATE INJECTION, SOLUTION [HENRY SCHEIN, INC]",
     url:"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b753894e-81f8-4e81-b07a-c338311ded5b", retrieved:"2026-12-20",
     setid:"b753894e-81f8-4e81-b07a-c338311ded5b", published:"Oct 28, 2026" },
@@ -1184,11 +1186,21 @@ rec({
   eligibility:{ neonates:'excluded', minAge:mo(6),
     note:'From 6 months, per the UK SmPC indication for infants and toddlers older than ' +
          '6 months, children and adolescents.' },
-  dose:{ min:0.3, max:0.39, unit:'mg/kg', basis:'per-kg', derived:['max'],
-         note:'The SmPC gives 0.3 mg/kg as the effective hypnotic dose and says that in ' +
-              'children under 15 years a supplementary dose of up to 30% of the normal ' +
-              'adult dose is sometimes necessary. 0.3 plus 30% is 0.39 mg/kg. The upper ' +
-              'figure is that arithmetic, not a number printed in the label.' },
+  /* CORRECTED 2026-12-26. This record previously carried 0.3 to 0.39 mg/kg. The
+     0.39 was arithmetic performed here — 0.3 plus the SmPC's "up to 30%" — and no
+     source prints it. The SmPC was re-read in full and the only figure it gives
+     is 0.3 mg/kg: "As a rule, the effective hypnotic dose is 0.3 mg of etomidate
+     per kg body weight". The 30% statement is qualitative, attaches to children
+     under 15 years as a whole, and gives no computed ceiling, so it now lives in
+     the note and in the warnings where a reviewer reads it, and not in the
+     numeric range where the application would multiply it by a weight. */
+  dose:{ value:0.3, unit:'mg/kg', basis:'per-kg',
+         note:'0.3 mg/kg is the effective hypnotic dose printed in the SmPC. The same ' +
+              'SmPC adds, for children under 15 years, that "a supplementary dose of up ' +
+              'to 30% of the normal dose for adults is sometimes necessary to obtain the ' +
+              'same depth and duration of sleep as obtained in adults". That is a ' +
+              'qualitative statement with no stated ceiling and it is deliberately NOT ' +
+              'turned into an upper figure here.' },
   cumulative:null,
   maxSingle:{ value:60, unit:'mg', derived:['value'],
               note:'The SmPC\u2019s limit of 3 ampoules, 30 ml of 2 mg/ml, is stated for ' +
@@ -1423,9 +1435,18 @@ rec({
   rate:'Loading infusion over 10 minutes.',
   infusion:{ min:0.5, max:1.5, unit:'mcg/kg/h', start:1.5,
              note:'Begin at 1.5 micrograms/kg/h and titrate within 0.5 to 1.5.' },
-  dilution:'Supplied as a 100 micrograms/ml concentrate requiring dilution before use. ' +
-           'The final concentration is not stated for this band in the retrieved label ' +
-           'and must not be assumed.',
+  /* CORRECTED 2026-12-26. This said the final concentration was not stated and
+     must not be assumed. The full US label was then retrieved and it DOES state
+     it, in Dosage and Administration: "Dilute the 200 mcg/2 mL (100 mcg/mL) vial
+     contents in 0.9% sodium chloride solution to achieve required concentration
+     (4 mcg/mL) prior to administration", with the preparation spelled out as
+     2 mL into 48 mL. The record was wrong, not the label. */
+  dilution:'Supplied as a 100 micrograms/ml concentrate that MUST be diluted before use. ' +
+           'The US label states the required final concentration: 4 micrograms/ml, ' +
+           'prepared by withdrawing 2 ml of the concentrate into 48 ml of 0.9% sodium ' +
+           'chloride, to a total of 50 ml. At 4 micrograms/ml a 1.5 microgram/kg loading ' +
+           'dose for a 7 kg infant is 10.5 micrograms, which is 2.6 ml, given over ' +
+           '10 minutes.',
   neonatal:'Excluded. Safety and effectiveness have not been established below 1 month. ' +
            'UK data in newborn infants of 28 to 44 weeks gestation are very limited and ' +
            'restricted to maintenance doses of 0.2 micrograms/kg/h or less, with a ' +
@@ -1471,8 +1492,13 @@ rec({
   cumulative:null, maxSingle:null,
   rate:'Loading infusion over 10 minutes.',
   infusion:{ min:0.5, max:1.5, unit:'mcg/kg/h', start:1.5 },
-  dilution:'100 micrograms/ml concentrate requiring dilution; the final concentration is ' +
-           'not stated in the retrieved label and must not be assumed.',
+  /* CORRECTED 2026-12-26 — see the 1-month-to-2-years record. The US label states
+     the required final concentration and this record wrongly said it did not. */
+  dilution:'100 micrograms/ml concentrate that MUST be diluted. The US label states the ' +
+           'required final concentration: 4 micrograms/ml, prepared as 2 ml of ' +
+           'concentrate into 48 ml of 0.9% sodium chloride. At 4 micrograms/ml a ' +
+           '2 microgram/kg loading dose for a 20 kg child is 40 micrograms, which is ' +
+           '10 ml, given over 10 minutes.',
   neonatal:'Not applicable to this age band.',
   contraindications:['Hypersensitivity to dexmedetomidine or any excipient'],
   warnings:[
@@ -1789,13 +1815,17 @@ rec({
               'higher infusion rates than adults.' },
   cumulative:null, maxSingle:null,
   rate:'Once spontaneous recovery is under way it completes in about 10 minutes.',
+  /* CORRECTED 2026-12-26. The note previously computed a sevoflurane rate of
+     "roughly 3.3 to 14 micrograms/kg/min" from the SmPC's "up to 70%". The SmPC
+     was re-read: it says only "A study has shown that the mivacurium infusion
+     rate requirement should be reduced by up to 70% with sevoflurane in children
+     aged 2 - 12 years". It prints no reduced rate. The arithmetic has been
+     removed; the reduction stays as a warning, which is where it belongs. */
   infusion:{ min:11, max:14, unit:'mcg/kg/min',
              note:'11 to 14 micrograms/kg/min, which is 0.7 to 0.9 mg/kg/h, to maintain ' +
-                  '89 to 99% block. A study showed the requirement should be reduced by ' +
-                  'up to 70% with sevoflurane in children aged 2 to 12 years, which would ' +
-                  'put the sevoflurane rate at roughly 3.3 to 14 micrograms/kg/min. The ' +
-                  'lower figure is derived from the stated 70% and is not printed in the ' +
-                  'label.' },
+                  '89 to 99% block. With sevoflurane the SmPC says the requirement should ' +
+                  'be reduced by up to 70% in children aged 2 to 12 years. It prints no ' +
+                  'reduced rate, and none is computed here.' },
   dilution:'2 mg/ml, dilutable 1 in 4 to 0.5 mg/ml immediately before use.',
   neonatal:'Excluded under 2 months.',
   contraindications:['Known allergic hypersensitivity to mivacurium'],
@@ -1826,12 +1856,31 @@ rec({
   drugLabel:'Suxamethonium',
   indication:'Tracheal intubation, in a neonate or infant',
   route:'IV',
-  eligibility:{ neonates:'covered', maxAge:y(1),
-    note:'The UK SmPC says "neonates and infants" and the US label says "infants and ' +
-         'other small pediatric patients", neither giving a boundary. One year is used ' +
-         'here as the engine\u2019s own infant boundary, and the boundary itself needs a ' +
-         'clinical decision rather than a default.' },
-  dose:{ value:2, unit:'mg/kg', basis:'per-kg' },
+  /* CORRECTED 2026-12-26. This record carried a 1-year upper bound that was the
+     engine's own infant boundary and appeared in no source. The full US label was
+     then retrieved and read, not just the excerpt previously held, and section
+     2.3 DOES state age bands:
+
+       "The effective dose of succinylcholine chloride injection in pediatric
+        patients may be higher than that predicted by body weight dosing alone.
+        For example, the usual adult intravenous dose of 0.6 mg/kg is comparable
+        to a dose of 2 mg/kg to 3 mg/kg in neonates and infants up to 6 months of
+        age and 1 mg/kg to 2 mg/kg in infants up to 2 years of age."
+
+     The boundary is therefore 6 months, from the label, and a second boundary at
+     2 years follows from the same sentence. The UK SmPC still defines neither
+     "infants" nor "older children" — that was re-checked in the full SmPC too —
+     so the bands here rest on the US label alone and that is recorded. */
+  eligibility:{ neonates:'covered', maxAge:{ value:6, unit:'months', inclusive:false },
+    note:'Neonates and infants up to 6 months of age, which is the band the US label ' +
+         'states in section 2.3. The bound is exclusive so it does not overlap the ' +
+         '6-months-to-2-years record. The UK SmPC gives no boundary at all.' },
+  dose:{ value:2, unit:'mg/kg', basis:'per-kg',
+         note:'2 mg/kg is the dose both labels recommend for this group. The US label ' +
+              'separately states that 2 to 3 mg/kg in this band is equipotent with the ' +
+              'usual adult 0.6 mg/kg. Those two statements in the same section are not ' +
+              'identical and the reviewer should say which governs; the lower, ' +
+              'recommended figure is carried here.' },
   cumulative:null,
   maxSingle:null,
   rate:'Intravenous bolus.',
@@ -1876,14 +1925,67 @@ rec({
     'and adolescents the intravenous dose is 1 mg/kg.')
 }),
 
+/* ADDED 2026-12-26. The band between the two existing records, which the US
+   label states and this catalogue previously had no record for. Before the
+   correction a 12-month-old fell through the 1-year boundary into the
+   older-child record and was offered 1 mg/kg; the label puts that child in the
+   "infants up to 2 years" band at 1 to 2 mg/kg. The record exists so the gap is
+   filled from the label rather than by extending either neighbour. */
+rec({
+  id:'suxamethonium.intubation.iv.6mo-2y', drug:'suxamethonium', group:'nmb',
+  drugLabel:'Suxamethonium',
+  indication:'Tracheal intubation, in an infant of 6 months to under 2 years',
+  route:'IV',
+  eligibility:{ neonates:'excluded', minAge:mo(6),
+    maxAge:{ value:2, unit:'years', inclusive:false },
+    note:'From 6 months to under 2 years, which is the second band the US label states ' +
+         'in section 2.3. Both bounds are the label\u2019s own.' },
+  dose:{ min:1, max:2, unit:'mg/kg', basis:'per-kg',
+         note:'The US label gives 1 to 2 mg/kg as equipotent with the usual adult ' +
+              '0.6 mg/kg "in infants up to 2 years of age". The UK SmPC gives no figure ' +
+              'for this band: its "neonates and infants 2 mg/kg" and "older children ' +
+              '1 mg/kg" bracket it without covering it.' },
+  cumulative:null,
+  maxSingle:null,
+  rate:'Intravenous bolus.',
+  infusion:null,
+  dilution:'50 mg/ml. A 1.5 mg/kg dose for a 10 kg infant is 15 mg, which is 0.3 ml at ' +
+           'that strength. Dilution is a local decision the label does not make.',
+  neonatal:'Not applicable; see the neonate and under-6-months record, whose dose is ' +
+           '2 mg/kg.',
+  contraindications:['As for the neonate and infant record'],
+  warnings:[
+    'This band exists in the US label only. A practice following the UK SmPC alone has ' +
+      'no figure here and must decide between 2 mg/kg and 1 mg/kg for a child of this age.',
+    'Rhabdomyolysis and hyperkalaemic arrest in undiagnosed myopathy, as for the other ' +
+      'suxamethonium records.',
+    'The US label reserves pediatric use for emergency intubation or immediate airway ' +
+      'securing.'
+  ],
+  regulatory:{ us:'approved-with-restriction', uk:'no-figure-for-this-band' },
+  evidence:SRC('suxamethonium.dailymed',
+    'The effective dose of succinylcholine chloride injection in pediatric patients may ' +
+    'be higher than that predicted by body weight dosing alone. For example, the usual ' +
+    'adult intravenous dose of 0.6 mg/kg is comparable to a dose of 2 mg/kg to 3 mg/kg ' +
+    'in neonates and infants up to 6 months of age and 1 mg/kg to 2 mg/kg in infants up ' +
+    'to 2 years of age.'),
+  corroboration:null
+}),
+
 rec({
   id:'suxamethonium.intubation.iv.child', drug:'suxamethonium', group:'nmb',
   drugLabel:'Suxamethonium',
   indication:'Tracheal intubation, in an older child or adolescent',
   route:'IV',
-  eligibility:{ neonates:'excluded', minAge:y(1),
-    note:'"Older children" in both labels, with no boundary given. One year is used here ' +
-         'as a provisional lower bound and needs a clinical decision.' },
+  /* CORRECTED 2026-12-26. The lower bound was 1 year, described in its own note
+     as "a provisional lower bound" needing a clinical decision — in other words,
+     invented. It is now 2 years, which is where the US label's "infants up to
+     2 years of age" band ends and "older pediatric patients and adolescents"
+     begins. The UK SmPC still gives no boundary. */
+  eligibility:{ neonates:'excluded', minAge:y(2),
+    note:'From 2 years: the US label\u2019s banded guidance runs to 2 years for infants, ' +
+         'and 1 mg/kg is its figure for "older pediatric patients and adolescents". The ' +
+         'UK SmPC says only "older children" and defines no age.' },
   dose:{ value:1, unit:'mg/kg', basis:'per-kg' },
   cumulative:null,
   maxSingle:null,
@@ -1909,19 +2011,29 @@ rec({
     'for older pediatric patients and adolescents the intravenous dose is 1 mg/kg.')
 }),
 
+/* CORRECTED 2026-12-26. There was ONE intramuscular record and it carried
+   3 to 5 mg/kg — a range that exists in neither label, assembled by taking the
+   US lower figure and the UK upper one. Its own note admitted as much. A union
+   of two labels is not a dose, so the record is replaced by one record per
+   jurisdiction. Neither invents an age boundary: the US label gives a single
+   range for every age it covers, and the UK record carries the figure that holds
+   at every pediatric age rather than claiming a boundary the SmPC does not set.
+   The reviewer chooses a jurisdiction; the application no longer chooses for
+   them by averaging. */
 rec({
-  id:'suxamethonium.intubation.im', drug:'suxamethonium', group:'nmb',
+  id:'suxamethonium.intubation.im.uk', drug:'suxamethonium', group:'nmb',
   drugLabel:'Suxamethonium',
-  indication:'Tracheal intubation where no suitable vein is accessible',
+  indication:'Tracheal intubation where no suitable vein is accessible (UK SmPC)',
   route:'IM',
-  eligibility:{ neonates:'covered', note:'Infants and older children. The UK SmPC gives up to 4 to 5 mg/kg ' +
-                     'for infants and up to 4 mg/kg for older children; the US label ' +
-                     'gives up to 3 to 4 mg/kg for infants, older children or adults. ' +
-                     'The labels differ at the top of the range.' },
-  dose:{ min:3, max:5, unit:'mg/kg', basis:'per-kg',
-         note:'The union of the two labels: the US upper figure is 4 mg/kg and the UK ' +
-              'upper figure for infants is 5 mg/kg. This range should be narrowed by ' +
-              'the reviewer to one jurisdiction rather than left as a union.' },
+  eligibility:{ neonates:'covered',
+    note:'Infants and older children, per the UK SmPC, which defines neither term and ' +
+         'gives no age boundary between them.' },
+  dose:{ max:4, unit:'mg/kg', basis:'per-kg',
+         note:'The UK SmPC gives up to 4 to 5 mg/kg for infants and up to 4 mg/kg for ' +
+              'older children, without saying where "infants" ends. 4 mg/kg is the ' +
+              'figure that holds at EVERY pediatric age under this SmPC, so it is the ' +
+              'one carried. The SmPC permits up to 5 mg/kg in an infant; this record ' +
+              'does not claim that, because it cannot say which patients are infants.' },
   cumulative:null,
   maxSingle:{ value:150, unit:'mg',
               note:'The total intramuscular dose should not exceed 150 mg. Both labels ' +
@@ -1933,19 +2045,49 @@ rec({
   contraindications:['As for the intravenous records'],
   warnings:[
     'Rhabdomyolysis and hyperkalaemic arrest in undiagnosed myopathy.',
-    'This record carries a dose range assembled from two labels that do not agree, and ' +
-      'should not be approved as written without choosing one.'
+    'The UK SmPC allows up to 5 mg/kg in an infant and this record stops at 4 mg/kg, ' +
+      'because the SmPC gives no age at which the higher figure starts to apply. If the ' +
+      'reviewer sets that boundary, the record can carry 5 mg/kg below it.'
   ],
-  regulatory:{ us:'approved-with-restriction', uk:'approved' },
+  regulatory:{ us:'see-the-us-record', uk:'approved' },
   evidence:SRC('suxamethonium.emc',
     'Suxamethonium may be given intramuscularly to infants at doses up to 4 to 5mg/kg and ' +
     'in older children up to 4 mg/kg. These doses produce muscular relaxation within ' +
     'about 3 minutes. A total dose of 150 mg should not be exceeded.'),
-  corroboration:SRC('suxamethonium.dailymed',
+  corroboration:null
+}),
+
+rec({
+  id:'suxamethonium.intubation.im.us', drug:'suxamethonium', group:'nmb',
+  drugLabel:'Suxamethonium',
+  indication:'Tracheal intubation where no suitable vein is accessible (US label)',
+  route:'IM',
+  eligibility:{ neonates:'covered',
+    note:'Infants, older pediatric patients or adults. The US label gives one range for ' +
+         'all of them and sets no pediatric age boundary, so none is asserted here.' },
+  dose:{ min:3, max:4, unit:'mg/kg', basis:'per-kg',
+         note:'Up to 3 to 4 mg/kg, exactly as printed, for every age the label covers.' },
+  cumulative:null,
+  maxSingle:{ value:150, unit:'mg',
+              note:'The total intramuscular dose should not exceed 150 mg.' },
+  rate:'The onset of effect is usually observed in about 2 to 3 minutes.',
+  infusion:null,
+  dilution:'50 mg/ml. A 3 mg/kg dose for a 10 kg child is 30 mg, which is 0.6 ml.',
+  neonatal:'Covered for infants.',
+  contraindications:['As for the intravenous records'],
+  warnings:[
+    'Rhabdomyolysis and hyperkalaemic arrest in undiagnosed myopathy.',
+    'The US label reserves pediatric use for emergency intubation or where immediate ' +
+      'securing of the airway is necessary, or for intramuscular use where no vein is ' +
+      'accessible. That is narrower than the UK indication.'
+  ],
+  regulatory:{ us:'approved-with-restriction', uk:'see-the-uk-record' },
+  evidence:SRC('suxamethonium.dailymed',
     'If a suitable vein is inaccessible, succinylcholine chloride injection may be ' +
     'administered intramuscularly at a dose of up to 3 mg/kg to 4 mg/kg to infants, older ' +
     'pediatric patients, or adults. The total dose administered by the intramuscular ' +
-    'route should not exceed 150 mg.')
+    'route should not exceed 150 mg.'),
+  corroboration:null
 })
 
 ];
@@ -2063,23 +2205,46 @@ var GAPS = [
   {
     drug:'atropine', group:'premedication',
     indication:'Premedication or bradycardia in a neonate below 3 kg',
-    whatIsMissing:'A presentation that can deliver the dose, not a dose.',
+    whatIsMissing:
+      'PARTLY ANSWERED 2026-12-26. A licensed UK source for the preterm neonate and the ' +
+      'under-3-kg infant has been found. What is still missing is a way to express it: ' +
+      'it is a stepped table of FIXED doses by weight, with gaps between the steps, and ' +
+      'the record schema holds per-kg and total doses only.',
     whatTheSourcesSay:
-      'The dose, 0.01 to 0.02 mg/kg, is licensed from birth. The SmPC excludes ' +
-      'neonates below 3 kg because the 0.5 mg/5 ml pre-filled syringe "is not ' +
-      'appropriate to deliver a dose of less than 0.5 ml".',
+      'The 0.5 mg/5 ml pre-filled syringe excludes neonates below 3 kg because it "is ' +
+      'not appropriate to deliver a dose of less than 0.5 ml" — a device limit, not a ' +
+      'clinical one. A DIFFERENT UK presentation, Atropine Sulfate Injection 600 mcg in ' +
+      '1 ml (ampoules), gives premedication doses by body weight, before induction: ' +
+      '"Premature infants: 65 micrograms; Children up to 3kg: 100 micrograms; Children ' +
+      '7-9kg: 200 micrograms; Children 12-16kg: 300 micrograms; Children 20-27kg: 400 ' +
+      'micrograms; Children 32kg: 500 micrograms; Children 41kg: 600 micrograms", with ' +
+      'an "Alternative dosage statement for children over 1 year: 10-20 micrograms/kg". ' +
+      'For cardiopulmonary resuscitation the same SmPC gives "Children: 20 micrograms/kg ' +
+      'IV once".',
     whyThisMatters:
-      'This is a device limit masquerading as a clinical one. A 2 kg neonate has a ' +
-      'licensed dose of 0.02 to 0.04 mg; what is missing is a way to measure it.',
+      'This is the first licensed dose in the whole catalogue that reaches the PREMATURE ' +
+      'neonate, who currently has exactly one reviewed record. It would also remove the ' +
+      'absurdity of telling the clinician of a 2 kg neonate that a licensed dose exists ' +
+      'but cannot be delivered, when another licensed presentation states the dose ' +
+      'outright. But the bands are DISCONTINUOUS: there is no figure for 3 to 7 kg, 9 to ' +
+      '12 kg, 16 to 20 kg, 27 to 32 kg or 32 to 41 kg. Interpolating across those holes ' +
+      'would be inventing doses, which is the thing this catalogue exists to prevent, so ' +
+      'nothing has been entered.',
     needed:
-      'The concentration and presentation of the atropine stocked for neonates in your ' +
-      'practice, and the dilution protocol if one is used. The application must not ' +
-      'invent a dilution, so until this is supplied a neonate below 3 kg will be told ' +
-      'the presentation cannot deliver the dose.',
+      'Two things. First, whether your practice stocks this 600 micrograms/ml ' +
+      'presentation for neonates, since the record is only useful if the ampoule is on ' +
+      'the shelf. Second, a decision on the gaps between the weight steps: whether a ' +
+      'patient who falls in one is shown the nearest lower band, shown nothing, or ' +
+      'shown the 10 to 20 micrograms/kg alternative above 1 year. The stepped-dose ' +
+      'structure itself is a schema change and is not being made without your ' +
+      'instruction.',
     sources:[
       { source:'UK SmPC: Atropine sulfate 0.5 mg/5 ml pre-filled syringe',
         url:'https://www.medicines.org.uk/emc/product/5000/smpc',
-        file:'docs/sources/atropine.emc.txt', retrieved:'2026-12-20' }
+        file:'docs/sources/atropine.emc.txt', retrieved:'2026-12-20' },
+      { source:'UK SmPC: Atropine Sulfate Injection 600mcg in 1 ml (ampoules)',
+        url:'https://www.medicines.org.uk/emc/product/3695/smpc',
+        file:'docs/sources/atropine-600.emc.txt', retrieved:'2026-12-26' }
     ]
   },
   {
@@ -2124,16 +2289,19 @@ var GAPS = [
   {
     drug:'dexmedetomidine', group:'hypnosis',
     indication:'Infusion concentration for pediatric procedural sedation',
-    whatIsMissing:'The final concentration to dilute the 100 micrograms/ml concentrate to.',
+    whatIsMissing:'CLOSED 2026-12-26. Nothing. This gap was opened in error.',
     whatTheSourcesSay:
-      'Both labels require dilution before use. Neither retrieved document states a ' +
-      'final concentration for the pediatric procedural sedation indication.',
+      'The US label states the required final concentration explicitly in Dosage and ' +
+      'Administration: dilute the 100 mcg/ml vial contents in 0.9% sodium chloride to ' +
+      'achieve the required concentration of 4 mcg/ml before administration, prepared as ' +
+      '2 ml of concentrate into 48 ml of sodium chloride to a total of 50 ml. The earlier ' +
+      'entry here rested on an excerpt of the label rather than the label, and was wrong.',
     whyThisMatters:
-      'The engine will not compute a volume or an infusion rate in ml/h without a ' +
-      'concentration, and will say so rather than assume one. That is deliberate.',
+      'The concentration is the difference between a computed volume and no volume at ' +
+      'all. It was available all along and the application was declining to use it.',
     needed:
-      'The standard dexmedetomidine dilution used in your practice, as a concentration ' +
-      'in micrograms/ml.',
+      'Nothing from you. Confirm only whether your practice dilutes to the 4 ' +
+      'micrograms/ml the label specifies or to a different local standard.',
     sources:[
       { source:'DailyMed: Dexmedetomidine Injection, Solution, Concentrate [Mylan Institutional LLC]',
         file:'docs/sources/dexmedetomidine.dailymed.txt', retrieved:'2026-12-20' }

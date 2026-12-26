@@ -160,7 +160,7 @@ const GROUPS = [
     const g = loadStore('localhost', 'http:');
     const PRv = g.PediatricResolve, PR = g.PediatricRecords;
     t('the resolver loads', !!PRv && PRv.ready(), { ready: PRv && PRv.ready() });
-    t('the catalogue holds 42 records', PR.RECORDS.length === 42, { n: PR.RECORDS.length });
+    t('the catalogue holds 44 records', PR.RECORDS.length === 44, { n: PR.RECORDS.length });
     const ids = PR.RECORDS.map(r => r.id);
     const routed = Object.keys(PRv.ROUTE);
     const unrouted = ids.filter(i => !PRv.ROUTE[i]);
@@ -204,19 +204,38 @@ const GROUPS = [
     g.__PED_PREVIEW = true;
     const PRv = g.PediatricResolve;
     const ask = (id, age, ph) => PRv.row(id, { age, weightKg: 12 }, ph, false);
-    const sux = ask('drug.suxamethonium', { value:12, unit:'mo' }, ['intubation']);
-    t('suxamethonium at exactly 12 months withholds', !!sux && sux.withheld === true,
-      { cov: sux && sux.coverage, val: sux && sux.val });
-    t('and names both records', !!sux && (sux.pedConflict || []).length === 2,
-      { conflict: sux && sux.pedConflict });
-    /* The infant record gives twice the older-child dose. Picking it by
-       file order is the specific failure this gate exists to prevent. */
-    t('neither 2 mg/kg nor 1 mg/kg is printed', !!sux && !sux.val && !sux.doseRule,
-      { val: sux && sux.val, rule: sux && sux.doseRule });
+    /* The 12-month overlap that this gate was written for NO LONGER EXISTS:
+       the 2026-12-26 correction replaced the invented 1-year boundary with the
+       US label's own 6-month and 2-year bands, so a 12-month-old now falls in
+       exactly one record. The assertions below are therefore stronger, not
+       weaker — they pin the corrected bands AND keep a real overlap under test
+       (midazolam at exactly 12 years, which both labels genuinely print in two
+       bands) so the conflict machinery itself is still exercised. */
+    const sux12 = ask('drug.suxamethonium', { value:12, unit:'mo' }, ['intubation']);
+    t('suxamethonium at 12 months answers from the 6-months-to-2-years record alone',
+      !!sux12 && !sux12.withheld && sux12.pedRecord === 'suxamethonium.intubation.iv.6mo-2y',
+      { rec: sux12 && sux12.pedRecord, rule: sux12 && sux12.doseRule });
+    t('...and it is the label band 1-2 mg/kg, not the 2 mg/kg infant dose',
+      !!sux12 && String(sux12.doseRule).indexOf('1') === 0,
+      { rule: sux12 && sux12.doseRule });
+    const sux5d = ask('drug.suxamethonium', { value:5, unit:'d' }, ['intubation']);
+    t('a 5-day-old still takes the 2 mg/kg neonatal record',
+      !!sux5d && sux5d.pedRecord === 'suxamethonium.intubation.iv.infant',
+      { rec: sux5d && sux5d.pedRecord, rule: sux5d && sux5d.doseRule });
     const sux2 = ask('drug.suxamethonium', { value:2, unit:'y' }, ['intubation']);
     t('at 2 years the older-child record answers alone',
       !!sux2 && !sux2.withheld && sux2.pedRecord === 'suxamethonium.intubation.iv.child',
       { rec: sux2 && sux2.pedRecord, rule: sux2 && sux2.doseRule });
+    /* A real, source-borne overlap: both labels print "6 to 12 years" and
+       "12 to 16 years", so twelve falls in both and the card must refuse. */
+    const mdz = PRv.row('drug.midazolam', { age:{ value:12, unit:'y' }, weightKg:40 },
+                        ['peri-induction'], false);
+    t('midazolam at exactly 12 years withholds on the overlap',
+      !!mdz && mdz.withheld === true, { cov: mdz && mdz.coverage });
+    t('...and names both records',
+      !!mdz && (mdz.pedConflict || []).length === 2, { conflict: mdz && mdz.pedConflict });
+    t('...and prints no figure', !!mdz && !mdz.val && !mdz.doseRule,
+      { val: mdz && mdz.val, rule: mdz && mdz.doseRule });
     const dex = ask('drug.dexmedetomidine', { value:2, unit:'y' }, ['peri-induction']);
     t('dexmedetomidine at exactly 2 years takes the 2-to-18 record',
       !!dex && dex.pedRecord === 'dexmedetomidine.procedural.2-18y',
@@ -301,7 +320,7 @@ const GROUPS = [
       return P ? { ready: P.ready(), mode: P.mode(),
                    records: (window.PediatricRecords || {}).RECORDS.length } : null;
     });
-    t('the page loads the record store', !!state && state.ready && state.records === 42, state);
+    t('the page loads the record store', !!state && state.ready && state.records === 44, state);
     t('the page is in production mode', !!state && state.mode === 'production', state);
     for (const grp of GROUPS) {
       await setPatient(pg, { age:grp.age, unit:grp.unit, weight:grp.weight,

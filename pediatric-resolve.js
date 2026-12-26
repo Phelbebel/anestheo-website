@@ -124,9 +124,16 @@
     'mivacurium.intubation.2-6mo':      { phases:['intubation'], primary:'dose' },
     'mivacurium.intubation.7mo-12y':    { phases:['intubation'], primary:'dose' },
     'mivacurium.maintenance':           { phases:['redose','maintenance','infusion'], primary:'dose' },
+    /* Three intravenous bands and two intramuscular records, after the
+       2026-12-26 correction: the invented 1-year boundary became the US
+       label's own 6-month and 2-year bands, and the single intramuscular
+       record — which carried a dose range existing in neither label — became
+       one record per jurisdiction. */
     'suxamethonium.intubation.iv.infant': { phases:['intubation'], primary:'dose' },
+    'suxamethonium.intubation.iv.6mo-2y': { phases:['intubation'], primary:'dose' },
     'suxamethonium.intubation.iv.child':  { phases:['intubation'], primary:'dose' },
-    'suxamethonium.intubation.im':        { phases:['intubation'], primary:'dose' },
+    'suxamethonium.intubation.im.uk':     { phases:['intubation'], primary:'dose' },
+    'suxamethonium.intubation.im.us':     { phases:['intubation'], primary:'dose' },
 
     /* ── anticholinergics ────────────────────────────────────────────── */
     'atropine.premed.iv':               { phases:['premedication','peri-induction','induction',LEGACY], primary:'dose' },

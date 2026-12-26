@@ -1,0 +1,161 @@
+#!/usr/bin/env node
+/* build-deploy-package.js
+ *
+ * Produces the tree that should be uploaded to public_html, and NOTHING else.
+ *
+ *     node tools/build-deploy-package.js            build into dist/
+ *     node tools/build-deploy-package.js --check    list what would be excluded
+ *     node tools/build-deploy-package.js --manifest print the included file list
+ *
+ * WHY THIS EXISTS. On 2026-12-26 the live site was probed path by path and it
+ * serves the repository tree in full. Every one of these returned 200 to an
+ * anonymous request:
+ *
+ *     /tools/live-tools-shell.test.js      a test suite
+ *     /tools/stamp-assets.js               a build script
+ *     /deploy/SMOKE_TEST.md                internal release notes
+ *     /deploy/htaccess-root-cutover        a server config file, as plain text
+ *     /WORKFLOW_REFERENCE.md               internal documentation
+ *     /docs/PERMISSIONS_AUDIT_2026_08.md   a permissions audit
+ *     /docs/CHECK_OUR_WORK_SPEC.md         an internal specification
+ *
+ * Nothing is being withheld from the public by accident of configuration;
+ * nothing is being withheld at all. The only paths that 404 are the ones that
+ * do not exist in the repository. After the pediatric branch merges, that set
+ * would include docs/pediatric-review.html — a worksheet that RENDERS 54 draft
+ * clinical records — and docs/pediatric-screenshots/, which shows draft doses
+ * on the workstation.
+ *
+ * docs/.htaccess covers /docs/ if and only if the host honours nested
+ * .htaccess. This script does not rely on that: it simply does not copy the
+ * files. A file that is not on the server cannot be served by a
+ * misconfiguration.
+ *
+ * WHAT IS EXCLUDED, AND WHY EACH ONE
+ *   docs/            clinical review worksheets, draft dosing records in
+ *                    readable form, permission audits, architecture notes
+ *   tools/           test suites and build scripts; several read and print
+ *                    the clinical catalogue
+ *   deploy/          release procedure, and htaccess-root-cutover, which
+ *                    discloses the server's rewrite and denial rules
+ *   .git/ .github/   version control and any CI configuration
+ *   node_modules/    never part of a static deploy
+ *   dist/            this script's own output
+ *   *.test.js        a test anywhere in the tree
+ *   dot-files        .gitignore, .env and anything else beginning with a dot,
+ *                    EXCEPT .htaccess, which has to be served to be read by
+ *                    the server
+ *   VERSION          kept: the smoke test reads it to confirm what is live
+ *
+ * deploy/videos-v1/ IS copied, to videos-v1/, because the live site serves
+ * /videos.html from it through an internal rewrite. Excluding it would take
+ * the videos page down. That is the one directory under deploy/ that is part
+ * of the application rather than part of the release procedure.
+ */
+'use strict';
+const fs = require('fs');
+const path = require('path');
+
+const ROOT = path.resolve(__dirname, '..');
+const OUT  = path.join(ROOT, 'dist');
+
+const EXCLUDE_DIRS = ['docs', 'tools', 'deploy', '.git', '.github', 'node_modules', 'dist', 'tests'];
+const KEEP_DOTFILES = ['.htaccess'];
+
+/* deploy/videos-v1 -> videos-v1 : served by the rewrite in the root .htaccess. */
+const REMAP = { 'deploy/videos-v1': 'videos-v1' };
+
+/* True when `rel` is a directory we must still walk INTO because something
+   under it is remapped — "deploy" itself is excluded, but deploy/videos-v1 is
+   part of the application. Without this the walk skipped the parent and never
+   reached the child. */
+function mustDescend(rel){
+  for (const k in REMAP) if (k === rel || k.indexOf(rel + '/') === 0) return true;
+  return false;
+}
+
+function excluded(rel){
+  const parts = rel.split('/');
+  const top = parts[0];
+  for (const k in REMAP) if (rel === k || rel.indexOf(k + '/') === 0) return false;
+  if (EXCLUDE_DIRS.indexOf(top) >= 0) return true;
+  const base = parts[parts.length - 1];
+  if (base.indexOf('.') === 0 && KEEP_DOTFILES.indexOf(base) < 0) return true;
+  if (/\.test\.js$/.test(base)) return true;
+  /* Markdown anywhere. The repository root carries ARCHITECTURE.md,
+     MIGRATION_PLAN.md, PHASE_0_VERIFICATION.md, PHASE_1_PLAN.md,
+     PROJECT_CONTEXT.md, ROOT_CUTOVER.md, TODO.md and WORKFLOW_REFERENCE.md,
+     every one of which is internal planning material and every one of which
+     is being served from anestheo.com today. No page on the site links to or
+     fetches a .md file, so excluding the extension outright costs nothing and
+     closes the whole class rather than the files that happen to exist now. */
+  if (/\.md$/i.test(base)) return true;
+  return false;
+}
+
+function walk(dir, rel, out){
+  for (const name of fs.readdirSync(dir)){
+    const abs = path.join(dir, name);
+    const r = rel ? rel + '/' + name : name;
+    const st = fs.lstatSync(abs);
+    if (st.isSymbolicLink()) continue;
+    if (st.isDirectory()){
+      if (excluded(r) && !mustDescend(r)) { out.skipped.push(r + '/'); continue; }
+      walk(abs, r, out);
+    } else if (st.isFile()){
+      if (excluded(r)) { out.skipped.push(r); continue; }
+      out.files.push(r);
+    }
+  }
+  return out;
+}
+
+function served(rel){
+  for (const k in REMAP) if (rel.indexOf(k + '/') === 0) return REMAP[k] + rel.slice(k.length);
+  return rel;
+}
+
+const mode = process.argv[2] || '--build';
+const res = walk(ROOT, '', { files: [], skipped: [] });
+res.files.sort(); res.skipped.sort();
+
+if (mode === '--check'){
+  console.log('EXCLUDED FROM THE DEPLOY PACKAGE (' + res.skipped.length + ' paths)\n');
+  res.skipped.forEach(p => console.log('  - ' + p));
+  console.log('\nINCLUDED: ' + res.files.length + ' files');
+  process.exit(0);
+}
+if (mode === '--manifest'){ res.files.forEach(f => console.log(served(f))); process.exit(0); }
+
+fs.rmSync(OUT, { recursive: true, force: true });
+let bytes = 0;
+for (const f of res.files){
+  const dst = path.join(OUT, served(f));
+  fs.mkdirSync(path.dirname(dst), { recursive: true });
+  fs.copyFileSync(path.join(ROOT, f), dst);
+  bytes += fs.statSync(dst).size;
+}
+console.log('dist/ built: ' + res.files.length + ' files, ' +
+            (bytes / 1048576).toFixed(2) + ' MB');
+console.log('excluded:    ' + res.skipped.length + ' paths (run --check to list them)');
+
+/* A package that still contains a clinical draft is a failed package, so the
+   script checks its own output rather than trusting the filter above. */
+const bad = [];
+(function scan(d, rel){
+  if (!fs.existsSync(d)) return;
+  for (const n of fs.readdirSync(d)){
+    const a = path.join(d, n), r = rel ? rel + '/' + n : n;
+    if (fs.statSync(a).isDirectory()) scan(a, r);
+    else if (/^docs\//.test(r) || /\.test\.js$/.test(r) ||
+             /pediatric-review\.html$/.test(r) || /^tools\//.test(r) ||
+             /pediatric-screenshots/.test(r)) bad.push(r);
+  }
+})(OUT, '');
+if (bad.length){
+  console.error('\nREFUSED: the package contains files that must not be deployed:');
+  bad.forEach(b => console.error('  ' + b));
+  process.exit(1);
+}
+console.log('verified:    no docs/, no tools/, no test file, no review worksheet, ' +
+            'no screenshots');

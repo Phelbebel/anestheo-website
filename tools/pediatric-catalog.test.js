@@ -631,6 +631,10 @@ section('8  The approval ledger');
                excerpt:'probe', retrieved:'2026-12-21' },
     status:R.STATUS.VERIFIED, approval:null
   };
+  /* Capture the real count rather than hard-coding one. The assertion below
+     checks that the probe is removed, which is what it is for; pinning a
+     literal made it fail whenever a record was legitimately added or split. */
+  var countBeforeProbe = R.RECORDS.length;
   R.RECORDS.push(probe);
   const fp = R.fingerprint(probe);
   const today = '2026-12-21';
@@ -699,7 +703,7 @@ section('8  The approval ledger');
   ok(probe.approval == null, 'a rejected record carries no approval');
 
   R.RECORDS.pop();
-  eq(R.RECORDS.length, 42, 'the probe record is removed again');
+  eq(R.RECORDS.length, countBeforeProbe, 'the probe record is removed again');
   eq(R.coverage().actionable, 0, 'the catalogue is still entirely unpublished');
 })();
 

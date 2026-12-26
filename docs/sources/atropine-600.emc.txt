@@ -1,0 +1,96 @@
+DRUG       : atropine-600
+SOURCE     : electronic Medicines Compendium (UK SmPC)
+LABEL      : Atropine Sulfate Injection 600mcg in 1 ml (ampoules)
+URL        : https://www.medicines.org.uk/emc/product/3695/smpc
+RETRIEVED  : 2026-12-26
+
+================================================================
+
+4.2 Posology and method of administration Pre-operative medication. 
+ Adults: 
+ By the intravenous route: 300 - 600 micrograms immediately before induction of anaesthesia. By the intramuscular or subcutaneous route: 300 - 600 micrograms, one hour before induction of anaesthesia.
+ 
+ Children: 
+ By the subcutaneous route 30 minutes before induction of anaesthesia .
+ 
+ Premature infants: 
+ 65 micrograms;
+ 
+ Children up to 3kg: 
+ 100 micrograms;
+ 
+ Children 7-9kg: 
+ 200 micrograms;
+ 
+ Children 12-16kg: 
+ 300 micrograms;
+ 
+ Children 20-27kg: 
+ 400 micrograms;
+ 
+ Children 32kg: 
+ 500 micrograms;
+ 
+ Children 41kg: 
+ 600 micrograms;
+ By the intramuscular route 30-60 minutes before induction of anaesthesia.
+
+ Alternative dosage statement for children over 1 year: 
+ 10-20 micrograms/kg 30-60 minutes before induction of anaesthesia..
+ As an antidote to cholinesterase inhibitors 
+ Adults:
+ 2mg, preferably IV.
+ Children:
+ 50 micrograms/kg IV or IM.
+ Repeat dose every 5-10 minutes until signs of atropinisation appear.
+ As an antidote to organophosphate pesticides and in mushroom poisoning 
+ Adults:
+ 2mg IV or IM.
+ Children:
+ 50 micrograms/kg IV or IM
+ Repeat dose every 10-30 minutes until muscarinic signs and symptoms subside.
+ Reversal of effects of non-depolarising muscle relaxants 
+ Adults:
+ 0.6 -1.2 mg given IV in conjunction with neostigmine methyl- sulfate.
+ In cardiopulmonary resuscitation 
+ Adults:
+ 3mg IV once
+ Children:
+ 20 micrograms/kg IV once
+ In arrhythmias 
+ Bradycardia, particularly if complicated by hypotension, 300 micrograms IV initially, increasing to 1mg if necessary.
+ Method of administration:
+ Atropine sulfate 600 micrograms in 1ml solution for injection is administered by intravenous, intramuscular or subcutaneous injection.
+ 
+ 4.3 Contraindications Hypersensitivity to Atropine Sulfate or to any of the excipients listed in section 6.1.
+ Known hypersensitivity to the drug, closed-angle glaucoma, prostatic enlargement, myasthenia gravis (unless given in conjunction with anticholinesterase), paralytic ileus or pyloric stenosis and severe ulcerative colitis.
+ 
+ 4.4 Special warnings and precautions for use Atropine sulfate should be used with caution in children, the elderly and those with Down's syndrome. It should be given with caution to patients with diarrhoea, urinary retention or fever, and when the ambient temperature is high. Care is required in patients with acute myocardial infarction as ischaemia, and infarction may be exacerbated in patients with hypertension.
+ Caution is also required when using the drug in patients with conditions characterised by tachycardia such as thyrotoxicosis, cardiac insufficiency or failure and during cardiac surgery. Paradoxical atrioventricular block or sinus arrest has been reported following administration of atropine in a few patients after heart transplantation. The use of atropine for therapeutic or diagnostic procedures in heart transplant patients should be undertaken with extreme caution, and ECG monitoring and equipment for immediate temporary pacing should be available.
+ Caution is required when atropine is administered systemically to patients with chronic obstructive pulmonary disease, as a reduction in bronchial secretions may lead to the formation of bronchial plugs.
+ Antimuscarinics such as atropine may delay gastric emptying, decrease gastric motility and relax the oesophageal sphincter. They should be used with caution in patients whose conditions may be aggravated by these effects e.g. reflux oesophagitis.
+ 
+ 4.5 Interaction with other medicinal products and other forms of interaction The effects of atropine may be enhanced by the concomitant administration of other drugs with antimuscarinic activity including phenothiazines, amantadine, tricyclic antidepressants, MAOI's, some antihistamines and disopyramide.
+ Reduced GI motility caused by atropine may affect the absorption of other drugs such as mexilitine and ketoconazole.
+ Atropine induced dry mouth may prevent dissolution of sublingual preparations such as the nitrates, reducing their effectiveness.
+ During anaesthesia, the heart rate responsiveness to IV atropine could be decreased (and not effectively overcome by a large dose of atropine) when the subject is receiving concomitant propofol; it could be due to propofol-induced suppression of the sympathetic nervous system.
+ 
+ 4.6 Fertility, pregnancy and lactation Atropine sulfate crosses the placenta. There is insufficient evidence to establish the safety of atropine in human pregnancy. It should therefore be used during pregnancy only if considered essential by the physician.
+ Atropine sulfate is excreted in breast milk, and infants of nursing mothers may exhibit some effects of the drug. Infants are usually very sensitive to the effects of anticholinergic drugs. Atropine should therefore only be used during breast feeding if considered essential by the physician.
+ 
+ 4.7 Effects on ability to drive and use machines Atropine sulfate may cause drowsiness or blurred vision and patients should be used advised accordingly.
+ 
+ 4.8 Undesirable effects The most commonly reported adverse events are due to the action of atropine on muscarinic and, at high doses, nicotinic receptors. These effects are dose-related and usually reversible when therapy is discontinued.
+ Immune system disorders: 
+ Anaphylaxis.
+ Nervous system/ Psychiatric disorders: 
+ Dizziness, confusional states, especially in the elderly. At higher doses hallucinations, restlessness, delirium.
+ Eye disorders: 
+ Dilatation of the pupils with loss of accommodation and photophobia, raised intraocular pressure.
+ Cardiac disorders: 
+ Transient bradycardia followed by tachycardia, palpitations, arrhythmias.
+ There have been reports of paradoxical atrioventricular block, especially after heart transplantation (see section 4.4).
+ Vascular disorders: 
+ Flushing.
+ Respiratory disorders: 
+ Reduced bronchial secretion may result in the formation of thick bronchial plugs which
