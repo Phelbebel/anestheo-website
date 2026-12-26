@@ -17,20 +17,32 @@ None of these doses is approved, and none of them renders on anestheo.com.
 
 | File | Patient | What it shows |
 |---|---|---|
-| `preview-01-preterm-neonate-28wk.png` | 14 days, 1.1 kg, born at 28 weeks | Almost every card withheld, each with its own reason. Rocuronium reads *preterm-excluded* — the licence says **term** neonates. Suxamethonium is the one drafted dose: 2 mg/kg. |
-| `preview-02-term-neonate-5d.png` | 5 days, 3.4 kg | Atropine 0.034–0.068 mg and suxamethonium 6.8 mg drafted; everything else states why not. Rocuronium asks for the gestational age the patient form does not collect. |
-| `preview-03-infant-8mo.png` | 8 months, 8.5 kg | Ten drafted doses. Fentanyl and remifentanil correctly refused — *below the reviewed age range*. |
-| `preview-04-toddler-2y.png` | 2 years, 12 kg | Eleven drafted doses. Dexmedetomidine takes the 2-to-under-18 record (2 mcg/kg), which is the boundary corrected on this branch. |
-| `preview-05-child-6y.png` | 6 years, 20 kg | The full cockpit filled. Fentanyl, glycopyrrolate, propofol and rocuronium stay teal — those are the existing reviewed records, untouched. |
-| `preview-06-schoolage-10y.png` | 10 years, 32 kg | As above at a larger weight; every number scales from the record's own figure. |
-| `preview-07-adolescent-15y.png` | 15 years, 55 kg | Absolute-dose records appear (midazolam 1–2.5 mg, fentanyl 50–200 mcg, lidocaine 10–40 mg): no per-kg rule, because the label gives none. Mivacurium and remifentanil read *above the reviewed age range*. |
-| `preview-08-adult-40y-unchanged.png` | 40 years, 80 kg | **No paediatric card at all.** The adult board is served entirely by the existing formulary. |
+| `preview-01-preterm-neonate-28wk.png` | 14 days, 1.1 kg, born at 28 weeks | One drafted dose: suxamethonium 2.2 mg. Thirteen cards empty, each with its own reason. Atropine reads *Below the reviewed weight* - a presentation limit, not a clinical one. |
+| `preview-02-term-neonate-5d.png` | 5 days, 3 kg | Two drafted doses: atropine 0.03-0.06 mg and suxamethonium 6 mg. Twelve empty. Morphine reads *Pediatric dose not established*, which is the licensed position in both jurisdictions. |
+| `preview-03-infant-6mo.png` | 6 months, 7 kg | Ten drafted doses. Suxamethonium shows 7-14 mg from the 6-months-to-2-years band added on 2026-12-26. Fentanyl, remifentanil and lidocaine refused as below the reviewed age. |
+| `preview-04-toddler-2y.png` | 2 years, 12 kg | Ten drafted. Dexmedetomidine takes the 2-to-under-18 record at 2 mcg/kg; suxamethonium crosses to the 1 mg/kg older-child band at exactly 2 years, which is the US label's own boundary. |
+| `preview-05-child-6y.png` | 6 years, 20 kg | Nine drafted, four teal. The teal cards - glycopyrrolate, fentanyl, propofol, rocuronium - are the pre-existing reviewed records and are untouched by this branch. |
+| `preview-06-child-10y.png` | 10 years, 35 kg | Eight drafted. **Etomidate is empty**: the UK record (from 6 months) and the US record (from 10 years) are both eligible at exactly 10 years and the engine refuses rather than pick one. |
+| `preview-07-adolescent-15y.png` | 15 years, 55 kg | Absolute-dose records appear (midazolam 1-2.5 mg, fentanyl 50-200 mcg, lidocaine 10-40 mg): no per-kg rule, because the label gives none. Remifentanil and mivacurium read *above the reviewed age range*. |
+| `preview-08-adult-40y-unchanged.png` | 40 years, 80 kg | **No draft card at all.** The adult board is served entirely by the existing formulary. |
 | `preview-09-phone-390-child-6y.png` | 6 years, 20 kg, 390 px | The same at phone width, banner and draft marks intact. |
-| `production-02-term-neonate-5d.png` | 5 days, 3.4 kg | The same patient **as production renders them**: no banner, no draft number, and each withheld card carrying its specific reason. |
-| `production-05-child-6y.png` | 6 years, 20 kg | Production. Only the four existing reviewed records carry numbers; everything else says why not. |
-| `production-08-adult-40y-unchanged.png` | 40 years, 80 kg | Production, adult. Identical to the behaviour before this branch. |
+| `production-02-term-neonate-5d.png` | 5 days, 3 kg | The same patient **as production renders them**: no banner, no draft number, each withheld card carrying its specific reason. |
+| `production-05-child-6y.png` | 6 years, 20 kg | Production. Only the pre-existing reviewed records carry numbers. |
+| `production-08-adult-40y-unchanged.png` | 40 years, 80 kg | Production, adult. Identical to the preview image, which is the point. |
 
-Compare `production-05-child-6y.png` against `preview-05-child-6y.png` to see
-exactly what approving the records would release, and compare either against
-`production-08-adult-40y-unchanged.png` to see that the adult board is
-untouched.
+## How these were captured
+
+Viewport screenshots, not element screenshots. The preview banner is
+`position: fixed`, so an element capture composites it over whatever happens to
+be under it and makes it look as though it overlaps the navigation. It does
+not: measured in the live page the banner occupies 0-31 px and the navbar
+begins below it, with `--ped-bar-h` set to 31 px. An earlier set of images in
+this directory had that artefact and was replaced.
+
+The PNGs are quantised to a 256-colour palette. These are flat dark-UI
+screenshots whose palette is small to begin with, so the text stays sharp; the
+set went from 20 MB to 2.5 MB, which is why it can live in the repository at
+all. The previous set was deleted for size.
+
+Re-create them with the capture script against a local server on port 8890.
+`docs/` is excluded from the deployment package, so none of this ships.
