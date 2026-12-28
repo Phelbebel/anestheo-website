@@ -1,0 +1,18 @@
+DRUG       : morphine-infusion
+SOURCE     : Royal Children's Hospital Melbourne, Children's Pain Management Service
+LABEL      : Opioid Infusion
+URL        : https://www.rch.org.au/anaes/pain_management/Opioid_Infusion/
+PUBLISHED  : Updated July 2026
+RETRIEVED  : 2026-12-28
+NOTE       : Morphine section only.
+
+================================================================
+
+This guideline may NOT be suitable for use in other institutions.
+Morphine
+The morphine infusion is prescribed and prepared according to the table below. The infusion can be prepared with either sodium chloride 0.9% or glucose 5% as the diluent.
+ Weight band Infusion preparation Concentration 
+ 0 - 9.99 kg 4 mg in 50 mL 0.08 mg/mL 
+ 10 - 39.99 kg 10 mg in 50 mL 0.2 mg/mL 
+ 40 kg + (or fluid restricted) 50 mg in 50 mL 1 mg/mL 
+ Dose range is 0-40 microgram/kg/hr . Usual starting dose is 10 microgram/kg/hr . Recommended initial bolus: 50 microgram/kg of infusion. Recommended bolus for pain or painful procedures: 10-20 microgram/kg of infusion at intervals of no less than 10 minutes.

@@ -128,11 +128,19 @@ var LABELS = {
     url:"https://www.medicines.org.uk/emc/product/948/smpc", retrieved:"2026-12-20" },
   "morphine-30.emc": { label:"Morphine Sulfate 30mg in 1ml Solution for Injection",
     url:"https://www.medicines.org.uk/emc/product/3573/smpc", retrieved:"2026-12-26" },
+  "morphine-bolus.rch": { label:"Intermittent IV Morphine Bolus",
+    url:"https://www.rch.org.au/anaes/pain_management/Intermittent_IV_Morphine_Bolus/", retrieved:"2026-12-28", published:"Updated July 2025" },
+  "morphine-infusion.rch": { label:"Opioid Infusion",
+    url:"https://www.rch.org.au/anaes/pain_management/Opioid_Infusion/", retrieved:"2026-12-28", published:"Updated July 2026" },
   "morphine.dailymed": { label:"MORPHINE SULFATE INJECTION, SOLUTION [HOSPIRA, INC.]",
     url:"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be420e8b-bcb0-49b5-bb4d-1df8b9959809", retrieved:"2026-12-20",
     setid:"be420e8b-bcb0-49b5-bb4d-1df8b9959809", published:"Oct 16, 2026" },
   "morphine.emc": { label:"Morphine sulfate 10 mg/ml solution for injection",
     url:"https://www.medicines.org.uk/emc/product/13178/smpc", retrieved:"2026-12-20" },
+  "morphine.espa": { label:"Vittinghoff M et al. Postoperative pain management in children: Guidance from the pain committee of the European Society for Paediatric Anaesthesiology (ESPA Pain Management Ladder Initiative). Paediatr Anaesth 2018;28:493-506",
+    url:"https://eprints.gla.ac.uk/160668/1/160668.pdf", retrieved:"2026-12-28", published:"2018" },
+  "morphine.medsafe": { label:"Morphine Sulfate (Biomed) 1 mg/mL Solution for injection",
+    url:"https://www.medsafe.govt.nz/profs/Datasheet/m/Morphinesulphateinjbiomed.pdf", retrieved:"2026-12-28", published:"18 June 2026" },
   "propofol.dailymed": { label:"PROPOFOL INJECTION, EMULSION [BAXTER HEALTHCARE CORPORATION]",
     url:"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=76ae0147-53ad-4192-a400-c5d1760123d0", retrieved:"2026-12-20",
     setid:"76ae0147-53ad-4192-a400-c5d1760123d0", published:"Nov 06, 2026" },
@@ -155,8 +163,20 @@ var LABELS = {
     url:"https://www.medicines.org.uk/emc/product/5189/smpc", retrieved:"2026-12-20" }
 };
 
+/* What kind of document each key suffix is. A hospital guideline and a society
+   consensus are NOT licences, and the source line says so. */
+var KINDS = {
+  dailymed:{ prefix:'DailyMed (FDA Structured Product Label): ', jurisdiction:'US' },
+  emc:     { prefix:'UK Summary of Product Characteristics: ', jurisdiction:'UK' },
+  medsafe: { prefix:'New Zealand Data Sheet (Medsafe): ', jurisdiction:'NZ' },
+  rch:     { prefix:'Hospital guideline, Royal Children\u2019s Hospital Melbourne: ',
+             jurisdiction:'AU hospital guideline' },
+  espa:    { prefix:'Society consensus guidance, not a licence: ',
+             jurisdiction:'European society consensus' }
+};
+
 /* SRC(key, excerpt) -> an evidence block, or a thrown error.
-   `key` is "<drug>.<dailymed|emc>". There is no way to cite a source that is
+   `key` is "<drug>.<kind>", kind being a key of KINDS. There is no way to cite a source that is
    not in LABELS, and therefore no way to cite a document that was not
    retrieved and written to disk. */
 function SRC(key, excerpt, quote){
@@ -166,14 +186,12 @@ function SRC(key, excerpt, quote){
   var dot = key.lastIndexOf('.');
   var drug = key.slice(0, dot), which = key.slice(dot + 1);
   return {
-    source:(which === 'dailymed'
-              ? 'DailyMed (FDA Structured Product Label): '
-              : 'UK Summary of Product Characteristics: ') + L.label,
+    source:KINDS[which].prefix + L.label,
     url:L.url,
     file:'docs/sources/' + drug + '.' + which + '.txt',
     setid:L.setid || null,
     published:L.published || null,
-    jurisdiction:(which === 'dailymed' ? 'US' : 'UK'),
+    jurisdiction:KINDS[which].jurisdiction,
     excerpt:excerpt,
     /* 'prose' (the default) means the excerpt is a verbatim quotation, with
        every elision marked by an ellipsis. 'table' means the source holds the
@@ -2178,6 +2196,172 @@ rec({
     '6 -12 years (after risk/benefit assessment) 5 - 10 mg by subcutaneous or ' +
     'intramuscular routes only'),
   corroboration:null
+}),
+
+/* ADDED 2026-12-28. INTRAVENOUS MORPHINE.
+
+   Three New Zealand data sheets (Biomed, Medsurge, Juno), approved by Medsafe,
+   state the same pediatric intravenous dose. The Biomed sheet is cited; its
+   text was revised on 18 June 2026. The two hospital-guideline records come
+   from the Royal Children's Hospital Melbourne and are practice documents, not
+   licences. FOUR RECORDS BECAUSE THEY ANSWER FOUR QUESTIONS: titration during
+   anaesthesia, a recovery bolus for an infant, a recovery bolus for a child,
+   and an infusion. None is a neonatal dose.
+
+   THE 1-YEAR FLOOR ON TWO OF THESE IS THIS CATALOGUE'S NARROWING, NOT THE
+   LABEL'S. The data sheet says "children" with no lower bound, warns about
+   neonates, and excludes premature infants. The reviewer decides whether to
+   keep the floor. */
+rec({
+  id:'morphine.intraop.iv.from-1y', drug:'morphine', group:'analgesia',
+  drugLabel:'Morphine',
+  indication:'Intraoperative and immediate perioperative analgesia, titrated intravenously',
+  route:'IV',
+  eligibility:{ neonates:'excluded', minAge:y(1),
+    note:'NARROWED BY THIS CATALOGUE TO 1 YEAR AND ABOVE. The data sheet gives the dose ' +
+         'for "children" without a lower age, says morphine is not usually given ' +
+         'pre-operatively under 1 year, asks for extreme care in neonates and excludes ' +
+         'premature infants. The floor is a reviewer decision.' },
+  dose:{ min:0.05, max:0.1, unit:'mg/kg', basis:'per-kg',
+         note:'The TOTAL to titrate to, given in increments, not a single push. The ESPA ' +
+              'guidance gives a lower starting figure, 25 to 100 micrograms/kg depending ' +
+              'on age, titrated to effect.' },
+  cumulative:null,
+  maxSingle:null,
+  rate:'Incrementally over 5 to 15 minutes, in a closely monitored environment.',
+  infusion:null,
+  dilution:'The cited product is 1 mg/ml. Other strengths exist; read the ampoule.',
+  neonatal:'Not covered. The data sheet asks for extreme care in neonates and says ' +
+           'morphine should not be given to premature infants. It states no neonatal figure.',
+  contraindications:[
+    'Hypersensitivity to morphine or other opioids',
+    'Asthma or other obstructive airways disorder',
+    'Severe or acute respiratory disorder, respiratory depression or failure',
+    'Severe liver disease or incipient hepatic encephalopathy',
+    'Head injury, brain tumour or raised intracranial pressure',
+    'Premature infants'
+  ],
+  warnings:[
+    'No maximum single dose is stated by the source. At 60 kg the range computes to 3 to 6 mg.',
+    'The data sheet says repeat intravenous dosing is unsubstantiated as a method of ' +
+      'analgesia in children. Hospital guidance does repeat small boluses. The two disagree.',
+    'An opioid antagonist, oxygen and control of respiration must be available.',
+    'Onset is slow against fentanyl, and other opioids given at induction add to it.'
+  ],
+  regulatory:{ nz:'approved-in-children', uk:'not-licensed-iv-in-children',
+               us:'not-established-under-18-years' },
+  evidence:SRC('morphine.medsafe',
+    'Children: When a rapid onset of action is desirable, in a closely monitored ' +
+    'environment, morphine may be titrated intravenously with caution, in a dose of 0.05 ' +
+    'to 0.1 mg/kg, incrementally over 5 to 15 minutes. Repeat intravenous dosing is ' +
+    'unsubstantiated as a method of analgesia in children.'),
+  corroboration:SRC('morphine.espa',
+    '25-100 \u00b5g kg-1 depending on age, titrated to effect')
+}),
+
+rec({
+  id:'morphine.recovery.iv.3-12mo', drug:'morphine', group:'analgesia',
+  drugLabel:'Morphine',
+  indication:'Postoperative intravenous bolus for moderate to severe pain, infant under 12 months',
+  route:'IV',
+  eligibility:{ neonates:'excluded', minAge:mo(3), maxAge:moUnder(12),
+    note:'The guideline gives one dose under 12 months and says it may not be suitable ' +
+         'under 3 months, or for premature or ex-premature infants, so the record starts ' +
+         'at 3 months.' },
+  dose:{ min:0.01, max:0.02, unit:'mg/kg', basis:'per-kg',
+         note:'10 to 20 micrograms/kg. One bolus. Reassess pain, sedation and breathing before another.' },
+  cumulative:null,
+  maxSingle:null,
+  rate:'Single boluses with a saline flush between them; observe every 5 minutes.',
+  infusion:null,
+  dilution:'The guideline page states no bolus concentration.',
+  neonatal:'Not covered. The guideline refers infants under 3 months to the neonatal unit.',
+  contraindications:['Respiratory depression or oversedation'],
+  warnings:[
+    'Not for ex-premature infants without specialist advice. The application does not ' +
+      'collect gestational age at birth, so it cannot check this.',
+    'A hospital guideline, not a licence. It states it may not be suitable elsewhere.',
+    'Use smaller or fewer boluses with benzodiazepines or other sedatives.',
+    'Pulse oximetry and a prescribed naloxone dose are part of the guideline.'
+  ],
+  regulatory:{ nz:'approved-in-children-no-infant-figure', uk:'not-licensed-iv-in-children',
+               us:'not-established-under-18-years' },
+  evidence:SRC('morphine-bolus.rch',
+    'Child under 12 months Recommended bolus size is 0.01 (10 microgram / kg) to 0.02 ' +
+    'mg / kg (20 microgram / kg)'),
+  corroboration:null
+}),
+
+rec({
+  id:'morphine.recovery.iv.from-12mo', drug:'morphine', group:'analgesia',
+  drugLabel:'Morphine',
+  indication:'Postoperative intravenous bolus for moderate to severe pain, child from 12 months',
+  route:'IV',
+  eligibility:{ neonates:'excluded', minAge:mo(12),
+    note:'The guideline says "over 12 months, and under 50kg". Above 50 kg it gives a ' +
+         'fixed 2 mg, which is what 40 micrograms/kg reaches at 50 kg.' },
+  dose:{ value:0.04, unit:'mg/kg', basis:'per-kg',
+         note:'40 micrograms/kg. One bolus. Reassess pain, sedation and breathing before another.' },
+  cumulative:null,
+  maxSingle:{ value:2, unit:'mg', note:'Stated by the guideline as the maximum dose.' },
+  rate:'Single boluses with a saline flush between them; observe every 5 minutes.',
+  infusion:null,
+  dilution:'The guideline page states no bolus concentration.',
+  neonatal:'Not covered.',
+  contraindications:['Respiratory depression or oversedation'],
+  warnings:[
+    'A hospital guideline, not a licence. It states it may not be suitable elsewhere.',
+    'Within the ESPA recovery range of 25 to 100 micrograms/kg, which that guidance ' +
+      'titrates to effect and says depends on age without saying how.',
+    'Use smaller or fewer boluses with benzodiazepines or other sedatives.',
+    'Pulse oximetry and a prescribed naloxone dose are part of the guideline.'
+  ],
+  regulatory:{ nz:'approved-in-children', uk:'not-licensed-iv-in-children',
+               us:'not-established-under-18-years' },
+  evidence:SRC('morphine-bolus.rch',
+    'Child over 12 months, and under 50kg Recommended bolus size is 0.04 mg / kg (40 ' +
+    'microgram / kg) Child weighs over 50kg Recommended bolus size is 2 mg (maximum dose)'),
+  corroboration:SRC('morphine.espa',
+    '25-100 \u00b5g kg-1 depending on age, titrated to effect')
+}),
+
+rec({
+  id:'morphine.infusion.iv.from-1y', drug:'morphine', group:'analgesia',
+  drugLabel:'Morphine',
+  indication:'Continuous intravenous infusion for acute postoperative pain',
+  route:'IV infusion',
+  eligibility:{ neonates:'excluded', minAge:y(1),
+    note:'NARROWED BY THIS CATALOGUE TO 1 YEAR AND ABOVE, as for the titrated dose. The ' +
+         'data sheet says "children" and gives no infant rate.' },
+  dose:null,
+  cumulative:null,
+  maxSingle:null,
+  infusion:{ min:0.01, max:0.05, unit:'mg/kg/h',
+    note:'0.01 to 0.05 mg/kg/h, to a maximum of 4 mg/h. The Royal Children\u2019s ' +
+         'Hospital Melbourne range is lower, 0 to 40 micrograms/kg/h, with a usual ' +
+         'starting dose of 10 micrograms/kg/h.' },
+  rate:'By controlled infusion pump, after analgesia has been established.',
+  dilution:'The hospital guideline uses 0.08 mg/ml below 10 kg, 0.2 mg/ml from 10 to ' +
+           '39.99 kg and 1 mg/ml from 40 kg. The data sheet states none.',
+  neonatal:'Not covered. Neonatal clearance is much lower and no rate is stated.',
+  contraindications:[
+    'Hypersensitivity to morphine or other opioids',
+    'Severe or acute respiratory disorder, respiratory depression or failure',
+    'Head injury, brain tumour or raised intracranial pressure',
+    'Premature infants'
+  ],
+  warnings:[
+    'MAXIMUM 4 MG/H, stated by the data sheet. At the top rate it is reached at 80 kg.',
+    'The two sources have different ceilings: 50 micrograms/kg/h and 40 micrograms/kg/h.',
+    'Continuous sedation, respiratory and oximetry monitoring, with naloxone available.'
+  ],
+  regulatory:{ nz:'approved-in-children', uk:'not-licensed-iv-in-children',
+               us:'not-established-under-18-years' },
+  evidence:SRC('morphine.medsafe',
+    'In children, an infusion dose of 0.01 to 0.05 mg/kg/hour morphine to a maximum ' +
+    'intravenous dose of 4 mg/hour is recommended.'),
+  corroboration:SRC('morphine-infusion.rch',
+    'Dose range is 0-40 microgram/kg/hr . Usual starting dose is 10 microgram/kg/hr')
 })
 
 ];
@@ -2195,53 +2379,30 @@ rec({
 var GAPS = [
   {
     drug:'morphine', group:'analgesia',
-    indication:'Intravenous analgesia during or after anaesthesia, in a child',
+    indication:'Intravenous morphine in a neonate, a premature infant or an infant under 3 months',
     whatIsMissing:
-      'NARROWED 2026-12-26. Not "any pediatric dose" - that was too broad and the ' +
-      'search behind it was too narrow. Every UK morphine injection SmPC on the eMC ' +
-      'was then read, and one of them (30 mg in 1 ml, emc 3573) licenses 5 to 10 mg ' +
-      'subcutaneously or intramuscularly for a child of 6 to 12 years. That record ' +
-      'now exists. What is STILL missing is the dose an anaesthetist actually needs: ' +
-      'a weight-based INTRAVENOUS dose at any pediatric age, and any dose at all ' +
-      'below 6 years.',
+      'NARROWED 2026-12-28. Intravenous records now exist from 3 months (recovery bolus) ' +
+      'and from 1 year (intraoperative titration and infusion). Still missing: any dose ' +
+      'below 3 months, and an intraoperative dose or infusion between 3 and 12 months.',
     whatTheSourcesSay:
-      'The eight UK morphine injection SmPCs do not agree with each other. 10 mg/ml ' +
-      '(13178), 15 mg/ml (13179) and 30 mg/ml (13186) all say "Paediatric population: ' +
-      'Use in children is not recommended." The 1 mg/ml and 2 mg/ml presentations ' +
-      '(1992, 1988, 5008) say "Not recommended for children under 12 years." But ' +
-      '30 mg in 1 ml (3573) says "Not recommended for children under 6 years. For ' +
-      'children 6 -12 years (after risk/benefit assessment) 5 - 10 mg by subcutaneous ' +
-      'or intramuscular routes only." Three different pediatric positions for the ' +
-      'same drug, which is a fact about the labels and not a judgement about the ' +
-      'drug. On the US side six injection labels were read - Hospira, Civica, ' +
-      'Fresenius Kabi, Hikma, International Medication Systems and Duramorph - and ' +
-      'none states a pediatric dose; safety and effectiveness below 18 years are not ' +
-      'established.',
+      'The New Zealand data sheet asks for extreme care in neonates, says morphine should ' +
+      'not be given to premature infants and gives no neonatal figure. The Melbourne ' +
+      'bolus guideline may not be suitable under 3 months. ESPA prints 25 to 100 ' +
+      'micrograms/kg "depending on age" and does not say how it depends on age.',
     whyThisMatters:
-      'Morphine is in routine pediatric anaesthetic use worldwide and the absence of a ' +
-      'labelled dose is a regulatory fact, not a clinical one. This is the clearest ' +
-      'case in the set where label evidence alone cannot support a record.',
+      'Neonates clear morphine much more slowly than older infants, so a range written ' +
+      'for children cannot be extended downwards.',
     needed:
-      'A pediatric INTRAVENOUS morphine dose for intraoperative and immediate ' +
-      'postoperative analgesia, weight-based, by age band including neonates, with a ' +
-      'maximum single dose and a statement on cumulative dosing. The licensed 6-to-12 ' +
-      'year record now in the catalogue does not serve that purpose: it is absolute ' +
-      'rather than per-kg, and subcutaneous or intramuscular only. BNF for Children is ' +
-      'the obvious UK source and refused this session (bnfc.nice.org.uk returns 403; ' +
-      'so do apagbi.org.uk, resus.org.uk and cpr.heart.org - site-level refusals, not ' +
-      'network policy). An institutional pediatric monograph or a published pediatric ' +
-      'morphine pharmacokinetic study would serve equally. Please supply the source ' +
-      'you want used; no dose will be entered without one.',
+      'A neonatal and young-infant intravenous dose with its age bands, dosing interval ' +
+      'and monitoring requirement: your unit\u2019s protocol, a neonatal formulary ' +
+      'monograph, or the BNF for Children entry, which refuses this session.',
     sources:[
-      { source:'UK SmPC: Morphine sulfate 10 mg/ml solution for injection',
-        url:'https://www.medicines.org.uk/emc/product/13178/smpc',
-        file:'docs/sources/morphine.emc.txt', retrieved:'2026-12-20' },
-      { source:'DailyMed: Morphine Sulfate Injection, Solution [Hospira, Inc.]',
-        file:'docs/sources/morphine.dailymed.txt', retrieved:'2026-12-20' },
-      { source:'UK SmPC: Morphine Sulfate 30mg in 1ml Solution for Injection ' +
-               '(the one presentation that DOES state a pediatric dose)',
-        url:'https://www.medicines.org.uk/emc/product/3573/smpc',
-        file:'docs/sources/morphine-30.emc.txt', retrieved:'2026-12-26' }
+      { source:'New Zealand Data Sheet: Morphine Sulfate (Biomed) 1 mg/mL',
+        url:'https://www.medsafe.govt.nz/profs/Datasheet/m/Morphinesulphateinjbiomed.pdf',
+        file:'docs/sources/morphine.medsafe.txt', retrieved:'2026-12-28' },
+      { source:'Royal Children\u2019s Hospital Melbourne: Intermittent IV Morphine Bolus',
+        url:'https://www.rch.org.au/anaes/pain_management/Intermittent_IV_Morphine_Bolus/',
+        file:'docs/sources/morphine-bolus.rch.txt', retrieved:'2026-12-28' }
     ]
   },
   {
@@ -2381,16 +2542,12 @@ var GAPS = [
   {
     drug:'suxamethonium', group:'nmb',
     indication:'The boundary between the infant dose and the older-child dose',
-    whatIsMissing:'The age or weight at which 2 mg/kg becomes 1 mg/kg.',
+    whatIsMissing:'CLOSED 2026-12-26. The US label states the bands: 6 months and 2 years.',
     whatTheSourcesSay:
-      'The UK SmPC says "neonates and infants" and "older children". The US label says ' +
-      '"infants and other small pediatric patients" and "older pediatric patients and ' +
-      'adolescents". Neither gives a number.',
-    whyThisMatters:
-      'The two doses differ by a factor of two and the application must pick one for ' +
-      'any given patient. The records above use 1 year provisionally and say so.',
-    needed:
-      'A decision on the boundary, by age or by weight, or a source that states one.',
+      'US label section 2.3 gives 2 to 3 mg/kg up to 6 months and 1 to 2 mg/kg up to 2 ' +
+      'years as equivalent to the adult dose. The UK SmPC gives no ages.',
+    whyThisMatters:'The records now use the label\u2019s bands and no invented boundary.',
+    needed:'Only your decision on each suxamethonium record.',
     sources:[
       { source:'UK SmPC: Suxamethonium Chloride 50mg/ml Solution for Injection',
         url:'https://www.medicines.org.uk/emc/product/5189/smpc',

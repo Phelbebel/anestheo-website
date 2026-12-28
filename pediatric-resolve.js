@@ -111,6 +111,15 @@
        intravenous induction question the cockpit's induction row asks. */
     'morphine.severe-pain.6-12y.uk':    { phases:['peri-induction','premedication'], primary:'dose' },
 
+    /* The intravenous records, added 2026-12-28. Only the intraoperative
+       titration answers the induction board. The recovery boluses are routed
+       to 'recovery', so the drug reference shows them and the board does not
+       print a ward bolus as an intraoperative dose. */
+    'morphine.intraop.iv.from-1y':      { phases:['induction','peri-induction'], primary:'dose' },
+    'morphine.recovery.iv.3-12mo':      { phases:['recovery'], primary:'dose' },
+    'morphine.recovery.iv.from-12mo':   { phases:['recovery'], primary:'dose' },
+    'morphine.infusion.iv.from-1y':     { phases:['recovery','infusion'], primary:'infusion' },
+
     /* ── alpha-2 ─────────────────────────────────────────────────────── */
     'dexmedetomidine.procedural.1mo-2y': { phases:['peri-induction','sedation'], primary:'dose' },
     'dexmedetomidine.procedural.2-18y':  { phases:['peri-induction','sedation'], primary:'dose' },
@@ -280,6 +289,9 @@
     if (q.min != null && q.max != null) return q.min + '\u2013' + q.max;
     if (q.value != null) return String(q.value);
     if (q.start != null) return String(q.start);
+    /* "Up to 4 mg/kg" has a ceiling and no floor. It used to print nothing,
+       so an approved record of that shape would have shown a blank dose. */
+    if (q.max != null) return 'up to ' + q.max;
     return '';
   }
 
@@ -304,6 +316,8 @@
     }
     if (q.value != null)
       return { val: fmt(clamp(q.value * wt)), unit: u, capped: capped };
+    if (q.max != null)
+      return { val: 'up to ' + fmt(clamp(q.max * wt)), unit: u, capped: capped };
     return { val:'', unit:'', capped:false };
   }
 
@@ -707,6 +721,11 @@
         });
       }
       if (legacyHasDose && !PR().isActionable(lead)) return null;
+      /* AN INTRAMUSCULAR RECORD NEVER REPLACES AN EXISTING DOSE ON THIS BOARD.
+         Without this, publishing the IM midazolam premedication record turned
+         a 17-year-old's intravenous 1.2-2.4 mg into an intramuscular 6-9 mg
+         in the same place on the same card. */
+      if (legacyHasDose && routeFamily(lead).indexOf('IV') !== 0) return null;
       return rowForRecord(lead, patient.weightKg,
                           primaryForContexts(lead, contexts), CC().byId(drugId));
     }

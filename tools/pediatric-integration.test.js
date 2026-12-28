@@ -160,13 +160,30 @@ const GROUPS = [
     const g = loadStore('localhost', 'http:');
     const PRv = g.PediatricResolve, PR = g.PediatricRecords;
     t('the resolver loads', !!PRv && PRv.ready(), { ready: PRv && PRv.ready() });
-    t('the catalogue holds 45 records', PR.RECORDS.length === 45, { n: PR.RECORDS.length });
+    t('the catalogue holds 49 records', PR.RECORDS.length === 49, { n: PR.RECORDS.length });
+    /* EVERY RECORD MUST PRINT ITS OWN FIGURE. "Up to 4 mg/kg" has a maximum
+       and no minimum, and used to render as nothing at all. */
+    const blank = PR.RECORDS.filter(r => !PRv.quantityRule(
+      (PRv.ROUTE[r.id] || {}).primary === 'infusion' ? (r.infusion || r.dose) : (r.dose || r.infusion)));
+    t('no record renders as a blank dose', blank.length === 0, { blank: blank.map(r => r.id) });
+    t('a maximum-only dose computes its ceiling',
+      PRv.quantityAmount({ max:4, unit:'mg/kg' }, 20, { value:150, unit:'mg' }).val === 'up to 80' &&
+      PRv.quantityAmount({ max:4, unit:'mg/kg' }, 50, { value:150, unit:'mg' }).val === 'up to 150');
     const ids = PR.RECORDS.map(r => r.id);
     const routed = Object.keys(PRv.ROUTE);
     const unrouted = ids.filter(i => !PRv.ROUTE[i]);
     const orphan = routed.filter(i => ids.indexOf(i) < 0);
     t('every record is routed to a phase', unrouted.length === 0, { unrouted });
     t('every route names a real record', orphan.length === 0, { orphan });
+    {
+      const im = PR.RECORDS.find(r => r.id === 'midazolam.premed.im');
+      const was = im.status; im.status = PR.STATUS.PUBLISHED;
+      const seventeen = { age:{ value:17, unit:'years' }, weightKg:60 };
+      const ctx = ['induction','peri-induction','(unphased)'];
+      t('a published IM record does not displace an existing IV dose at 17 years',
+        PRv.row('drug.midazolam', seventeen, ctx, true) === null);
+      im.status = was;
+    }
     t('no record is actionable yet', PR.RECORDS.filter(PR.isActionable).length === 0,
       { actionable: PR.RECORDS.filter(PR.isActionable).map(r => r.id) });
     /* The drug-id mapping is the whole bridge; if it breaks, every card
@@ -320,7 +337,7 @@ const GROUPS = [
       return P ? { ready: P.ready(), mode: P.mode(),
                    records: (window.PediatricRecords || {}).RECORDS.length } : null;
     });
-    t('the page loads the record store', !!state && state.ready && state.records === 45, state);
+    t('the page loads the record store', !!state && state.ready && state.records === 49, state);
     t('the page is in production mode', !!state && state.mode === 'production', state);
     for (const grp of GROUPS) {
       await setPatient(pg, { age:grp.age, unit:grp.unit, weight:grp.weight,
@@ -396,33 +413,25 @@ const GROUPS = [
     });
 
     /* ── J · a documented gap arrives as its own reason ─────────────── */
-    /* REWRITTEN 2026-12-26, and STRICTER than before, not looser. These two
-       assertions said morphine has no dose at ANY pediatric age. That was
-       true of the two labels then held and false of the eight UK morphine
-       SmPCs: emc 3573 licenses 5-10 mg subcutaneously or intramuscularly for
-       a child of 6 to 12 years. The record now exists, so the old assertions
-       asserted a falsehood and had to go. What replaces them pins the exact
-       shape of the licence rather than a blanket absence - the band, the
-       absence outside it, and the fact that an absolute dose does not scale
-       with weight. */
-    const morphine = cardFor(seen.child, 'Morphine');
-    t('morphine at 6 years takes the licensed 6-to-12 record',
-      !!morphine && /5\s*[\u2013-]\s*10\s*mg/.test(morphine.cov + ' ' + morphine.amount),
-      { cov: morphine && morphine.cov, amount: morphine && morphine.amount });
-    t('...and it is marked DRAFT, because nothing is approved',
-      !!morphine && !!morphine.draft, { draft: morphine && morphine.draft });
-    t('morphine prints NOTHING outside 6 to 12 years',
-      ['neonate','infant','toddler','adolescent'].every(k => {
+    /* UPDATED 2026-12-28 when intravenous morphine records were added. The
+       board asks an intravenous question, so from 1 year it takes the IV
+       titration (0.05-0.1 mg/kg) and never the SC/IM 5-10 mg record, whose
+       figure is five times larger at 20 kg. */
+    [['toddler', '0.6\u20131.2'], ['child', '1\u20132'], ['schoolage', '1.6\u20133.2'],
+     ['adolescent', '2.8\u20135.5']].forEach(([g, want]) => {
+      const m = cardFor(seen[g], 'Morphine');
+      t('morphine \u00b7 ' + g + ' = ' + want + ' mg from the IV titration record, draft',
+        !!m && !!m.draft && m.record === 'morphine.intraop.iv.from-1y' &&
+        m.amount.replace(/[a-zA-Z\u00b7\s]/g, '') === want,
+        { record: m && m.record, amount: m && m.amount });
+    });
+    t('morphine prints nothing on the board under 1 year',
+      ['neonate','infant'].every(k => {
         const m = cardFor(seen[k], 'Morphine'); return m && !m.amount.trim(); }), {});
-    t('...and the neonate is told the gap, not a generic line',
+    t('...and the neonate is given a specific reason',
       (() => { const m = cardFor(seen.neonate, 'Morphine');
-               return !!m && /not established|not recommended|reviewed age|source excludes/i.test(m.cov); })(),
+               return !!m && /source excludes|reviewed age/i.test(m.cov); })(),
       { cov: (cardFor(seen.neonate, 'Morphine') || {}).cov });
-    t('...and the 10-year-old gets the SAME absolute figure as the 6-year-old',
-      (() => { const a = cardFor(seen.child, 'Morphine'), b = cardFor(seen.schoolage, 'Morphine');
-               return !!a && !!b && a.amount.trim() === b.amount.trim(); })(),
-      { six: (cardFor(seen.child,'Morphine')||{}).amount,
-        ten: (cardFor(seen.schoolage,'Morphine')||{}).amount });
     const lido = cardFor(seen.child, 'Lidocaine IV');
     t('lidocaine IV is refused below 12 years with the band reason',
       !!lido && /reviewed age range/i.test(lido.cov), { cov: lido && lido.cov });

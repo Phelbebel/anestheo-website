@@ -26,7 +26,7 @@ const DIR  = path.join(ROOT, 'docs', 'sources');
 function headers(){
   const out = {};
   for (const f of fs.readdirSync(DIR).filter(x => x.endsWith('.txt'))){
-    const m = /^(.*)\.(dailymed|emc)\.txt$/.exec(f);
+    const m = /^(.*)\.(dailymed|emc|medsafe|rch|espa)\.txt$/.exec(f);
     if (!m) continue;
     const head = fs.readFileSync(path.join(DIR, f), 'utf8').split('\n====')[0];
     const get  = k => {

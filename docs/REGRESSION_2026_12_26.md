@@ -1,4 +1,9 @@
-# Full regression sweep, 2026-12-26 (final)
+# Full regression sweep, 2026-12-26
+
+> **SUPERSEDED by REGRESSION_2026_12_28.md. Two statements below are wrong.**
+> "No failure is newly introduced by this branch" is false: main's tests carry
+> a hard-coded repository path, so their source checks read THIS branch.
+> "Six suites still cannot run" for want of an RPC harness is also false.
 
 Every suite in `tools/*.test.js`, run twice: on this branch, and on a worktree
 of `origin/main` at 09ba96b pointed at the SAME fixture via NB_MOCK, so the

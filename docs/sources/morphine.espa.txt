@@ -1,0 +1,17 @@
+DRUG       : morphine
+SOURCE     : European Society for Paediatric Anaesthesiology Pain Committee (peer-reviewed expert consensus)
+LABEL      : Vittinghoff M et al. Postoperative pain management in children: Guidance from the pain committee of the European Society for Paediatric Anaesthesiology (ESPA Pain Management Ladder Initiative). Paediatr Anaesth 2018;28:493-506
+URL        : https://eprints.gla.ac.uk/160668/1/160668.pdf
+PUBLISHED  : 2018
+RETRIEVED  : 2026-12-28
+NOTE       : Table 8, morphine rows only. The PDF text layer encodes the micro sign and superscript minus as "lg kg 1"; restored here. DOI 10.1111/pan.13373, PMID 29635764.
+
+================================================================
+
+Intraoperative opioids depending on age and procedure
+ Fentanyl Fentanyl Fentanyl 1-2 µg kg-1
+ Morphine Morphine Morphine 25-100 µg kg-1 depending on age, titrated to effect
+ Piritramide Piritramide 0.1-0.15 mg kg-1
+ Intravenous analgesics for breakthrough pain in PACU depending on age and procedure
+ Fentanyl Fentanyl Fentanyl 0.5-1.0 µg kg-1, titrated to effect
+ Morphine Morphine Morphine 25-100 µg kg-1 depending on age, titrated to effect

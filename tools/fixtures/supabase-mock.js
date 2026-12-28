@@ -16,27 +16,18 @@
    It reports NO SESSION. A suite that needs a signed-in administrator uses
    supabase-admin-mock.js next to this file.
 
-   WHAT THIS FIXTURE DOES NOT DO, STATED SO NOBODY HAS TO FIND OUT. The file
-   recovered on 2026-12-26 is a REDUCED stand-in. It initialises the client
-   and returns empty results, which is all 25 of the 30 suites need. Five
-   suites drive a richer harness that the original fixture evidently had and
-   this one does not:
+   WHAT THIS FIXTURE DOES NOT DO. It initialises the client, honours
+   __TEST_PROFILE and __LC_UID, and returns empty results. Three suites need
+   more than that and stop part way through:
 
-     care-request-verification, doctor-lifecycle, doctor-onboarding-split,
-     new-patient-modal, pending-role-gate
+     care-request-verification, doctor-onboarding-split, questions-portal
 
-   They expect a call log and a named RPC dispatcher - window.__LC_CALLS,
-   __LC_DB, __LC_MODE, __LC_UID, __LC_PENDING_DOCTOR, record('rpc'),
-   record('upsert'), and literal source anchors such as
-   "if(fn === 'submit_doctor_onboarding'){" which they rewrite by string
-   replacement to simulate older database versions.
-
-   That contract is NOT reconstructed here. It could only be guessed at from
-   what the suites assert, and a guessed harness produces failures that look
-   like product defects and are not - which is worse than a suite that
-   plainly does not run. If the original fixture resurfaces, drop it in and
-   those five come back. Until then they are listed as blocked, with the
-   reason, in docs/REGRESSION_2026_12_26.md.
+   The first two expect a database double and an RPC dispatcher
+   (window.__dbState, record('rpc'), and source anchors they rewrite by string
+   replacement). That contract is not reconstructed: it could only be guessed
+   from what the suites assert, and a guessed harness produces failures that
+   look like product defects and are not. Status and reasons are in
+   docs/REGRESSION_2026_12_28.md.
 
    Override with NB_MOCK=/path/to/other.js where a suite reads that variable.
    ──────────────────────────────────────────────────────────────────────── */
@@ -53,7 +44,13 @@
        · a profile means a session, so auth.getSession/getUser answer from it.
        · with no __TEST_PROFILE the fixture behaves as before: signed out. */
   function profile(){
-    try { return g.__TEST_PROFILE || null; } catch(e){ return null; }
+    /* Several suites give the profile without an id and pass the uuid
+       separately as __LC_UID. Without it the application sees an owner with
+       no uuid and, correctly, refuses to create anything. */
+    try {
+      var p = g.__TEST_PROFILE || null;
+      return (p && !p.id && g.__LC_UID) ? Object.assign({}, p, { id: g.__LC_UID }) : p;
+    } catch(e){ return null; }
   }
   function user(){
     var p = profile();
