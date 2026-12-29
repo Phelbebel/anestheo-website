@@ -12,6 +12,8 @@ that sweep their source checks read the branch and "failed on main too".
 
 **18 assertions pass on main and fail on this branch.** None was edited.
 
+**Resolved 2026-12-29.** See DOSE_MAXIMUM_AUDIT.md, section 4.
+
 | Cause | Count | Where |
 |---|---|---|
 | Asset version stamps changed `ask.html`, `styles.css` and similar; no other content of those pages changed | 14 | doctor-card-actions 6, founder-page 5, public-ask-experience 2, public-patient-value 1 |

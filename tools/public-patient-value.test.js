@@ -31,6 +31,7 @@ const REPO = '/home/user/anestheo-website';
 const BASE = process.env.NB_BASE || 'http://127.0.0.1:8890';
 const MOCK = fs.readFileSync(process.env.NB_MOCK || require('path').join(__dirname, 'fixtures', 'supabase-mock.js'), 'utf8');
 const MAIN = process.env.NB_MAIN || 'origin/main';
+const unstamped = s => s.replace(/\?v=[A-Za-z0-9._-]+/g, '');   /* release stamps move on every page at every release */
 
 let pass = 0, fail = 0;
 const fmt = d => d === undefined ? '' : (typeof d === 'string' ? d : JSON.stringify(d)).slice(0, 120);
@@ -236,7 +237,8 @@ const VISIBLE_TILES = `(() => [...document.querySelectorAll('#ph-guest .ph-tile'
   /* Not a global sweep: the hero eyebrow's own decoration is a pulsing dot in
      styles.css and must be untouched by this branch. */
   t('styles.css was not swept for dashes',
-    !execSync('git -C ' + REPO + ' diff --name-only ' + MAIN, { encoding:'utf8' }).includes('styles.css'));
+    unstamped(fs.readFileSync(REPO + '/styles.css','utf8')) ===
+        unstamped(execSync('git -C ' + REPO + ' show ' + MAIN + ':styles.css', { encoding:'utf8', maxBuffer:1<<26 })));
   t('the hero eyebrow dot still exists',
     /\.hero-eyebrow span\s*\{/.test(fs.readFileSync(REPO + '/styles.css','utf8')));
 

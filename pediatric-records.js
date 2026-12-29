@@ -166,6 +166,11 @@ function validateRecord(rec){
       out.push('infusion.start is below infusion.min');
     if (inf.start != null && inf.max != null && inf.start > inf.max)
       out.push('infusion.start is above infusion.max');
+    /* An hourly ceiling is applied by the resolver, so it has to be one the
+       resolver can apply: a positive mass per hour on a per-kg-hour rate. */
+    if (inf.maxRate != null &&
+        (!(inf.maxRate.value > 0) || inf.unit !== inf.maxRate.unit.replace('/h', '/kg/h')))
+      out.push('infusion.maxRate must be a positive rate in the infusion mass unit per hour');
   }
 
   /* A supplemental or cumulative figure in the wrong unit is the kind of

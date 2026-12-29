@@ -874,7 +874,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | morphine.infusion.iv.from-1y |
-| **Fingerprint** | a5386473 |
+| **Fingerprint** | 3c2461ff |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1044,7 +1044,7 @@ material that would close it.
 | **Administration route** | IV |
 | **Eligible age range** | from 10 years |
 | **Weight-based dose range** | 0.2 to 0.6 mg/kg |
-| **Maximum single dose** | no maximum single dose is given by the source |
+| **Maximum single dose** | 60 mg (value derived by arithmetic on the label) |
 | **Administration rate** | Injected over 30 to 60 seconds. |
 | **Continuous infusion range** | the source gives no infusion rate |
 | **Supplemental dose** | not stated by the record |
@@ -1062,7 +1062,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | etomidate.induction.us |
-| **Fingerprint** | 3f2e4973 |
+| **Fingerprint** | 5929930b |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 

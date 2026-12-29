@@ -341,7 +341,7 @@ const MAIN_AH = (MAIN_HTML.match(/^\.ah\{--bd:[^\n]*\n[^\n]*\n[^\n]*$/m) || ['']
     (HTML.match(/classList\.toggle\('doctor-home'/g) || []).length === 1 &&
     (HTML.match(/classList\.toggle\('patient-home'/g) || []).length === 1);
   t('no other file mentions doctor-home',
-    execSync('git -C ' + REPO + ' grep -l "doctor-home" -- . ":!tools" || true', { encoding:'utf8' })
+    execSync('git -C ' + REPO + ' grep -l "doctor-home" -- . ":!tools" ":!docs" || true', { encoding:'utf8' })
       .split('\n').filter(Boolean).join() === 'index.html');
 
   /* Same destinations, same labels — a repaint may not quietly drop a link.

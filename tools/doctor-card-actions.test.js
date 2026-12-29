@@ -34,6 +34,7 @@ const REPO = '/home/user/anestheo-website';
 const BASE = process.env.NB_BASE || 'http://127.0.0.1:8890';
 const MOCK = fs.readFileSync(process.env.NB_MOCK || require('path').join(__dirname, 'fixtures', 'supabase-mock.js'), 'utf8');
 const MAIN = process.env.NB_MAIN || 'origin/main';
+const unstamped = s => s.replace(/\?v=[A-Za-z0-9._-]+/g, '');   /* release stamps move on every page at every release */
 
 let pass = 0, fail = 0;
 const fmt = d => d === undefined ? '' : (typeof d === 'string' ? d : JSON.stringify(d)).slice(0, 150);
@@ -559,7 +560,8 @@ const RAW_PG = 'permission denied for function patient_lifecycle_eligibility';
   t('the v4_4 repair itself is unedited', !modifiedSql.includes(MIG), MIG);
   for (const f of ['auth.js','navbar.js','supabase.js','clinical-open.js','ask.html','questions.html',
                    'role-select.html','doctor-pending.html','patients.html','anesthesia-types.html'])
-    t('untouched: ' + f, !changed.includes(f));
+    t('untouched: ' + f, unstamped(fs.readFileSync(REPO + '/' + f, 'utf8')) ===
+      unstamped(execSync('git -C ' + REPO + ' show ' + MAIN + ':' + f, { encoding:'utf8', maxBuffer:1<<26 })), f);
   t('the pending-doctor gate is unchanged in the lifecycle module',
     !/is_pending_doctor|requireRole|requireAuth/.test(LCC));
   t('the migration does not mention a verification or role table',

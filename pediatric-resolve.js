@@ -295,12 +295,35 @@
     return '';
   }
 
+  /* THE RATE THIS PATIENT MAY REACH. A record can state a per-kilogram range
+     and an hourly maximum; above the weight where they meet, the hourly figure
+     wins, so the printed range is narrowed. Rounded DOWN, never past it. */
+  function rateWithin(inf, wt){
+    if (!inf || !inf.maxRate || !(wt > 0)) return inf;
+    var top = Math.floor(inf.maxRate.value / wt * 10000 + 1e-6) / 10000;
+    if (inf.max == null || inf.max <= top) return inf;
+    var out = {}; for (var k in inf) out[k] = inf[k];
+    out.max = top;
+    if (out.min != null && out.min > top) out.min = top;
+    if (out.start != null && out.start > top) out.start = top;
+    out.limited = true;
+    return out;
+  }
+
   /* The amount for this patient, or '' when there is not one to compute. */
   function quantityAmount(q, wt, cap){
     if (!q || wt == null || !(wt > 0)) return { val:'', unit:'', capped:false };
     if (isRate(q.unit) || !perKg(q.unit)) return { val:'', unit:'', capped:false };
     var u = baseUnit(q.unit), capped = false;
-    var lim = (cap && cap.unit === u && cap.value != null) ? Number(cap.value) : null;
+    /* A ceiling in another mass unit is converted. It used to be skipped
+       without a word, which is a maximum that exists only on paper. */
+    var lim = null;
+    if (cap && cap.value != null){
+      var MCG = { mcg:1, mg:1000, g:1000000 };
+      if (cap.unit === u) lim = Number(cap.value);
+      else if (MCG[cap.unit] && MCG[u]) lim = Number(cap.value) * MCG[cap.unit] / MCG[u];
+      else return { val:'', unit:'', capped:false };
+    }
     var clamp = function (v){
       if (lim != null && v > lim){ capped = true; return lim; }
       return v;
@@ -330,9 +353,9 @@
     var d = drug || (CC() ? CC().byId(ccId(rec.drug)) : null);
     var route = ROUTE[rec.id] || { phases:[], primary:'dose' };
     var which = primaryOverride || route.primary;
-    var q = (which === 'infusion') ? (rec.infusion || rec.dose)
-                                   : (rec.dose || rec.infusion);
-    var other = (q === rec.dose) ? rec.infusion : rec.dose;
+    var inf = rateWithin(rec.infusion, wt);
+    var q = (which === 'infusion') ? (inf || rec.dose) : (rec.dose || inf);
+    var other = (q === rec.dose) ? inf : rec.dose;
 
     var rule = quantityRule(q);
     var unit = q ? q.unit : '';
@@ -358,9 +381,11 @@
     if (rec.cumulative && rec.cumulative.max != null)
       bits.push('cumulative ' + rec.cumulative.max + ' ' + rec.cumulative.unit);
     if (other && quantityRule(other))
-      bits.push((other === rec.infusion ? 'then ' : 'bolus ') +
+      bits.push((other === inf ? 'then ' : 'bolus ') +
                 quantityRule(other) + ' ' + other.unit);
-    if (amt.capped) bits.push('at the stated maximum');
+    if (inf && inf.maxRate)
+      bits.push('maximum ' + inf.maxRate.value + ' ' + inf.maxRate.unit);
+    if (amt.capped || (inf && inf.limited)) bits.push('at the stated maximum');
 
     var draft = !PR().isActionable(rec);
 
@@ -816,6 +841,7 @@
     evaluate: evaluate, mayShow: mayShow,
     rowForRecord: rowForRecord, withheldRow: withheldRow,
     row: row, rows: rows, missingFor: missingFor,
-    quantityAmount: quantityAmount, quantityRule: quantityRule
+    quantityAmount: quantityAmount, quantityRule: quantityRule,
+    rateWithin: rateWithin
   };
 })(typeof window !== 'undefined' ? window : this);

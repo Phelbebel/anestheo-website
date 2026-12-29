@@ -235,7 +235,9 @@ function fingerprint(w) {
 
   console.log('\n── G · NO PREVIOUS PATIENT SURVIVES A CHANGE ───────────────');
   const seq = [
-    { label: 'A 25 kg child', f: { age: 8, unit: 'y', weight: 25, height: 128, sex: 'M', asa: 'II' }, w: 25 },
+    /* 26, not 25: ten times 25 is 250, and the lipid card now prints a fixed
+       250 mL for any adult over 70 kg, which is not a surviving value. */
+    { label: 'A 26 kg child', f: { age: 8, unit: 'y', weight: 26, height: 128, sex: 'M', asa: 'II' }, w: 26 },
     { label: 'B 83 kg adult', f: { age: 54, unit: 'y', weight: 83, height: 178, sex: 'M', asa: 'III' }, w: 83 },
     { label: 'C 3.4 kg neonate', f: { age: 3, unit: 'd', weight: 3.4, height: 50, sex: 'F', asa: 'II' }, w: 3.4 },
     { label: 'D 500 kg INVALID', f: { weight: 500 }, w: null },

@@ -1266,7 +1266,11 @@ rec({
          'inadequate data and such use is not recommended.' },
   dose:{ min:0.2, max:0.6, unit:'mg/kg', basis:'per-kg',
          note:'Usual dose 0.3 mg/kg. Must be individualised.' },
-  cumulative:null, maxSingle:null,
+  cumulative:null,
+  maxSingle:{ value:60, unit:'mg', derived:['value'],
+              note:'The US label states no maximum. This is the UK SmPC limit of 3 ampoules, ' +
+                   '30 ml of 2 mg/ml, stated for adults, applied so the two etomidate records ' +
+                   'and the adult one stop at the same amount.' },
   rate:'Injected over 30 to 60 seconds.',
   infusion:null,
   dilution:'2 mg/ml.',
@@ -2336,7 +2340,7 @@ rec({
   dose:null,
   cumulative:null,
   maxSingle:null,
-  infusion:{ min:0.01, max:0.05, unit:'mg/kg/h',
+  infusion:{ min:0.01, max:0.05, unit:'mg/kg/h', maxRate:{ value:4, unit:'mg/h' },
     note:'0.01 to 0.05 mg/kg/h, to a maximum of 4 mg/h. The Royal Children\u2019s ' +
          'Hospital Melbourne range is lower, 0 to 40 micrograms/kg/h, with a usual ' +
          'starting dose of 10 micrograms/kg/h.' },

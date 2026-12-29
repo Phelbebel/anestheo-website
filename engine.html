@@ -19,13 +19,13 @@
      WHEN A DEPLOY CHANGES ANY LOCALLY CACHED LIVE TOOLS DEPENDENCY, ADVANCE
      THIS TOKEN — one value, the same on every local asset below. Third-party
      CDN URLs are not ours to version and are left alone. -->
-<script src="/supabase.js?v=2026.12.21-02"></script>
-<script src="/auth.js?v=2026.12.21-02"></script>
-<script src="/navbar.js?v=2026.12.21-02"></script>
+<script src="/supabase.js?v=2026.12.29-01"></script>
+<script src="/auth.js?v=2026.12.29-01"></script>
+<script src="/navbar.js?v=2026.12.29-01"></script>
 <!-- Loaded BEFORE clinical-index.js. The classifier, the input validator and
      the infusion arithmetic hold no dose and no drug, so nothing downstream
      can be made to depend on a clinical record that has not been reviewed. -->
-<script src="/pediatric-engine.js?v=2026.12.21-02"></script>
+<script src="/pediatric-engine.js?v=2026.12.29-01"></script>
 <!-- ── THE PEDIATRIC RECORD STORE ────────────────────────────────────────
      THE RECORDS WERE BUILT AND NEVER CONNECTED. For two phases this page
      loaded pediatric-engine.js alone, which holds no dose for any drug at
@@ -44,23 +44,23 @@
      NOTHING HERE PUBLISHES ANYTHING. The ledger currently holds no
      decisions, so no record is actionable and production shows the coverage
      state exactly as before. What changes today is WHY a card is empty. -->
-<script src="/pediatric-records.js?v=2026.12.21-02"></script>
-<script src="/pediatric-catalog.js?v=2026.12.21-02"></script>
-<script src="/pediatric-tci.js?v=2026.12.21-02"></script>
-<script src="/pediatric-approvals.js?v=2026.12.21-02"></script>
-<script src="/clinical-index.js?v=2026.12.21-02"></script>
-<script src="/pediatric-resolve.js?v=2026.12.21-02"></script>
-<script src="/clinical-search.js?v=2026.12.21-02"></script>
-<script src="/procedures.js?v=2026.12.21-02"></script>
-<script src="/growth-reference.js?v=2026.12.21-02"></script>
-<script src="/new-patient.js?v=2026.12.21-02"></script>
-<script src="/induction-catalog.js?v=2026.12.21-02"></script>
-<script src="/induction.js?v=2026.12.21-02"></script>
-<script src="/evidence-api.js?v=2026.12.21-02"></script>
-<script src="/evidence-drawer.js?v=2026.12.21-02"></script>
-<link rel="stylesheet" href="/styles.css?v=2026.12.21-02">
-<link rel="stylesheet" href="/new-patient.css?v=2026.12.21-02">
-<link rel="stylesheet" href="/live-tools.css?v=2026.12.21-02">
+<script src="/pediatric-records.js?v=2026.12.29-01"></script>
+<script src="/pediatric-catalog.js?v=2026.12.29-01"></script>
+<script src="/pediatric-tci.js?v=2026.12.29-01"></script>
+<script src="/pediatric-approvals.js?v=2026.12.29-01"></script>
+<script src="/clinical-index.js?v=2026.12.29-01"></script>
+<script src="/pediatric-resolve.js?v=2026.12.29-01"></script>
+<script src="/clinical-search.js?v=2026.12.29-01"></script>
+<script src="/procedures.js?v=2026.12.29-01"></script>
+<script src="/growth-reference.js?v=2026.12.29-01"></script>
+<script src="/new-patient.js?v=2026.12.29-01"></script>
+<script src="/induction-catalog.js?v=2026.12.29-01"></script>
+<script src="/induction.js?v=2026.12.29-01"></script>
+<script src="/evidence-api.js?v=2026.12.29-01"></script>
+<script src="/evidence-drawer.js?v=2026.12.29-01"></script>
+<link rel="stylesheet" href="/styles.css?v=2026.12.29-01">
+<link rel="stylesheet" href="/new-patient.css?v=2026.12.29-01">
+<link rel="stylesheet" href="/live-tools.css?v=2026.12.29-01">
 <style>
 *,*::before,*::after{box-sizing:border-box;}
 /* clip, NOT hidden. overflow-x:hidden computes overflow-y to auto, which makes
@@ -4602,13 +4602,22 @@ function compute(){
   var neuraxialHelpers='';
 
   // LOCAL ANESTHETIC LIMITS (max single dose) — weight source: TBW (lean in obese)
+  /* The volume is the ENFORCED maximum divided by the concentration, taken
+     from the same record the row above it prints. It used to multiply its own
+     copy of 4.5, 2 and 3 mg/kg by any weight, so 150 kg offered 67.5 mL of
+     lidocaine 1% where the label stops at 30. */
+  var laVol = function(id, mgPerMl){
+    var d = ClinicalContent.byId('drug.' + id);
+    var mg = d ? ClinicalContent.doseAmount(d.doses[0], wt) : null;
+    return mg == null ? '\u2014' : Math.floor(mg / mgPerMl * 10 + 1e-9) / 10;
+  };
   var laRows =
     drugGroups([{ id:'local', label:'Maximum single dose' }], wt) +
     grp('Volume at maximum dose',
-      metric('Lidocaine 1% (10 mg/mL)',r1((wt*4.5)/10),'mL')+
-      metric('Lidocaine 2% (20 mg/mL)',r1((wt*4.5)/20),'mL')+
-      metric('Bupivacaine 0.5% (5 mg/mL)',r1((wt*2)/5),'mL')+
-      metric('Ropivacaine 0.75% (7.5 mg/mL)',r1((wt*3)/7.5),'mL')) +
+      metric('Lidocaine 1% (10 mg/mL)',laVol('lidocaine',10),'mL')+
+      metric('Lidocaine 2% (20 mg/mL)',laVol('lidocaine',20),'mL')+
+      metric('Bupivacaine 0.5% (5 mg/mL)',laVol('bupivacaine',5),'mL')+
+      metric('Ropivacaine 0.75% (7.5 mg/mL)',laVol('ropivacaine',7.5),'mL')) +
     alert_('Calculated on total body weight. Use lean weight in obesity, reduce in the elderly, in hepatic or cardiac impairment and in pregnancy. Exceeding these doses risks LAST.', true) +
     '<div data-evidence-slot="la"></div>';
 
@@ -4685,7 +4694,7 @@ function compute(){
     rxList([
       rx({ name:'Activate MTP', val:'1 : 1 : 1', ind:'RBC : FFP : platelets' }),
       rx({ name:'Tranexamic acid', val:'1', unit:'g', ind:'Over 10 min, then 1 g over 8 h' }),
-      rx({ name:'Calcium', val:r0(wt*10), unit:'mg', ind:'CaCl₂ when ionised Ca²⁺ &lt; 1.1 (or 1 g)' }),
+      rx({ name:'Calcium', val:r0(ClinicalContent.capDose(wt*10,1000)), unit:'mg', ind:'CaCl₂ when ionised Ca²⁺ &lt; 1.1, maximum 1 g' }),
       rx({ name:'Fibrinogen', val:'&gt;1.5–2', unit:'g/L', ind:'Target &middot; cryoprecipitate or concentrate' }),
       rx({ name:'Platelets', val:'&gt;50', unit:'×10³', ind:'Target &middot; &gt;100 if CNS or diffuse bleeding' })
     ], true) +
@@ -4716,21 +4725,27 @@ function compute(){
      foot('Full reference: <a href="/obstetric.html">obstetric anaesthesia</a>.')) : '';
 
   // Pediatric quick reference (conditional)
+  /* SINGLE-DOSE CEILINGS, Resuscitation Council UK, paediatric emergency
+     algorithms, January 2026: adrenaline 1 mg; atropine 0.5 mg to 11 years and
+     0.6 mg from 12; defibrillation 360 J. Applied to the number, not printed
+     beside it. */
+  var pedCap = ClinicalContent.capDose;
+  var atrMax = age < 12 ? 500 : 600;
   var pedHtml = isPeds ?
     (kpis([ kpi('ETT', r1(wbAir?neoETT(wt):(age/4)+4), 'mm'),
             kpi('Depth', _pw.ettDepth, 'cm'),
             kpi('LMA', lmaForWeight(wt)),
-            kpi('Defib', r0(wt*4), 'J') ]) +
+            kpi('Defib', r0(pedCap(wt*4,360)), 'J') ]) +
      grp('Airway',
       metric('ETT uncuffed',r1(wbAir?neoETT(wt):(age/4)+4),'mm ID')+
       metric('ETT cuffed',r1(wbAir?neoETT(wt)-0.5:(age/4)+3.5),'mm ID')+
       metric('Depth at lips',_pw.ettDepth,'cm')+
       metric('Laryngoscope',wbAir?(wt<3?'Miller 0':'Miller 1'):(age<1?'Miller 0–1':(age<4?'Mac / Miller 1':(age<8?'Mac 2':'Mac 2–3'))),'')) +
      grp('Emergency drugs',
-      m2('Adrenaline','10 mcg/kg',r0(wt*10),'mcg')+
-      m2('Atropine','20 mcg/kg, minimum 100 mcg',r0(wt*20),'mcg')+
+      m2('Adrenaline','10 mcg/kg, maximum 1 mg',r0(pedCap(wt*10,1000)),'mcg')+
+      m2('Atropine','20 mcg/kg, minimum 100 mcg, maximum '+atrMax+' mcg',r0(pedCap(wt*20,atrMax)),'mcg')+
       m2('Suxamethonium','2 mg/kg',r0(wt*2),'mg')+
-      m2('Defibrillation','4 J/kg',r0(wt*4),'J')) +
+      m2('Defibrillation','4 J/kg, maximum 360 J',r0(pedCap(wt*4,360)),'J')) +
      grp('Fluids',
       m2('Bolus','10–20 mL/kg',r0(wt*10)+'–'+r0(wt*20),'mL')+
       m2('Maintenance','Glucose-containing in neonates and infants',r0(h421),'mL/hr')) +
@@ -6265,11 +6280,14 @@ function dz(perKg, unit, cap){ var w=crisisWeight(); if(!w) return '—'; var v=
 /* A range is one withheld value, not two. */
 function dzR(lo, hi, unit){ var w=crisisWeight(); if(!w) return '—';
   return dz(lo,unit)+'–'+dz(hi,unit); }
+/* LIPID: ASRA LAST checklist 2020 v1.1. Over 70 kg the bolus is about 100 mL
+   and the infusion about 250 mL over 15 to 20 minutes; weight-based dosing is
+   for patients under 70 kg. The bolus time is the checklist's as well. */
 var CRISIS = [
   ['last','LAST','Lipid rescue protocol', function(w){ return {
     steps:['Stop injection. Call for help + LAST cart.','Manage airway, 100% O₂; avoid hyperventilation.','Seizures: benzodiazepines (avoid large propofol if unstable).',
       'Lipid emulsion 20% — bolus then infusion (priority).','If cardiac arrest: ACLS, reduce adrenaline boluses to ≤1 mcg/kg.','Prolonged resuscitation; consider cardiopulmonary bypass. Avoid LA, vasopressin, Ca-channel/β-blockers.'],
-    doses:[['Lipid 20% bolus','1.5 mL/kg ≈ '+dz(1.5,'mL')+' over 1 min'],['Lipid 20% infusion','0.25 mL/kg/min ≈ '+dz(0.25,'mL/min')],['Repeat bolus (refractory)','×1–2; max ~12 mL/kg'],['Adrenaline (if arrest)','≤1 mcg/kg ≈ '+dz(1,'mcg')]]};}],
+    doses:[['Lipid 20% bolus','1.5 mL/kg, max 100 mL ≈ '+dz(1.5,'mL',100)+' over 2–3 min'],['Lipid 20% infusion',(w>70 ? '250 mL over 15–20 min' : '0.25 mL/kg/min ≈ '+dz(0.25,'mL/min'))],['Repeat bolus (refractory)','×1–2; max ~12 mL/kg'],['Adrenaline (if arrest)','≤1 mcg/kg ≈ '+dz(1,'mcg')]]};}],
   ['mh','Malignant Hyperthermia','Dantrolene protocol', function(w){ return {
     steps:['Stop volatile + succinylcholine. Call for help + MH kit.','100% O₂ high flow; hyperventilate. Insert charcoal filters / change circuit.','Dantrolene 2.5 mg/kg IV, repeat to effect (up to 10 mg/kg).','Active cooling; treat hyperkalemia, arrhythmias, acidosis.','Monitor ETCO₂, core temp, K⁺, CK, myoglobin; promote diuresis.'],
     doses:[['Dantrolene initial','2.5 mg/kg ≈ '+dz(2.5,'mg')],['Dantrolene repeat','up to 10 mg/kg total ≈ '+dz(10,'mg')],['Bicarbonate','1–2 mmol/kg ≈ '+dzR(1,2,'mmol')],['Insulin+glucose (K⁺)','10 U + 25 g dextrose']]};}],
@@ -6281,7 +6299,7 @@ var CRISIS = [
     doses:[['Adenosine','6 mg → 12 mg → 12 mg rapid IV'],['Amiodarone','300 mg IV over 20–60 min'],['Metoprolol','1–5 mg IV titrated'],['Cardioversion','synchronized, escalating energy']]};}],
   ['arrest','Cardiac Arrest','ALS / ACLS algorithm', function(w){ return {
     steps:['Confirm arrest; call for help + defibrillator. Start CPR 30:2 / continuous with airway.','Rhythm check: shockable (VF/pVT) → defibrillate; non-shockable (PEA/asystole) → CPR.','Adrenaline 1 mg IV every 3–5 min (give immediately in PEA/asystole).','Shockable: amiodarone 300 mg after 3rd shock.','Treat 4 Hs & 4 Ts. Consider anaphylaxis, LAST, MH, embolism intraop.'],
-    doses:[['Adrenaline','1 mg IV q3–5 min'],['Amiodarone','300 mg (then 150 mg)'],['Defibrillation','150–200 J biphasic'],['Pediatric adrenaline','10 mcg/kg ≈ '+dz(10,'mcg')]]};}],
+    doses:[['Adrenaline','1 mg IV q3–5 min'],['Amiodarone','300 mg (then 150 mg)'],['Defibrillation','150–200 J biphasic'],['Pediatric adrenaline','10 mcg/kg, max 1 mg ≈ '+dz(10,'mcg',1000)]]};}],
   ['da','Difficult Airway','DAS plan A→D algorithm', function(w){ return {
     steps:['Plan A: optimal laryngoscopy (position, video, bougie) — max 3+1 attempts.','Plan B: supraglottic airway (2nd-gen LMA), max 3 attempts.','Plan C: face-mask ventilation; wake if possible.','Plan D: CICO → front-of-neck access.','Call for help early; maintain oxygenation throughout.'],
     /* NO DEFAULT ADULT WEIGHT. This read lmaForWeight(w||70): with no usable
