@@ -151,6 +151,32 @@ console.log('── 1 · nothing approved ────────────�
     { bytes: src.length });
   t('...and no label excerpt survives', !/Summary of Product|DailyMed/.test(src));
   t('...and no gap text survives', !/whatTheSourcesSay|whatIsMissing/.test(src));
+
+  /* THE WHOLE PACKAGE, not only the catalogue file. */
+  const files = [];
+  (function walk(d){ for (const n of fs.readdirSync(d)){ const a = path.join(d, n);
+    fs.statSync(a).isDirectory() ? walk(a) : files.push(a); } })(path.join(WORK, 'dist'));
+  const rel = files.map(f => path.relative(path.join(WORK, 'dist'), f));
+  const priv = rel.filter(f => /^(docs|tools|deploy|supabase|v1-source|tests)\//.test(f) ||
+    /\.(md|sql|ts)$|\.test\.js$|^home-.*\.png$/i.test(f));
+  t('no private document, schema, server source or test is in the package', priv.length === 0, priv.slice(0, 5));
+  const strings = new Set();
+  (function pick(o){ if (typeof o === 'string'){ if (o.length >= 45 && !/^https?:/.test(o)) strings.add(o); }
+    else if (o && typeof o === 'object') Object.values(o).forEach(pick); })
+    ([real.RECORDS, real.TCI_RECORDS, real.GAPS, real.TCI_GAPS]);
+  const hits = [];
+  files.filter(f => !/\.(png|jpe?g)$/.test(f)).forEach(f => { const x = fs.readFileSync(f, 'utf8');
+    strings.forEach(s => { if (x.includes(s) || x.includes(JSON.stringify(s).slice(1, -1))) hits.push(path.basename(f) + ': ' + s.slice(0, 60)); }); });
+  t('no text from any of the ' + ids.length + ' unpublished records is in any packaged file',
+    strings.size > 400 && hits.length === 0, { searched:strings.size, hits:hits.slice(0, 3) });
+
+  /* Every local file a packaged page asks for is still there. */
+  const missing = new Set();
+  files.filter(f => /\.html$/.test(f)).forEach(f => {
+    const x = fs.readFileSync(f, 'utf8').replace(/<!--[\s\S]*?-->/g, '').replace(/<script(?![^>]*\bsrc=)[\s\S]*?<\/script>/g, '');
+    for (const m of x.matchAll(/<(?:script|link|img|a)\b[^>]*?\b(?:src|href)="\/([^"?#\s]+\.(?:js|css|html|png|jpe?g|svg|webp))/g))
+      if (!fs.existsSync(path.join(WORK, 'dist', m[1])) && fs.existsSync(path.join(ROOT, m[1]))) missing.add(m[1]); });
+  t('no page asks for a file the package leaves out', missing.size === 0, [...missing]);
 }
 
 /* ── 2 · three published, one approved-only, the rest untouched ───────── */
@@ -187,6 +213,9 @@ console.log('\n── 2 · three published, one approved but not published ─�
   t('an unpublished drug leaves no trace in the file text',
     !/etomidate|mivacurium|dexmedetomidine/i.test(src));
   t('...while a published one is present', /midazolam/i.test(src));
+  const led = fs.readFileSync(path.join(WORK, 'dist', 'pediatric-approvals.js'), 'utf8');
+  t('the packaged ledger names only published records and carries no note',
+    PUBLISH.every(i => led.includes(i)) && !led.includes(APPROVE_ONLY) && !/"note"/.test(led) && !/injected by/.test(src));
 }
 
 /* ── 3 · a tampered fingerprint must not let a record through ─────────── */

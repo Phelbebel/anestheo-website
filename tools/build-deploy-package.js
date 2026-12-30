@@ -45,6 +45,9 @@
  *   dot-files        .gitignore, .env and anything else beginning with a dot,
  *                    EXCEPT .htaccess, which has to be served to be read by
  *                    the server
+ *   *.md, *.sql      planning notes, and the database schema and policies
+ *   supabase/        server-function source
+ *   v1-source/       archived originals
  *   VERSION          kept: the smoke test reads it to confirm what is live
  *
  * deploy/videos-v1/ IS copied, to videos-v1/, because the live site serves
@@ -59,7 +62,12 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const OUT  = path.join(ROOT, 'dist');
 
-const EXCLUDE_DIRS = ['docs', 'tools', 'deploy', '.git', '.github', 'node_modules', 'dist', 'tests'];
+/* supabase/ is server-function source, deployed through Supabase and not from
+   the web root. v1-source/ is the archive; the site serves videos-v1/. */
+const EXCLUDE_DIRS = ['docs', 'tools', 'deploy', '.git', '.github', 'node_modules', 'dist', 'tests',
+                      'supabase', 'v1-source'];
+/* Unreferenced design screenshots of a clinical workspace. */
+const EXCLUDE_FILES = ['home-journey.png', 'home-oplist.png'];
 const KEEP_DOTFILES = ['.htaccess'];
 
 /* deploy/videos-v1 -> videos-v1 : served by the rewrite in the root .htaccess. */
@@ -90,6 +98,9 @@ function excluded(rel){
      fetches a .md file, so excluding the extension outright costs nothing and
      closes the whole class rather than the files that happen to exist now. */
   if (/\.md$/i.test(base)) return true;
+  /* The database schema, its policies and its diagnostics. No page loads one. */
+  if (/\.sql$/i.test(base)) return true;
+  if (EXCLUDE_FILES.indexOf(rel) >= 0) return true;
   return false;
 }
 
@@ -176,7 +187,14 @@ function publishedOnly(){
      isActionable() and not by a second rule of their own. */
   const models = R.TCI_RECORDS || [];
   const keptTci = models.filter(m => R.isActionable && R.isActionable(m) === true);
-  return { records: keep, tci: keptTci,
+  /* The ledger is public once it ships. A rejection, a correction or an
+     approval that was not published names an unpublished record and may quote
+     the owner's reasoning, so only decisions on carried records go, without
+     their notes. */
+  const ids = {}; keep.concat(keptTci).forEach(r => { ids[r.id] = 1; if (r.approval) delete r.approval.note; });
+  const ledger = ((g.PediatricApprovals || {}).DECISIONS || []).filter(d => ids[d.id])
+    .map(d => { const o = Object.assign({}, d); delete o.note; return o; });
+  return { records: keep, tci: keptTci, ledger: ledger,
            total: (R.RECORDS || []).length, tciTotal: models.length };
 }
 
@@ -194,6 +212,15 @@ fs.writeFileSync(path.join(OUT, 'pediatric-catalog.js'),
   'if (!R) throw new Error("pediatric-catalog: the record store is not loaded");\n' +
   'Array.prototype.push.apply(R.RECORDS, ' + JSON.stringify(gate.records, null, 1) + ');\n' +
   'R.GAPS = [];\n' +
+  '})(typeof window !== \'undefined\' ? window : this);\n', 'utf8');
+
+fs.writeFileSync(path.join(OUT, 'pediatric-approvals.js'),
+  banner +
+  '(function (global) {\n\'use strict\';\n' +
+  'var DECISIONS = ' + JSON.stringify(gate.ledger, null, 1) + ';\n' +
+  'global.PediatricApprovals = { DECISIONS:DECISIONS };\n' +
+  'if (global.PediatricRecords && global.PediatricRecords.applyDecisions)\n' +
+  '  global.PediatricApprovals.report = global.PediatricRecords.applyDecisions(DECISIONS);\n' +
   '})(typeof window !== \'undefined\' ? window : this);\n', 'utf8');
 
 if (fs.existsSync(path.join(OUT, 'pediatric-tci.js'))){
@@ -229,7 +256,8 @@ const bad = [];
     if (fs.statSync(a).isDirectory()) scan(a, r);
     else if (/^docs\//.test(r) || /\.test\.js$/.test(r) ||
              /pediatric-review\.html$/.test(r) || /^tools\//.test(r) ||
-             /pediatric-screenshots/.test(r)) bad.push(r);
+             /pediatric-screenshots/.test(r) ||
+             /\.(md|sql|ts)$/i.test(r)) bad.push(r);
   }
 })(OUT, '');
 
@@ -274,4 +302,4 @@ if (bad.length){
   process.exit(1);
 }
 console.log('verified:    no docs/, no tools/, no test file, no review worksheet, ' +
-            'no screenshots');
+            'no screenshots, no SQL, no Markdown, no server source');

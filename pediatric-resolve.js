@@ -263,8 +263,8 @@
      dose in mg/kg or mcg/kg becomes the amount for this patient.
 
      A MAXIMUM IS A CEILING ON THE COMPUTED AMOUNT, not on the rule. A 60 kg
-     child on 0.1 mg/kg of midazolam computes 6 mg, which is the label's own
-     stated maximum; the row says so rather than printing 6 mg as if the
+     child can compute exactly the label's own stated maximum; the row says
+     so rather than printing the figure as if the
      arithmetic happened to land there.                                      */
   function isRate(unit){ return /\/kg\/(min|h|hr)$/.test(String(unit || '')); }
   function perKg(unit){ return /\/kg(\/|$)/.test(String(unit || '')); }
@@ -289,7 +289,7 @@
     if (q.min != null && q.max != null) return q.min + '\u2013' + q.max;
     if (q.value != null) return String(q.value);
     if (q.start != null) return String(q.start);
-    /* "Up to 4 mg/kg" has a ceiling and no floor. It used to print nothing,
+    /* "Up to X per kg" has a ceiling and no floor. It used to print nothing,
        so an approved record of that shape would have shown a blank dose. */
     if (q.max != null) return 'up to ' + q.max;
     return '';
@@ -329,9 +329,8 @@
       return v;
     };
     if (q.min != null && q.max != null){
-      /* WHEN THE CEILING SWALLOWS THE RANGE, THE RANGE IS GONE. Atropine at
-         0.01-0.02 mg/kg with a 0.6 mg maximum computes 0.6-0.6 mg for a
-         sixty-kilogram adolescent, and "0.6-0.6" is a range that is not one.
+      /* WHEN THE CEILING SWALLOWS THE RANGE, THE RANGE IS GONE. Both
+         ends can land on the maximum, and "x-x" is a range that is not one.
          The row prints the single figure and the supporting line says it is
          the stated maximum, so the clinician sees why it stopped. */
       var lo = fmt(clamp(q.min * wt)), hi = fmt(clamp(q.max * wt));
@@ -579,8 +578,8 @@
   /* ── WHEN TWO REVIEWED BANDS CLAIM THE SAME PATIENT ─────────────────────
      CATALOGUE ORDER IS NOT A CLINICAL DECISION, AND IT WAS MAKING ONE.
 
-     At exactly twelve months, suxamethonium's infant record (2 mg/kg) and
-     its older-child record (1 mg/kg) are BOTH eligible, because the sources
+     At exactly twelve months, suxamethonium's infant record and its
+     older-child record were BOTH eligible, because the sources
      give no boundary and the catalogue's own note says the boundary needs a
      clinical decision rather than a default. Whichever record happened to be
      written first in the file would have been handed to the card, and the
