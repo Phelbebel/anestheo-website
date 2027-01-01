@@ -1,0 +1,159 @@
+DRUG       : ketamine
+SOURCE     : electronic Medicines Compendium (UK SmPC)
+LABEL      : Ketalar 10 mg/ml Injection
+URL        : https://www.medicines.org.uk/emc/product/2231/smpc
+RETRIEVED  : 2026-12-20
+
+================================================================
+
+Contraindications 
+
+Excipients 
+
+Storage precautions 
+
+Print SmPC information 
+
+Expand All 
+
+1. Name of the medicinal product Ketalar 10 mg/ml Injection 
+Ketamine 10 mg/ml Injection
+
+2. Qualitative and quantitative composition Each 1 ml of solution contains:
+ketamine hydrochloride equivalent to 10 mg ketamine base per ml.
+Excipient with known effect: 
+This medicine contains 53 mg of sodium per 20 ml of solution.
+For the full list of excipients see section 6.1.
+
+3. Pharmaceutical form Solution for Injection or Infusion
+A clear solution for injection or infusion.
+
+4. Clinical particulars 
+4.1 Therapeutic indications Ketamine is indicated in children and in adults.
+
+------------------------------------------------------------
+
+4.2 Posology and method of administration For intravenous infusion, intravenous injection or intramuscular injection.
+NOTE: All doses are given in terms of ketamine base. 
+Ketamine is not indicated nor recommended for long term use (see sections 4.1 and 4.4).
+Posology 
+Adults, elderly (over 65 years) and children:
+For surgery in elderly patients, ketamine has been shown to be suitable either alone or supplemented with other anaesthetic agents.
+Preoperative preparations 
+Ketamine has been safely used alone when the stomach was not empty. However, since the need for supplemental agents and muscle relaxants cannot be predicted, when preparing for elective surgery it is advisable that nothing be given by mouth for at least six hours prior to anaesthesia.
+Premedication with an anticholinergic agent (e.g. atropine, hyoscine or glycopyrolate) or another drying agent should be given at an appropriate interval prior to induction to reduce ketamine-induced hypersalivation.
+Midazolam, diazepam, lorazepam, or flunitrazepam used as a premedicant or as an adjunct to ketamine, have been effective in reducing the incidence of emergence reactions.
+Onset and duration 
+As with other general anaesthetic agents, the individual response to ketamine is somewhat varied depending on the dose, route of administration, age of patient, and concomitant use of other agents, so that dosage recommendation cannot be absolutely fixed. The dose should be titrated against the patient's requirements.
+Because of rapid induction following intravenous injection, the patient should be in a supported position during administration. An intravenous dose of 2 mg/kg of bodyweight usually produces surgical anaesthesia within 30 seconds after injection and the anaesthetic effect usually lasts 5 to 10 minutes. An intramuscular dose of 10 mg/kg of bodyweight usually produces surgical anaesthesia within 3 to 4 minutes following injection and the anaesthetic effect usually lasts 12 to 25 minutes. Return to consciousness is gradual.
+Method of administration 
+A. Ketamine as the sole anaesthetic agent 
+Intravenous Infusion 
+The use of ketamine by continuous infusion enables the dose to be titrated more closely, thereby reducing the amount of drug administered compared with intermittent administration. This results in a shorter recovery time and better stability of vital signs.
+A solution containing 1 mg/ml of ketamine in dextrose 5% or sodium chloride 0.9% is suitable for administration by infusion.
+General Anaesthesia Induction 
+An infusion corresponding to 0.5 – 2 mg/kg as total induction dose.
+Maintenance of anaesthesia 
+Anaesthesia may be maintained using a microdrip infusion of 10 - 45 microgram/kg/min (approximately 1 – 3 mg/min).
+The rate of infusion will depend on the patient's reaction and response to anaesthesia. The dosage required may be reduced when a long acting neuromuscular blocking agent is used.
+Intermittent Injection 
+Induction 
+Intravenous Route 
+The initial dose of ketamine administered intravenously may range from 1 mg/kg to 4.5mg/kg (in terms of ketamine base). The average amount required to produce 5 to 10 minutes of surgical anaesthesia has been 2.0 mg/kg. It is recommended that intravenous administration be accomplished slowly (over a period of 60 seconds). More rapid administration may result in respiratory depression and enhanced pressor response.
+Dosage in Obstetrics 
+In obstetrics, for vaginal delivery or in caesarean section, intravenous doses ranging from 0.2 to 1.0 mg/kg are recommended (see section 4.6 Fertility, pregnancy and lactation).
+Intramuscular Route 
+The initial dose of ketamine administered intramuscularly may range from 6.5 mg/kg to 13 mg/kg (in terms of ketamine base). A low initial intramuscular dose of 4 mg/kg has been used in diagnostic manoeuvres and procedures not involving intensely painful stimuli. A dose of 10 mg/kg will usually produce 12 to 25 minutes of surgical anaesthesia.
+Dosage in Hepatic Insufficiency 
+Dose reductions should be considered in patients with cirrhosis or other types of liver impairment (see section 4.4).
+Dosage in Obstetrics 
+Data are lacking for intramuscular injection and maintenance infusion of ketamine in the parturient population, and recommendations cannot be made. Available data are presented in section 5.2.
+Maintenance of general anaesthesia 
+Lightening of anaesthesia may be indicated by nystagmus, movements in response to stimulation, and vocalization. Anaesthesia is maintained by the administration of additional doses of ketamine by either the intravenous or intramuscular route.
+Each additional dose is from ½ to the full induction dose recommended above for the route selected for maintenance, regardless of the route used for induction.
+The larger the total amount of ketamine administered, the longer will be the time to complete recovery.
+Purposeless and tonic-clonic movements of extremities may occur during the course of anaesthesia. These movements do not imply a light plane and are not indicative of the need for additional doses of the anaesthetic.
+B. Ketamine as induction agent prior to the use of other general anaesthetics 
+Induction is accomplished by a full intravenous or intramuscular dose of ketamine as defined above. If ketamine has been administered intravenously and the principal anaesthetic is slow-acting, a second dose of ketamine may be required 5 to 8 minutes following the initial dose. If ketamine has been administered intramuscularly and the principal anaesthetic is rapid-acting, administration of the principal anaesthetic may be delayed up to 15 minutes following the injection of ketamine.
+C. Ketamine as supplement to anaesthetic agents 
+Ketamine is clinically compatible with the commonly used general and local anaesthetic agents when an adequate respiratory exchange is maintained. The dose of ketamine for use in conjunction with other anaesthetic agents is usually in the same range as the dosage stated above; however, the use of another anaesthetic agent may allow a reduction in the dose of ketamine.
+D. Management of patients in recovery 
+Following the procedure, the patient should be observed but left undisturbed. This does not preclude the monitoring of vital signs. If, during the recovery, the patient shows any indication of emergence delirium, consideration may be given to the use of diazepam (5 to 10 mg I.V. in an adult). A hypnotic dose of a thiobarbiturate (50 to 100 mg I.V.) may be used to terminate severe emergence reactions. If any one of these agents is employed, the patient may experience a longer recovery period.
+
+
+------------------------------------------------------------
+
+4.3 Contraindications Hypersensitivity to the active substance or to any of the excipients listed in section 6.1. Ketamine is contra-indicated in persons in whom an elevation of blood pressure would constitute a serious hazard (see section 4.8). Ketamine should not be used in patients with eclampsia or pre-eclampsia, severe coronary or myocardial disease, cerebrovascular accident or cerebral trauma.
+
+4.4 Special warnings and precautions for use To be used only in hospitals by or under the supervision of experienced medically qualified anaesthetists except under emergency conditions.
+As with any general anaesthetic agent, resuscitative equipment should be available and ready for use.
+Respiratory depression may occur with overdosage of ketamine, in which case supportive ventilation should be employed. Mechanical support of respiration is preferred to the administration of analeptics.
+The intravenous dose should be administered over a period of 60 seconds. More rapid administration may result in transient respiratory depression or apnoea and enhanced pressor response.
+Because pharyngeal and laryngeal reflexes usually remain active, mechanical stimulation of the pharynx should be avoided unless muscle relaxants, with proper attention to respiration, are used.
+Although aspiration of contrast medium has been reported during ketamine anaesthesia under experimental conditions (Taylor, P A and Towey, R M, Brit. Med. J. 1971, 2: 688), in clinical practice aspiration is seldom a problem.
+In surgical procedures involving visceral pain pathways, ketamine should be supplemented with an agent which obtunds visceral pain.
+When ketamine is used on an outpatient basis, the patient should not be released until recovery from anaesthesia is complete and then should be accompanied by a responsible adult.
+Ketamine should be used with caution in patients with the following conditions:
+Use with caution in the chronic alcoholic and the acutely alcohol-intoxicated patient.
+Ketamine is metabolised in the liver and hepatic clearance is required for termination of clinical effects. A prolonged duration of action may occur in patients with cirrhosis or other types of liver impairment. Dose reductions should be considered in these patients. Abnormal liver function tests associated with ketamine use have been reported, particularly with extended use (>3 days) or drug abuse.
+Since an increase in cerebrospinal fluid (CSF) pressure has been reported during ketamine anaesthesia, this medicine should be used with special caution in patients with preanaesthetic elevated cerebrospinal fluid pressure.
+Use with caution in patients with globe injuries and increased intraocular pressure (e.g. glaucoma) because the pressure may increase significantly after a single dose of ketamine.
+Use with caution in patients with neurotic traits or psychiatric illness (e.g. schizophrenia and acute psychosis).
+Use in caution in patients with acute intermittent porphyria.
+Use in caution in patients with seizures.
+Use in caution in patients with hyperthyroidism or patients receiving thyroid replacement (increased risk of hypertension and tachycardia).
+Use in caution in patients with pulmonary or upper respiratory infection (ketamine sensitises the gag reflex, potentially causing laryngospasm).
+Use in caution in patients with intracranial mass lesions, a presence of head injury, or hydrocephalus.
+Emergence Reaction 
+The psychological manifestations vary in severity between pleasant dream-like states, vivid imagery, hallucinations, nightmares and emergence delirium (often consisting of dissociative or floating sensations). In some cases, these states have been accompanied by confusion, excitement, and irrational behaviour which a few patients recall as an unpleasant experience (see section 4.8).
+Emergence delirium phenomena may occur during the recovery period. The incidence of these reactions may be reduced if verbal and tactile stimulation of the patient is minimised during the recovery period. This does not preclude the monitoring of vital signs.
+Cardiovascular 
+Because of the substantial increase in myocardial oxygen consumption, ketamine should be used in caution in patients with hypovolemia, dehydration or cardiac disease, especially coronary artery disease (e.g. congestive heart failure, myocardial ischemia and myocardial infarction). In addition, ketamine should be used with caution in patients with mild-to-moderate hypertension and tachyarrhythmias.
+Cardiac function should be continually monitored during the procedure in patients found to have hypertension or cardiac decompensation.
+Elevation of blood pressure begins shortly after the injection of ketamine, reaches a maximum within a few minutes and usually returns to preanaesthetic values within 15 minutes after injection. The median peak rise of blood pressure in clinical studies has ranged from 20 to 25 percent of preanaesthetic values. Depending on the condition of the patient, this elevation of blood pressure may be considered a beneficial effect, or in others, an adverse reaction.
+Long Term Use 
+Ketamine is not indicated nor recommended for long term use (see sections 4.1 and 4.2). 
+Cases of cystitis, including haemorrhagic cystitis, acute kidney injury, hydronephrosis, and ureteral disorders have been reported in patients being given ketamine on a long term basis, especially in the setting of ketamine abuse. These adverse reactions develop in patients receiving long term ketamine treatment after a time ranging from 1 month to several years. 
+Hepatotoxicity such as mixed liver injury, cholestatic liver injury and biliary dilation has also been reported in patients with extended use (> 3 days). See section 4.8.
+Drug Abuse and Dependence 
+Ketamine has been reported as being a drug of abuse. Reports suggest that ketamine produces a variety of symptoms including, but not limited to, flashbacks, hallucinations, dysphoria, anxiety, insomnia, or disorientation (see section 4.8). Other adverse effects have also been reported: see “Long Term Use”.
+If used on a daily basis for a few weeks, dependence and tolerance may develop, particularly in individuals with a history of drug abuse and dependence. Therefore, the use of ketamine should be closely supervised and it should be prescribed and administered with caution.
+Excipient information 
+This medicine contains 53 mg of sodium in each vial, equivalent to 2.65% of the WHO recommended maximum daily intake of 2 g sodium for an adult.
+
+4.5 Interaction with other medicinal products and other forms of interaction Prolonged recovery time may occur if barbiturates and/or narcotics are used concurrently with ketamine.
+Ketamine is chemically incompatible with barbiturates and diazepam because of precipitate formation. Therefore, these should not be mixed in the same syringe or infusion fluid.
+Diazepam is known to increase the half‑life of ketamine and prolongs its pharmacodynamic effects. Dose adjustments may therefore be needed. 
+Ketamine may potentiate the neuromuscular blocking effects of atracurium and tubocurarine including respiratory depression with apnoea.
+The use of halogenated anaesthetics concomitantly with ketamine can lengthen the elimination half-life of ketamine and delay recovery from anaesthesia. Concurrent use of ketamine (especially in high doses or when rapidly administered) with halogenated anaesthetics can increase the risk of developing bradycardia, hypotension or decreased cardiac output.
+The use of ketamine with other central nervous system (CNS) depressants (e.g. ethanol, phenothiazines, sedating H 1 – blockers or skeletal muscle relaxants) can potentiate CNS depression and/or increase risk of developing respiratory depression. Reduced doses of ketamine may be required with concurrent administration of other anxiolytics, sedatives and hypnotics.
+Ketamine has been reported to antagonise the hypnotic effect of thiopental.
+Patients taking thyroid hormones have an increased risk of developing hypertension and tachycardia when given ketamine.
+Concomitant use of antihypertensive agents and ketamine increases the risk of developing hypotension.
+Sympathomimetics (directly or indirectly acting) and vasopressin may enhance the sympathomimetic effects of ketamine.
+Concomitant use with ergometrine may lead to an increase in blood pressure.
+When ketamine and theophylline or aminophylline are given concurrently, a clinically significant reduction in the seizure threshold may be observed. Unpredictable extensor-type seizures have been reported with concurrent administration of these agents.
+Drugs that inhibit CYP3A4 enzyme activity generally decrease hepatic clearance, resulting in increased plasma concentration of CYP3A4 substrate medications, such as ketamine. Coadministration of ketamine with drugs that inhibit CYP3A4 enzyme may require a decrease in ketamine dosage to achieve the desired clinical outcome.
+Drugs that induce CYP3A4 enzyme activity generally increase hepatic clearance, resulting in decreased plasma concentration of CYP3A4 substrate medications, such as ketamine. Coadministration of ketamine with drugs that induce CYP3A4 enzyme may require an increase in ketamine dosage to achieve the desired clinical outcome.
+
+4.6 Fertility, pregnancy and lactation Pregnancy 
+
+------------------------------------------------------------
+
+Some neonates exposed to ketamine at maternal intravenous doses ≥ 1.5 mg/kg during delivery have experienced respiratory depression and low Apgar scores requiring newborn resuscitation.
+Marked increases in maternal blood pressure and uterine tone have been observed at intravenous doses greater than 2 mg/kg.
+Data are lacking for intramuscular injection and maintenance infusion of ketamine in the parturient population, and recommendations cannot be made. Available data are presented in section 5.2.
+Lactation 
+The safe use of ketamine during lactation has not been established, and such use is not recommended.
+Studies in animals have shown reproductive toxicity (see section 5.3).
+
+4.7 Effects on ability to drive and use machines Patients should be cautioned that driving a car, operating hazardous machinery or engaging in hazardous activities should not be undertaken for 24 hours or more after anaesthesia.
+This medicine can impair cognitive function and can affect a patient's ability to drive safely. This class of medicine is in the list of drugs included in regulations under 5a of the Road Traffic Act 1988. When prescribing this medicine, patients should be told: 
+• The medicine is likely to affect your ability to drive. 
+• Do not drive until you know how the medicine affects you. 
+• It is an offence to drive while under the influence of this medicine. However, you would not be committing an offence (called 'statutory defence') if: 
+o The medicine has been prescribed to treat a medical or dental problem and 
+o You have taken it according to the instructions given by the prescriber and in the information provided with the medicine and 
+o It was not affecting your ability to drive safely.
+
+4.8 Undesirable effects The following Adverse Events have been reported:

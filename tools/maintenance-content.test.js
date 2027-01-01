@@ -521,6 +521,11 @@ if (fs.existsSync(SNAP)) {
      concentration is not weight scaled. If a future edit ever made one of
      them differ between 3.4 kg and 120 kg, this guard would say so.
 
+     RE-FROZEN A SECOND TIME, for enforced maximums. Every changed field belongs
+     to midazolam, etomidate, lidocaine, bupivacaine, levobupivacaine or
+     ropivacaine: the ceiling is printed after the rule, and the amount stops
+     at it at 75 or 120 kg. tools/dose-limits.test.js holds the figures.
+
      From here it is a frozen guard again, and an exact one. */
   t('every baselined row still renders identically, field for field',
     changed.length === 0, changed.slice(0, 6));
@@ -763,7 +768,7 @@ t('...and no coverage state anywhere implies a clinical prohibition',
 t('a record that does not mention ASA is unaffected by ASA being unknown',
   el({ populationClass:'A' }, P(false, yrs(40), null)));
 t('...and the patient form is not made to require ASA for this feature',
-  /complete:\s*\(y != null && !!o\.sex && o\.height != null && o\.weight != null\)/
+  /complete:\s*\(y != null && !!o\.sex && o\.height != null && wUse != null\)/
     .test(read('engine.html')),
   'complete() unchanged — applicability belongs to the dose selector');
 
@@ -1110,13 +1115,17 @@ t('11 legacy compatibility does NOT populate or mutate populationClass',
     (d.doses||[]).map(x => [x.populationClass, x.population, x.evidence && x.evidence.state])))
     === beforeLegacy,
   'the dataset is byte-identical after every eligibility call');
-/* 35 -> 38 -> 39 -> 42. The strategy-regimen pass added three reviewed rows,
+/* 42 -> 43: the glycopyrrolate IM preanesthetic record was split into an adult
+   and a pediatric one, because the maximum differs (0.4 and 0.2 mg). Same
+   0.004 mg/kg, same citation; no legacy record was upgraded.
+
+   35 -> 38 -> 39 -> 42. The strategy-regimen pass added three reviewed rows,
    the fentanyl induction record a fourth, and this pass three more: morphine
    studied at induction, and dexmedetomidine's two label loading infusions,
    standard and over-65. The invariant is unchanged — a populationClass
    appears on reviewed rows and nowhere else. */
-t('...and exactly 42 doses carry a populationClass, the reviewed ones',
-  CC.DRUGS.reduce((a,d) => a + (d.doses||[]).filter(x => x.populationClass).length, 0) === 42,
+t('...and exactly 43 doses carry a populationClass, the reviewed ones',
+  CC.DRUGS.reduce((a,d) => a + (d.doses||[]).filter(x => x.populationClass).length, 0) === 43,
   CC.DRUGS.reduce((a,d) => a + (d.doses||[]).filter(x => x.populationClass).length, 0));
 /* WAS: every publishable drug is existing-unchanged. Eight now read
    'reviewed', and the safety question is not how many but WHICH — a legacy
@@ -1147,16 +1156,16 @@ t('13 NO existing-unchanged record became reviewed',
   CC.DRUGS.every(d => (d.doses||[]).every(x =>
     !x.evidence || x.evidence.state !== 'reviewed' || !!x.populationClass)) &&
   CC.DRUGS.reduce((a,d) => a + (d.doses||[])
-    .filter(x => x.evidence && x.evidence.state === 'reviewed').length, 0) === 42 &&
+    .filter(x => x.evidence && x.evidence.state === 'reviewed').length, 0) === 43 &&
   /* the drugs whose provenance is 'reviewed' are only ever the eight, and no
      drug that carried a legacy record is among them */
   CC.DRUGS.filter(d => d.provenance.state === 'reviewed')
     .every(d => UPGRADED.indexOf(d.id) >= 0),
   CC.DRUGS.filter(d => d.provenance.state === 'reviewed').map(d => d.id));
-t('...and dose-level evidence exists ONLY on the 42 reviewed records',
-  CC.DRUGS.reduce((a,d) => a + (d.doses||[]).filter(x => x.evidence).length, 0) === 42 &&
+t('...and dose-level evidence exists ONLY on the 43 reviewed records',
+  CC.DRUGS.reduce((a,d) => a + (d.doses||[]).filter(x => x.evidence).length, 0) === 43 &&
   CC.DRUGS.reduce((a,d) => a + (d.doses||[])
-    .filter(x => x.evidence && x.evidence.state === 'reviewed').length, 0) === 42);
+    .filter(x => x.evidence && x.evidence.state === 'reviewed').length, 0) === 43);
 
 /* THE NAMED HELD RECORDS, EXERCISED THROUGH THE REAL SELECTOR. */
 [['drug.midazolam','induction'], ['drug.dexmedetomidine','induction'],
@@ -1189,7 +1198,7 @@ const reviewed = [];
 CC.DRUGS.forEach(d => (d.doses||[]).forEach(x => {
   if (x.evidence && x.evidence.state === 'reviewed') reviewed.push({ id:d.id, dose:x });
 }));
-t('EXACTLY 42 REVIEWED DOSE RECORDS', reviewed.length === 42, reviewed.length);
+t('EXACTLY 43 REVIEWED DOSE RECORDS', reviewed.length === 43, reviewed.length);
 t('...every one carries a full citation',
   reviewed.every(r => r.dose.evidence.authority && r.dose.evidence.title &&
                       r.dose.evidence.documentId && r.dose.evidence.section));
@@ -2109,8 +2118,8 @@ const precisionPop = p => {
   const g = CC.byId('drug.glycopyrrolate');
   const peds = g.doses.find(x => x.population === 'paediatric' && x.basisWeight);
   const im   = g.doses.find(x => x.route === 'IM' && x.basisWeight);
-  const at = (dose, wt) => String(CC.fmtNum(dose.value * wt, dose.decimals));
-  const WANT = [[3,'0.012'], [10,'0.04'], [15,'0.06'], [30,'0.12'], [60,'0.24']];
+  const at = (dose, wt) => CC.renderDose(dose, wt).val;
+  const WANT = [[3,'0.012'], [10,'0.04'], [15,'0.06'], [24,'0.096']];   /* below the 0.1 mg ceiling */
   t('glycopyrrolate 0.004 mg/kg prints the dose, in BOTH weight-scaled records',
     !!peds && !!im && peds.value === 0.004 && im.value === 0.004 &&
     WANT.every(w => at(peds, w[0]) === w[1] && at(im, w[0]) === w[1]),
@@ -3169,7 +3178,7 @@ console.log('\n21. ANTIBIOTIC PROPHYLAXIS IS OFF MAINTENANCE, NOT DELETED');
   /* The readable measure, on the disclosure rather than on a native popup
      which cannot be styled at all. */
   t('the disclosure constrains its line length to a readable measure',
-    /\.dtab-warn\s*>\s*span:last-child\{[^}]*max-width:\s*78ch/.test(ENG),
+    /\.dtab-warn\s*>\s*span:last-child\{[^}]*max-width:\s*68ch/.test(ENG),
     (/\.dtab-warn\s*>\s*span:last-child\{[^}]*\}/.exec(ENG) || ['absent'])[0]);
 }
 

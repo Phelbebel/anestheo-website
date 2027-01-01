@@ -53,6 +53,23 @@ Disallow: /q.html
 Disallow: /videos-v1/
 Disallow: /videos-v1.html
 
+# ── Internal review and architecture documents ──────────────────────────────
+# /docs/ holds architecture notes, permission audits and clinical review
+# packages. It has always been served — the site deploys from the repository
+# root and there is no build step that could leave it out — but until now it
+# held only Markdown, which a browser offers as a download rather than a page.
+# docs/pediatric-review.html is the first RENDERING page under it: a reviewer's
+# worksheet listing 42 draft paediatric dosing records and 12 TIVA records,
+# every one of them marked evidence-verified and NOT clinician approved.
+#
+# THIS LINE IS NOT A CONTROL AND MUST NOT BE TREATED AS ONE. robots.txt keeps
+# the page out of search results; it does not stop anyone who has the URL. The
+# page is unlinked and carries its own noindex, which is the same defence twice
+# over, and still only two thirds of one. Whether a draft clinical worksheet
+# should be reachable at a public address at all is a deployment decision, and
+# it is flagged for that decision rather than settled here.
+Disallow: /docs/
+
 # ── Legacy URLs — keep these CRAWLABLE ──────────────────────────────────────
 # Every /v2/ URL, and every retired V1 page, 301s to its replacement. The
 # redirect is what consolidates ranking signal onto the new URL, so the old

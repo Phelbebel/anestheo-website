@@ -27,8 +27,9 @@ const fs = require('fs');
 
 const REPO = '/home/user/anestheo-website';
 const BASE = process.env.NB_BASE || 'http://127.0.0.1:8890';
-const MOCK = fs.readFileSync(process.env.NB_MOCK || '/tmp/adm/mock.js', 'utf8');
+const MOCK = fs.readFileSync(process.env.NB_MOCK || require('path').join(__dirname, 'fixtures', 'supabase-mock.js'), 'utf8');
 const MAIN = process.env.NB_MAIN || 'origin/main';
+const unstamped = s => s.replace(/\?v=[A-Za-z0-9._-]+/g, '');   /* release stamps move on every page at every release */
 
 let pass = 0, fail = 0;
 const fmt = d => d === undefined ? '' : (typeof d === 'string' ? d : JSON.stringify(d)).slice(0, 150);
@@ -71,7 +72,7 @@ async function open(b, path, prof, w, h) {
 }
 
 (async () => {
-  const b = await chromium.launch({ executablePath:'/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+  const b = await chromium.launch({ executablePath: process.env.PW_CHROME || '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
 
   /* ══ 1 · the About page that already worked is intact ════════════════════ */
   console.log('\n1 · /about.html keeps its content');
@@ -612,7 +613,7 @@ async function open(b, path, prof, w, h) {
   /* ══ 6 · navigation is unchanged ════════════════════════════════════════ */
   console.log('\n6 · Navigation untouched');
   t('navbar.js is byte-identical to main', read('navbar.js') === onMain('navbar.js'));
-  t('index.html is byte-identical to main', read('index.html') === onMain('index.html'));
+  t('index.html is identical to main apart from release stamps', unstamped(read('index.html')) === unstamped(onMain('index.html')));
   t('About is still reached from the public footer',
     onMain('index.html').includes('<a href="/about.html">About</a>') &&
     read('index.html').includes('<a href="/about.html">About</a>'));
@@ -644,7 +645,7 @@ async function open(b, path, prof, w, h) {
   t('this branch adds no SQL at all', newSql.length === 0, newSql);
   for (const file of ['auth.js','supabase.js','navbar.js','clinical-open.js','patient-lifecycle.js',
                       'ask.html','questions.html','patients.html'])
-    t('untouched: ' + file, read(file) === onMain(file), file);
+    t('untouched: ' + file, unstamped(read(file)) === unstamped(onMain(file)), file);
   /* dashboard.html is asserted differently, and ONLY dashboard.html. Byte
      equality against main is a branch-scope guard rather than a property of
      the founder page: it fails the moment any later branch edits the file for

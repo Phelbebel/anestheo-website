@@ -80,6 +80,20 @@ function fmtNum(n, dec){
   return sig2(n);
 }
 
+/* A MAXIMUM IS A NUMBER THE ARITHMETIC OBEYS, NOT A SENTENCE BESIDE IT.
+   `capAbsolute` is in the dose's own base unit (mg/kg -> mg). A ceiling that
+   lived only in `note` let glycopyrrolate print 0.22 mg at 55 kg under a
+   citation that says 0.1 mg. Every ceiling carries `maxEvidence`, and
+   tools/dose-limits.test.js fails if a weight-based dose has neither a
+   ceiling nor a recorded reason for having none. */
+function capDose(v, limit){ return (limit != null) ? Math.min(v, limit) : v; }
+/* The capped amount as a number, for a surface that must go on to compute a
+   volume from it. */
+function doseAmount(d, wt){
+  if (!d || d.value == null || !d.basisWeight || !(wt > 0)) return null;
+  return capDose(d.value * wt, d.capAbsolute);
+}
+
 /* Render one structured dose for a given patient weight (kg | null). */
 /* A TITRATION IS THREE FACTS IN AN ORDER, and the renderer builds the line
    from the three rather than from a sentence stored beside them. There is no
@@ -109,13 +123,24 @@ function renderDose(d, wt){
   }
   // absolute dose for this patient, derived from a per-kg range
   var u = (d.unit || '').replace(/\/kg$/,'');
-  var cap = function(v){ return (d.capAbsolute != null) ? Math.min(v, d.capAbsolute) : v; };
-  if (d.low != null && d.high != null)
-    return { val: fmtNum(cap(d.low*wt), d.decimals)+'–'+fmtNum(cap(d.high*wt), d.decimals), unit:u };
+  var cap = function(v){ return capDose(v, d.capAbsolute); };
+  if (d.low != null && d.high != null){
+    /* When the ceiling swallows the range there is one number, not "5–5". */
+    var lo = fmtNum(cap(d.low*wt), d.decimals), hi = fmtNum(cap(d.high*wt), d.decimals);
+    return { val: String(lo) === String(hi) ? String(lo) : lo+'–'+hi, unit:u };
+  }
+  /* A MAXIMUM IS NEVER ROUNDED UP. 4.5 mg/kg at 55 kg is 247.5 mg, and "248"
+     is over the limit the row exists to state. */
+  if (d.type === 'maximum'){
+    var down = function(v){ return v >= 10 ? Math.floor(v + 1e-9) : Math.floor(v*10 + 1e-9)/10; };
+    var plain = down(cap(d.value*wt));
+    return { val: (d.alt && d.alt.value != null)
+               ? plain+' / '+down(capDose(d.alt.value*wt, d.alt.capAbsolute)) : String(plain), unit:u };
+  }
   // a second ceiling (e.g. with adrenaline) is shown as "plain / adjuvant",
   // exactly as the Regional module displayed it before this migration
   if (d.alt && d.alt.value != null)
-    return { val: fmtNum(cap(d.value*wt), d.decimals)+' / '+fmtNum(cap(d.alt.value*wt), d.decimals), unit:u };
+    return { val: fmtNum(cap(d.value*wt), d.decimals)+' / '+fmtNum(capDose(d.alt.value*wt, d.alt.capAbsolute), d.decimals), unit:u };
   return { val: String(fmtNum(cap(d.value*wt), d.decimals)), unit:u };
 }
 
@@ -344,7 +369,9 @@ var DRUGS = [
   aliases:['midazolam','versed','dormicum','midaz'],
   klass:'Benzodiazepine',
   indications:['premedication','sedation','anxiolysis'],
-  doses:[{ label:'Premedication', route:'IV', low:0.02, high:0.04, unit:'mg/kg', basis:'TBW', basisWeight:true, population:'adult', type:'range', decimals:1 }],
+  doses:[{ label:'Premedication', route:'IV', low:0.02, high:0.04, unit:'mg/kg', basis:'TBW', basisWeight:true, population:'adult', type:'range', decimals:1,
+           capAbsolute:2.5, max:'2.5 mg',
+           maxEvidence:'DailyMed midazolam label, Individualization of Dosage: the initial intravenous dose "should not exceed 2.5 mg in a normal healthy adult"' }],
   prep:'<b>1 / 5 mg/mL</b> · dilute to 1 mg/mL for titration',
   warn:'Additive respiratory depression with opioids; halve in the elderly.',
   severity:'caution',
@@ -792,7 +819,8 @@ var DRUGS = [
   aliases:['neostigmine','prostigmin','neo'],
   klass:'Acetylcholinesterase inhibitor',
   indications:['reversal of neuromuscular blockade'],
-  doses:[{ label:'Reversal', route:'IV', low:0.04, high:0.05, unit:'mg/kg', basis:'TBW', basisWeight:true, population:'adult', type:'range', decimals:1, capAbsolute:5, max:'5 mg' }],
+  doses:[{ label:'Reversal', route:'IV', low:0.04, high:0.05, unit:'mg/kg', basis:'TBW', basisWeight:true, population:'adult', type:'range', decimals:1, capAbsolute:5, max:'5 mg',
+           maxEvidence:'DailyMed d0e11e4c-41c3-4874-b567-579db655fba3, 2.2: "0.07 mg/kg or up to a total of 5 mg, whichever is less"' }],
   prep:'<b>2.5 mg/mL</b> · always with glycopyrrolate 0.2 mg per 1 mg',
   warn:'Ineffective at deep block; give only once TOF count &ge; 2.',
   severity:'caution',
@@ -890,7 +918,9 @@ var DRUGS = [
   indications:['infiltration','peripheral nerve block','epidural top-up'],
   doses:[{ label:'Maximum single dose', route:'infiltration / block', value:4.5, unit:'mg/kg',
            basis:'TBW', basisWeight:true, population:'adult', type:'maximum',
-           alt:{ label:'with adrenaline', value:7 } }],
+           capAbsolute:300, max:'300 mg, 500 mg with adrenaline',
+           maxEvidence:'DailyMed 27c2e78d-d037-470d-b4fa-44c33d78f788, Maximum Recommended Dosages: 4.5 mg/kg, not above 300 mg; with epinephrine 7 mg/kg, not above 500 mg',
+           alt:{ label:'with adrenaline', value:7, capAbsolute:500 } }],
   prep:'1% = 10 mg/mL · 2% = 20 mg/mL',
   warn:'Total dose must stay inside the maximum — regional blocks and infiltration share the ceiling.',
   severity:'critical',
@@ -903,7 +933,9 @@ var DRUGS = [
   indications:['spinal','peripheral nerve block','epidural'],
   doses:[{ label:'Maximum single dose', route:'infiltration / block', value:2, unit:'mg/kg',
            basis:'TBW', basisWeight:true, population:'adult', type:'maximum',
-           alt:{ label:'with adrenaline', value:3 } }],
+           capAbsolute:150, max:'150 mg',
+           maxEvidence:'emc product 5763, 4.2: "a single dose of up to 150mg bupivacaine hydrochloride". The US label, and the major nerve block row of emc 13991, reach 175 mg.',
+           alt:{ label:'with adrenaline', value:3, capAbsolute:150 } }],
   prep:'0.5% = 5 mg/mL',
   warn:'Cardiotoxic in overdose and resistant to resuscitation — never exceed the maximum.',
   severity:'critical', hi:true,
@@ -915,7 +947,9 @@ var DRUGS = [
   klass:'Amide local anaesthetic (S-enantiomer)',
   indications:['peripheral nerve block','epidural'],
   doses:[{ label:'Maximum single dose', route:'infiltration / block', value:2, unit:'mg/kg',
-           basis:'TBW', basisWeight:true, population:'adult', type:'maximum' }],
+           basis:'TBW', basisWeight:true, population:'adult', type:'maximum',
+           capAbsolute:150, max:'150 mg',
+           maxEvidence:'emc product 101731, 4.2: "The recommended maximum single dose is 150 mg"' }],
   severity:'none',
   provenance:{ state:'existing-unchanged', verbatim:'2 mg/kg' } },
 
@@ -925,7 +959,9 @@ var DRUGS = [
   klass:'Amide local anaesthetic',
   indications:['peripheral nerve block','epidural','infiltration'],
   doses:[{ label:'Maximum single dose', route:'infiltration / block', value:3, unit:'mg/kg',
-           basis:'TBW', basisWeight:true, population:'adult', type:'maximum' }],
+           basis:'TBW', basisWeight:true, population:'adult', type:'maximum',
+           capAbsolute:300, max:'300 mg',
+           maxEvidence:'DailyMed cb6583ff-cde4-4280-aa5b-0bea2b844792, Table 1: major nerve block up to 300 mg. The same table stops at 200 mg for field block and infiltration.' }],
   prep:'0.75% = 7.5 mg/mL',
   severity:'none',
   provenance:{ state:'existing-unchanged', verbatim:'3 mg/kg' } },
@@ -1031,6 +1067,8 @@ var DRUGS = [
   doses:[
     { label:'Induction', route:'IV', phase:'induction',
       low:0.2, high:0.6, unit:'mg/kg', basis:'TBW', basisWeight:true, type:'range',
+      capAbsolute:60, max:'60 mg',
+      maxEvidence:'emc Etomidate 2 mg/ml, 4.2: "Do not exceed the total amount of 3 ampoules (30 ml)", which is 60 mg. The US label states none.',
       note:'Usual induction dose 0.3 mg/kg, over 30–60 seconds.',
       population:'adult', populationClass:'D',
       applicability:{ ageBand:{ min:{ value:10, unit:'years', inclusive:false } } },
@@ -1122,6 +1160,8 @@ var DRUGS = [
                  section:'2.3 Recommended Dosage as Intraoperative Medication to Counteract Drug-induced or Vagal Reflexes and Their Associated Arrhythmias' } },
     { label:'Antivagal — intraoperative', route:'IV', phase:'induction',
       value:0.004, unit:'mg/kg', basis:'TBW', basisWeight:true, type:'protocol',
+      capAbsolute:0.1, max:'0.1 mg',
+      maxEvidence:'DailyMed 83d70378-011b-4ce3-e053-2991aa0a22be, 2.3: "0.004 mg/kg intravenously, not to exceed 0.1 mg in a single dose"',
       note:'Maximum single dose 0.1 mg; repeat every 2–3 minutes as needed.',
       population:'paediatric', populationClass:'B',
       evidence:{ state:'reviewed', authority:'DailyMed',
@@ -1130,8 +1170,21 @@ var DRUGS = [
                  section:'2.3 Recommended Dosage as Intraoperative Medication to Counteract Drug-induced or Vagal Reflexes and Their Associated Arrhythmias' } },
     { label:'Preanesthetic', route:'IM', phase:'premedication',
       value:0.004, unit:'mg/kg', basis:'TBW', basisWeight:true, type:'protocol',
+      /* ONE RECORD BECAME TWO because the ceiling differs by population. */
+      capAbsolute:0.4, max:'0.4 mg',
+      maxEvidence:'emc Glycopyrronium 200 micrograms/ml, 4.2, premedication, adults: "up to a maximum of 400 micrograms". The US label states none.',
+      note:'30–60 minutes before anticipated induction.',
+      population:'adult', populationClass:'A',
+      evidence:{ state:'reviewed', authority:'DailyMed',
+                 title:'Glycopyrrolate Injection',
+                 documentId:'83d70378-011b-4ce3-e053-2991aa0a22be',
+                 section:'2.2 Recommended Dosage of Preanesthetic Medication in Adults and Pediatric Patients' } },
+    { label:'Preanesthetic', route:'IM', phase:'premedication',
+      value:0.004, unit:'mg/kg', basis:'TBW', basisWeight:true, type:'protocol',
+      capAbsolute:0.2, max:'0.2 mg',
+      maxEvidence:'emc Glycopyrronium 200 micrograms/ml, 4.2, premedication, paediatric: "up to a maximum of 200 micrograms". The US label states none.',
       note:'30–60 minutes before anticipated induction. Under 2 years may require up to 0.009 mg/kg.',
-      population:'adult', populationClass:'D',
+      population:'paediatric', populationClass:'B',
       evidence:{ state:'reviewed', authority:'DailyMed',
                  title:'Glycopyrrolate Injection',
                  documentId:'83d70378-011b-4ce3-e053-2991aa0a22be',
@@ -2631,7 +2684,7 @@ global.ClinicalContent = {
   visibleDrugsInGroup:visibleDrugsInGroup, isPublishable:isPublishable,
   /* fmtNum is exported so the precision invariant can be unit-tested
      directly, not only through a rendered dose. */
-  renderDose:renderDose, fmtNum:fmtNum, norm:norm,
+  renderDose:renderDose, doseAmount:doseAmount, capDose:capDose, fmtNum:fmtNum, norm:norm,
   /* PHASE 4A — schema and selectors only. No record declares a phase yet, so
      visibleInGroupForPhase() returns [] for every group and phaseCoverage()
      reports zero. Both are here so the Maintenance domain can be built

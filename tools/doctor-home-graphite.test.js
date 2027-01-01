@@ -29,7 +29,7 @@ const fs = require('fs');
 
 const REPO = '/home/user/anestheo-website';
 const BASE = process.env.NB_BASE || 'http://127.0.0.1:8890';
-const MOCK = fs.readFileSync(process.env.NB_MOCK || '/tmp/adm/mock.js', 'utf8');
+const MOCK = fs.readFileSync(process.env.NB_MOCK || require('path').join(__dirname, 'fixtures', 'supabase-mock.js'), 'utf8');
 const MAIN = process.env.NB_MAIN || 'origin/main';
 
 let pass = 0, fail = 0;
@@ -125,7 +125,7 @@ const CONTRAST = `(() => {
 const MAIN_AH = (MAIN_HTML.match(/^\.ah\{--bd:[^\n]*\n[^\n]*\n[^\n]*$/m) || [''])[0];
 
 (async () => {
-  const b = await chromium.launch({ executablePath:'/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+  const b = await chromium.launch({ executablePath: process.env.PW_CHROME || '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
 
   /* ── 1 · the doctor home is graphite ────────────────────────────────── */
   console.log('\n1 · The doctor index home renders on the graphite ground');
@@ -341,7 +341,7 @@ const MAIN_AH = (MAIN_HTML.match(/^\.ah\{--bd:[^\n]*\n[^\n]*\n[^\n]*$/m) || ['']
     (HTML.match(/classList\.toggle\('doctor-home'/g) || []).length === 1 &&
     (HTML.match(/classList\.toggle\('patient-home'/g) || []).length === 1);
   t('no other file mentions doctor-home',
-    execSync('git -C ' + REPO + ' grep -l "doctor-home" -- . ":!tools" || true', { encoding:'utf8' })
+    execSync('git -C ' + REPO + ' grep -l "doctor-home" -- . ":!tools" ":!docs" || true', { encoding:'utf8' })
       .split('\n').filter(Boolean).join() === 'index.html');
 
   /* Same destinations, same labels — a repaint may not quietly drop a link.

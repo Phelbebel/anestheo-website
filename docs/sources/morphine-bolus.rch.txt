@@ -1,0 +1,33 @@
+DRUG       : morphine-bolus
+SOURCE     : Royal Children's Hospital Melbourne, Children's Pain Management Service
+LABEL      : Intermittent IV Morphine Bolus
+URL        : https://www.rch.org.au/anaes/pain_management/Intermittent_IV_Morphine_Bolus/
+PUBLISHED  : Updated July 2025
+RETRIEVED  : 2026-12-28
+NOTE       : Prescribing sections only.
+
+================================================================
+
+This pain management guideline was written by the staff of the Children's Pain Management Service for The Royal Children's Hospital, Melbourne.
+ This guideline may NOT be suitable for use in other institutions. 
+ See also RCH Pharmacy Medication Guideline: Intermittent Intravenous Morphine Bolus 
+ Table of contents will be automatically generated here... 
+ Nurse competencies
+ All Registered Nurses caring for patients receiving opioid infusions should complete and pass their opioid competency annually 
+ Indications
+ Intermittent IV morphine boluses are to be used for the management of moderate to severe pain related to trauma, medical or surgical conditions OR for the management of anticipated pain due to procedures (for example, dressing changes, chest drain insertion or removal).
+ The intermittent IV morphine bolus prescription is intended for patients who do not have an intravenous opioid infusion. It is not meant to replace an opioid infusion or PCA. 
+ These guidelines may NOT be suitable for premature infants, ex-premature infants or for infants under 3 months of age. If unsure discuss with Neonatal Unit staff. 
+ Prescription of intermittent IV morphine bolus
+ Any prescriber can order an intermittent IV morphine bolus according to the guidelines on the Intermittent IV morphine bolus prescription in EMR.
+ The prescriber should select the appropriate dose range according to the patient's weight/age.
+ The prescriber should then select if the prescription is for single use or multiple use and document an end date
+ Naloxone ( Narcan ) order must be completed as per EPIC
+ Child under 12 months
+ Recommended bolus size is 0.01 (10 microgram / kg) to 0.02 mg / kg (20 microgram / kg)
+ Child over 12 months, and under 50kg
+ Recommended bolus size is 0.04 mg / kg (40 microgram / kg)
+ Child weighs over 50kg
+ Recommended bolus size is 2 mg (maximum dose) 
+ Precautions
+ If the patient is receiving other medication that may cause sedation (for example, antihistamines, benzodiazepines or anticonvulsants), smaller and/or fewer boluses may be required. This does not mean that analgesia should be omitted, however the staff administering the morphine bolus should be aware of the increased risk of sedation and/or respiratory depression.

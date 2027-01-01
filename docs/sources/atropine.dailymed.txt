@@ -1,0 +1,126 @@
+DRUG       : atropine
+SOURCE     : DailyMed (FDA Structured Product Label)
+LABEL      : ATROPINE SULFATE INJECTION, SOLUTION [HENRY SCHEIN, INC]
+SET ID     : b753894e-81f8-4e81-b07a-c338311ded5b
+PUBLISHED  : Oct 28, 2026
+DOCUMENT   : HUMAN PRESCRIPTION DRUG LABEL
+URL        : https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b753894e-81f8-4e81-b07a-c338311ded5b
+RETRIEVED  : 2026-12-20
+REJECTED   : ATROPINE (ATROPINE SULFATE) SOLUTION/ DROPS [SAGENT PHARMACEUTICALS]  [form not used in induction] | DIPHENOXYLATE HYDROCHLORIDE AND ATROPINE SULFATE TABLET [CHARTWELL RX, LLC]  [excluded product or form] | N/A (ATROPINE SULFATE INJECTION USP, 1 MG/0.7 ML) INJECTION N/A (ATROPINE SULFATE INJECTION USP, 0.5 MG/0.7 ML) INJECTION N/A (ATROPINE INJECTION, 2 MG) INJECTION [RAFA LABORATORIES, LTD.]  [excluded product or form] | ATROPINE SULFATE SOLUTION [ALCON LABORATORIES, INC.]  [not identified as a parenteral product] | DIPHENOXYLATE HYDROCHLORIDE AND ATROPINE SULFATE TABLET [PD-RX PHARMACEUTICALS, INC.]  [excluded product or form] | ATROPINE (ATROPINE SULFATE) SOLUTION/ DROPS [GLAND PHARMA LIMITED]  [form not used in induction]
+
+================================================================
+
+2 DOSAGE AND ADMINISTRATION 
+
+2.1 General Administration 
+
+Parenteral drug products should be inspected visually for particulate matter and discoloration prior to administration, whenever solution and container permit. Do not administer unless solution is clear and seal is intact. Each vial is intended for single dose only. Discard unused portion.
+
+For Intravenous administration.
+
+Titrate based on heart rate, PR interval, blood pressure and symptoms.
+
+2.2 Adult Dosage 
+
+------------------------------------------------------------
+
+2.3 Pediatric Dosage 
+
+
+------------------------------------------------------------
+
+Dosing in pediatric populations has not been well studied. Usual initial dose is 0.01 to 0.03 mg/kg.
+
+2.4 Dosing in Patients with Coronary Artery Disease 
+
+Limit the total dose of atropine sulfate to 0.03 to 0.04 mg/kg [see Warnings and Precautions (5.1)].
+
+
+------------------------------------------------------------
+
+DOSAGE AND ADMINISTRATION 
+
+For intravenous administration. (2.1).
+
+Titrate according to heart rate, PR interval, blood pressure and symptoms. (2.1)
+
+Adult dosage
+
+Antisialagogue or for antivagal effects: Initial single dose of 0.5 to 1 mg. (2.2)
+
+Antidote for organophosphorus or muscarinic mushroom poisoning: Initial single dose of 2 to 3 mg, repeated every 20 to 30 minutes. (2.2)
+
+Bradyasystolic cardiac arrest: 1 mg dose, repeated every 3 to 5 minutes if asystole persists. (2.2)
+
+Patients with Coronary Artery Disease: Limit the total dose to 0.03 mg/kg to 0.04 mg/kg. (2.4)
+
+Image1.jpg 
+
+
+------------------------------------------------------------
+
+3 DOSAGE FORMS AND STRENGTHS 
+
+Injection: supplied as a clear, colorless solution in a 1 mL glass vial in the following concentrations:
+
+0.4 mg/mL: containing 0.4 mg of atropine sulfate monohydrate equivalent to 0.332 mg of atropine.
+
+1 mg/mL: containing 1 mg atropine sulfate monohydrate equivalent to 0.83 mg of atropine.
+
+
+------------------------------------------------------------
+
+DOSAGE FORMS AND STRENGTHS 
+
+Injection: 0.4 or 1 mg/mL as a clear, colorless solution in a single-dose vial. (3)
+
+
+------------------------------------------------------------
+
+4 CONTRAINDICATIONS 
+
+None.
+
+
+------------------------------------------------------------
+
+CONTRAINDICATIONS 
+
+None. (4)
+
+5  WARNINGS AND PRECAUTIONS 
+
+------------------------------------------------------------
+
+8.4 Pediatric Use 
+
+
+------------------------------------------------------------
+
+Recommendations for use in pediatric patients are not based on clinical trials.
+
+8.5 Geriatric Use 
+
+An evaluation of current literature revealed no clinical experience identifying differences in response between elderly and younger patients. In general, dose selection for an elderly patient should be cautious, usually starting at the low end of the dosing range, reflecting the greater frequency of decreased hepatic, renal, or cardiac function, and of concomitant disease or other drug therapy.
+
+10 OVERDOSAGE 
+
+------------------------------------------------------------
+
+The fatal adult dose of atropine is not known. In pediatric populations, 10 mg or less may be fatal.
+
+In the event of toxic overdosage, a short acting barbiturate or diazepam may be given as needed to control marked excitement and convulsions. Large doses for sedation should be avoided because central depressant action may coincide with the depression occurring late in atropine poisoning. Central stimulants are not recommended.
+
+
+------------------------------------------------------------
+
+Physostigmine, given as an atropine antidote by slow intravenous injection of 1 to 4 mg (0.5 to 1 mg in pediatric populations), rapidly abolishes delirium and coma caused by large doses of atropine. Since physostigmine is rapidly destroyed, the patient may again lapse into coma after one to two hours, and repeated doses may be required.
+
+
+------------------------------------------------------------
+
+Artificial respiration with oxygen may be necessary. Ice bags and alcohol sponges help to reduce fever, especially in pediatric populations.
+
+Atropine is not removed by dialysis.
+
+11 DESCRIPTION 

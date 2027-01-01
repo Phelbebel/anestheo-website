@@ -26,7 +26,7 @@ const fs = require('fs');
 
 const REPO = '/home/user/anestheo-website';
 const BASE = process.env.NB_BASE || 'http://127.0.0.1:8890';
-const MOCK = fs.readFileSync(process.env.NB_MOCK || '/tmp/adm/mock.js', 'utf8');
+const MOCK = fs.readFileSync(process.env.NB_MOCK || require('path').join(__dirname, 'fixtures', 'supabase-mock.js'), 'utf8');
 
 let pass = 0, fail = 0;
 const fmt = d => d === undefined ? '' : (typeof d === 'string' ? d : JSON.stringify(d)).slice(0, 170);
@@ -98,7 +98,7 @@ const fill = (pg, o) => pg.evaluate(o => {
   /* ── 2. NAVIGATION IS HONEST ─────────────────────────────────────────
      Every entry resolves to a workspace that renders panels. Nothing is
      listed to match a picture. */
-  const b = await chromium.launch({ executablePath:'/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+  const b = await chromium.launch({ executablePath: process.env.PW_CHROME || '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
   try {
     /* 1536, NOT 1440. The airway sits beside the drug board only while the
        board can still hold four cards at the approved 112px width, which the

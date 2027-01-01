@@ -1,0 +1,16 @@
+MODEL: marsh
+DRUG: propofol
+PMID: 1859758
+URL: https://pubmed.ncbi.nlm.nih.gov/1859758/
+DOI: 10.1093/bja/67.1.41
+CITATION: PubMed PMID 1859758: Marsh B, White M, Morton N, Kenny GN. Pharmacokinetic model driven infusion of propofol in children. British journal of anaesthesia 1991;67(1):41-8.
+RETRIEVED: 2026-12-21
+WHY THIS PAPER: The 1991 paper the Marsh parameter set comes from.
+
+==== ABSTRACT (PubMed, verbatim) ====
+A computer controlled infusion device for propofol was used to induce and maintain general anaesthesia in 20 children undergoing minor surgical procedures. The device was programmed with an adult pharmacokinetic model for propofol. During and after anaesthesia, blood samples were taken for measurement of propofol concentrations and it was found that the values obtained were systematically overpredicted by the delivery system algorithm. New pharmacokinetic microconstants were derived from our data which reflected more accurately the elimination and distribution of propofol in a prospective study involving another 10 children.
+
+==== COHORT PHRASES FOUND IN THE ABSTRACT ====
+- children undergoing minor surgical procedures
+- adult pharmacokinetic model for propofol
+- children

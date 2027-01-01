@@ -1,0 +1,1894 @@
+DRUG       : remifentanil
+SOURCE     : DailyMed (FDA Structured Product Label)
+LABEL      : REMIFENTANIL HYDROCHLORIDE INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [NIVAGEN PHARMACEUTICALS LLC]
+SET ID     : 39284dec-b9bc-4fc8-b2d3-f1ef1323e5d4
+PUBLISHED  : Oct 26, 2026
+DOCUMENT   : Human Prescription Drug Label
+URL        : https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=39284dec-b9bc-4fc8-b2d3-f1ef1323e5d4
+RETRIEVED  : 2026-12-20
+
+================================================================
+
+Dosage and Administration ( 2.1 , 2.5 ) 12/2025 
+
+Warnings and Precautions ( 5.2 , 5.3 ) 12/2025
+
+WARNING: SERIOUS AND LIFE-THREATENING RISKS FROM USE OF REMIFENTANIL HYDROCHLORIDE FOR INJECTION
+
+------------------------------------------------------------
+
+2 DOSAGE AND ADMINISTRATION
+
+Monitor patients closely for respiratory depression when initiating therapy and following dosage increases and adjust the dosage accordingly. ( 2.1 )
+
+Administration : Continuous infusions of Remifentanil hydrochloride for injection should be administered only by an infusion device. ( 2.1 )
+
+Initial Dosage in Adults : See full prescribing information for recommended doses in adult patients. ( 2.2 , 2.3 )
+
+
+------------------------------------------------------------
+
+Initial Dosage in Pediatric Patients : See full prescribing information for recommended doses in pediatric patients. ( 2.2 ) 
+
+  Geriatric Patients : The starting doses should be decreased by 50% in elderly patients (> 65 years). ( 2.6 )
+
+
+------------------------------------------------------------
+
+2.1 Important Dosage and Administration Information
+
+Monitor patients closely for respiratory depression when initiating therapy and following dosage increases with Remifentanil hydrochloride for injection and adjust the dosage accordingly [see Warnings and Precautions (5.2) ]. 
+
+Remifentanil hydrochloride for injection is for IV use only.
+
+Remifentanil hydrochloride for injection should not be administered without dilution.
+
+Continuous infusions of Remifentanil hydrochloride for injection should be administered only by an infusion device. IV bolus administration of Remifentanil hydrochloride for injection should be used only during the maintenance of general anesthesia . In nonintubated patients, single doses of Remifentanil hydrochloride for injection should be administered over 30 to 60 seconds.
+
+Interruption of an infusion of Remifentanil hydrochloride for injection will result in rapid offset of effect. Rapid clearance and lack of drug accumulation result in rapid dissipation of respiratory depressant and analgesic effects upon discontinuation of Remifentanil hydrochloride for injection at recommended doses. Discontinuation of an infusion of Remifentanil hydrochloride for injection should be preceded by the establishment of adequate postoperative analgesia.
+
+Injections of Remifentanil hydrochloride for injection should be made into IV tubing at or close to the venous cannula. Upon discontinuation of Remifentanil hydrochloride for injection, the IV tubing should be cleared to prevent the inadvertent administration of Remifentanil hydrochloride for injection at a later point in time. Failure to adequately clear the IV tubing to remove residual Remifentanil hydrochloride for injection has been associated with the appearance of respiratory depression, apnea, and muscle rigidity upon the administration of additional fluids or medications through the same IV tubing .
+
+Consider an alternative to Remifentanil hydrochloride for injection for patients taking mixed agonist/antagonist and partial agonist opioid analgesics due to reduced analgesic effect or potential withdrawal symptoms. If concomitant use is warranted, carefully observe the patient, particularly during treatment initiation and dose adjustment. Discontinue Remifentanil hydrochloride for injection if patient is not responding appropriately to treatment.
+
+Discard unused portion.
+
+2.2 General Anesthesia
+
+------------------------------------------------------------
+
+After endotracheal intubation, the infusion rate of Remifentanil hydrochloride for injection should be decreased in accordance with the dosing guidelines inTables 1(adults, predominately ASA physical status I, II, or III) and 2 (pediatric patients).
+
+
+------------------------------------------------------------
+
+Due to the fast onset and short duration of action of Remifentanil hydrochloride for injection, the rate of administration during anesthesia can be titrated upward in 25% to 100% increments in adult patients or up to 50% increments in pediatric patients, or downward in 25% to 50% decrements every 2 to 5 minutes to attain the desired level of μ-opioid effect.
+
+In response to light anesthesia or transient episodes of intense surgical stress, supplemental bolus doses of 1 mcg/kg may be administered every 2 to 5 minutes.
+
+
+------------------------------------------------------------
+
+At infusion rates > 1 mcg/kg/min, increases in the concomitant anesthetic agents should be considered to increase the depth of anesthesia. [See Clinical Pharmacology: Specific Populations: Pediatric Population (12.3) and Dosage and Administration, Table 2 (2.2) .] 
+
+Table 1: Dosing Guidelines in Adults – General Anesthesia and Continuing as an Analgesic into the Postoperative Care Unit or Intensive Care Setting a 
+
+Phase 
+
+Continuous IV Infusion of 
+Remifentanil hydrochloride for injection 
+
+(mcg/kg/min) 
+
+Range of Infusion Dose 
+Remifentanil hydrochloride for injection 
+
+(mcg/kg/min) 
+
+Supplemental IV Bolus Dose of 
+Remifentanil hydrochloride for injection 
+
+(mcg/kg) 
+
+Induction of Anesthesia (through intubation) 
+
+0.5 – 1 a 
+
+Maintenance of anesthesia with: 
+
+Nitrous oxide (66%)
+
+0.4
+
+0.1 – 2
+
+1
+
+Isoflurane (0.4 to 1.5 MAC)
+
+0.25
+
+0.05 – 2
+
+1
+
+Propofol (100 to 200 mcg/kg/min)
+
+0.25
+
+0.05 – 2
+
+1
+
+Continuation as an analgesic into the immediate postoperative period 
+
+0.1
+
+0.025 – 0.2
+
+not recommended
+
+a An initial dose of 1 mcg/kg may be administered over 30 to 60 seconds.
+
+
+------------------------------------------------------------
+
+ Table 2 summarizes the recommended doses in pediatric patients, predominantly ASA physical status I, II, or III. In pediatric patients, remifentanil was administered with nitrous oxide or nitrous oxide in combination with halothane, sevoflurane, or isoflurane. The use of atropine may blunt the potential for bradycardia that can occur upon administration of Remifentanil hydrochloride for injection.
+
+
+------------------------------------------------------------
+
+Table 2: Dosing Guidelines in Pediatric Patients – Maintenance of Anesthesia 
+
+Phase 
+
+Continuous IV Infusion of 
+Remifentanil hydrochloride for injection 
+
+(mcg/kg/min) 
+
+Range of
+Infusion Dose 
+Remifentanil hydrochloride for injection 
+
+(mcg/kg/min) 
+
+Supplemental IV Bolus Dose of 
+Remifentanil hydrochloride for injection 
+
+(mcg/kg) 
+
+Maintenance of anesthesia in patients aged 1 to 12 years old with 
+a 
+: 
+
+Halothane (0.3 to 1.5 MAC)
+
+0.25
+
+0.05 – 1.3
+
+1
+
+Sevoflurane (0.3 to 1.5 MAC)
+
+0.25
+
+0.05 – 1.3
+
+1
+
+Isoflurane (0.4 to 1.5 MAC)
+
+0.25
+
+0.05 – 1.3
+
+1
+
+Maintenance of anesthesia for patients from birth to 2 months of age with: 
+
+Nitrous oxide (70%) b 
+
+0.4
+
+0.4 – 1.0
+
+1 c 
+
+a An initial dose of 1 mcg/kg may be administered over 30 to 60 seconds.
+
+
+------------------------------------------------------------
+
+b The clearance rate in neonates is highly variable, on average two times higher than in the young healthy adult population. Therefore, an increased infusion rate may be necessary to maintain adequate surgical anesthesia, and additional bolus doses may be required. The use of atropine may blunt the potential for bradycardia that can occur upon administration of Remifentanil hydrochloride for injection. [See Clinical Pharmacology: Specific Populations: Pediatric Population (12.3) and Clinical Studies (14.4) .] 
+
+
+------------------------------------------------------------
+
+c Boluses of 1 mcg/kg were studied in ASA 1 and 2, full-term patients weighing at least 2500 gm, undergoing pyloromyotomy who received pretreatment with atropine. Neonates receiving supplementation with potent inhalation agents or neuraxial anesthesia, those with significant co-morbidities or undergoing significant fluid shifts, or those who have not been pretreated with atropine, may require smaller bolus doses to avoid hypotension and/or bradycardia.
+
+2.3 Continuation as an Analgesic into the Immediate Postoperative Period Under the Direct Supervision of an Anesthesia Practitioner
+
+Infusions of Remifentanil hydrochloride for injection may be continued into the immediate postoperative period for select patients for whom later transition to longer acting analgesics may be desired.
+
+Remifentanil hydrochloride for injection 
+
+------------------------------------------------------------
+
+has not been studied in pediatric patients for use in the immediate postoperative period. 
+
+The use of bolus injections of Remifentanil hydrochloride for injection to treat pain during the postoperative period is not recommended.
+
+When used as an IV analgesic in the immediate postoperative period, Remifentanil hydrochloride for injection should be initially administered by continuous infusion at a rate of 0.1 mcg/kg/min.
+
+The infusion rate may be adjusted every 5 minutes in 0.025 mcg/kg/min increments to balance the patient's level of analgesia and respiratory rate.
+
+Infusion rates greater than 0.2 mcg/kg/min are associated with respiratory depression (respiratory rate less than 8 breaths/min).
+
+Due to the rapid offset of action of Remifentanil hydrochloride for injection, no residual analgesic activity will be present within 5 to 10 minutes after discontinuation. For patients undergoing surgical procedures where postoperative pain is generally anticipated, alternative analgesics should be administered prior to discontinuation of Remifentanil hydrochloride for injection. The choice of analgesic should be appropriate for the patient's surgical procedure and the level of follow-up care [see Clinical Studies (14) ]. 
+
+2.4 Analgesic Component of Monitored Anesthesia Care
+
+------------------------------------------------------------
+
+2.7 Dosage Modifications in Pediatric Patients
+
+
+------------------------------------------------------------
+
+See Table 2 for dosing recommendations for use of Remifentanil hydrochloride for injection in pediatric patients from birth to 12 years of age for maintenance of anesthesia. [See Clinical Pharmacology: Specific Populations: Pediatric Population (12.3) and Dosage and Administration, Table 2 and Maintenance of Anesthesia (2.2) .] 
+
+Remifentanil hydrochloride for injection 
+
+------------------------------------------------------------
+
+has not been studied in pediatric patients for use in the immediate postoperative period or for use as a component of monitored anesthesia care. 
+
+2.8 Dosage Modifications in Coronary Artery Bypass Surgery
+
+Table 4 summarizes the recommended doses for induction, maintenance, and continuation as an analgesic into the ICU in adult patients, predominantly ASA physical status III or IV. To avoid hypotension during the induction phase, it is important to consider the concomitant medication regimens . [See Clinical Studies: Coronary Artery Bypass Surgery (14.5) .] 
+
+Table 4: Dosing Recommendations a 
+
+– Coronary Artery Bypass Surgery 
+
+Phase 
+
+Continuous IV Infusion of 
+
+Remifentanil hydrochloride for injection 
+
+(mcg/kg/min) 
+
+Range of 
+Infusion Dose 
+Remifentanil hydrochloride for injection 
+(mcg/kg/min) 
+
+Supplemental IV Bolus Dose of 
+Remifentanil hydrochloride for injection 
+
+(mcg/kg) 
+
+Induction of Anesthesia (through intubation) 
+
+1
+
+Maintenance of Anesthesia 
+
+1
+
+0.125 to 4
+
+0.5 to 1
+
+Continuation as an analgesic into ICU 
+
+1
+
+0.05 to 1
+
+a 
+  See Clinical Studies: Coronary Artery Bypass Surgery subsection (14.5) for concomitant medication regimens.
+
+2.9 Dosage Modifications in Obese Patients
+
+------------------------------------------------------------
+
+When Remifentanil hydrochloride for injection is used as an analgesic component of monitored analgesia care, a final concentration of 25 mcg/mL is recommended. When Remifentanil hydrochloride for injection is used for pediatric patients 1 year of age and older, a final concentration of 20 or 25 mcg/mL is recommended. Table 7 is a guideline for milliliter-per-hour delivery for a solution of 20 mcg/mL with an infusion device.
+
+Table 7: IV Infusion Rates of 
+Remifentanil hydrochloride for injection 
+(mL/h) for a 20 mcg/mL Solution 
+
+Infusion Rate 
+
+(mcg/kg/min) 
+
+Patient Weight (kg) 
+
+5 
+
+10 
+
+20 
+
+30 
+
+40 
+
+50 
+
+60 
+
+0.0125
+
+0.188
+
+0.375
+
+0.75
+
+1.125
+
+1.5
+
+1.875
+
+2.25
+
+0.025
+
+0.375
+
+0.75
+
+1.5
+
+2.25
+
+3.0
+
+3.75
+
+4.5
+
+0.05
+
+0.75
+
+1.5
+
+3.0
+
+4.5
+
+6.0
+
+7.5
+
+9.0
+
+0.075
+
+1.125
+
+2.25
+
+4.5
+
+6.75
+
+9.0
+
+11.25
+
+13.5
+
+0.1
+
+1.5
+
+3.0
+
+6.0
+
+9.0
+
+12.0
+
+15.0
+
+18.0
+
+0.15
+
+2.25
+
+4.5
+
+9.0
+
+13.5
+
+18.0
+
+22.5
+
+27.0
+
+0.2
+
+3.0
+
+6.0
+
+12.0
+
+18.0
+
+24.0
+
+30.0
+
+36.0
+
+0.25
+
+3.75
+
+7.5
+
+15.0
+
+22.5
+
+30.0
+
+37.5
+
+45.0
+
+0.3
+
+4.5
+
+9.0
+
+18.0
+
+27.0
+
+36.0
+
+45.0
+
+54.0
+
+0.35
+
+5.25
+
+10.5
+
+21.0
+
+31.5
+
+42.0
+
+52.5
+
+63.0
+
+0.4
+
+6.0
+
+12.0
+
+24.0
+
+36.0
+
+48.0
+
+60.0
+
+72.0
+
+Table 8 is a guideline for milliliter-per-hour delivery for a solution of 25 mcg/mL with an infusion device.
+
+Table 8: IV Infusion Rates of 
+Remifentanil hydrochloride for injection 
+(mL/h) for a 25 mcg/mL Solution 
+
+Infusion Rate (mcg/kg/min) 
+
+Patient Weight (kg) 
+
+10 
+
+20 
+
+30 
+
+40 
+
+50 
+
+60 
+
+70 
+
+80 
+
+90 
+
+100 
+
+0.0125 
+
+0.3
+
+0.6
+
+0.9
+
+1.2
+
+1.5
+
+1.8
+
+2.1
+
+2.4
+
+2.7
+
+3.0
+
+0.025 
+
+0.6
+
+1.2
+
+1.8
+
+2.4
+
+3.0
+
+3.6
+
+4.2
+
+4.8
+
+5.4
+
+6.0
+
+0.05
+
+1.2
+
+2.4
+
+3.6
+
+4.8
+
+6.0
+
+7.2
+
+8.4
+
+9.6
+
+10.8
+
+12.0
+
+0.075
+
+1.8
+
+3.6
+
+5.4
+
+7.2
+
+9.0
+
+10.8
+
+12.6
+
+14.4
+
+16.2
+
+18.0
+
+0.1
+
+2.4
+
+4.8
+
+7.2
+
+9.6
+
+12.0
+
+14.4
+
+16.8
+
+19.2
+
+21.6
+
+24.0
+
+0.15 
+
+3.6
+
+7.2
+
+10.8
+
+14.4
+
+18.0
+
+21.6
+
+25.2
+
+28.8
+
+32.4
+
+36.0
+
+0.2
+
+4.8
+
+9.6
+
+14.4
+
+19.2
+
+24.0
+
+28.8
+
+33.6
+
+38.4
+
+43.2
+
+48.0
+
+Table 9 is a guideline for milliliter-per-hour delivery for a solution of 50 mcg/mL with an infusion device.
+
+Table 9: IV Infusion Rates of 
+Remifentanil hydrochloride for 
+injection 
+(mL/h) for a 50 mcg/mL Solution 
+
+Infusion Rate (mcg/kg/min) 
+
+Patient Weight (kg) 
+
+30 
+
+40 
+
+50 
+
+------------------------------------------------------------
+
+3 DOSAGE FORMS AND STRENGTHS
+
+For injection: 1 mg, 2 mg, and 5 mg:
+
+3 mL Vial 
+
+1 mg lyophilized powder 
+
+5 mL Vial 
+
+2 mg lyophilized powder 
+
+10 mL Vial 
+
+5 mg lyophilized powder 
+
+For injection: 1 mg, 2 mg, and 5 mg for intravenous administration after reconstitution and dilution ( 3 )
+
+
+------------------------------------------------------------
+
+4 CONTRAINDICATIONS
+
+Remifentanil hydrochloride for injection is contraindicated:
+
+For epidural or intrathecal administration due to the presence of glycine in the formulation [see Nonclinical Toxicology (13) ]. 
+
+In patients with hypersensitivity to remifentanil (e.g., anaphylaxis) [see Adverse Reactions (6.2) ] . 
+
+Remifentanil hydrochloride for injection is contraindicated:
+
+For epidural or intrathecal administration due to the presence of glycine in the formulation. ( 4 )
+
+In patients with hypersensitivity to remifentanil (e.g., anaphylaxis). ( 4 )
+
+5 WARNINGS AND PRECAUTIONS
+
+------------------------------------------------------------
+
+Patients with significant chronic obstructive pulmonary disease or cor pulmonale, and those with a substantially decreased respiratory reserve, hypoxia, hypercapnia, or pre-existing respiratory depression are at increased risk of decreased respiratory drive including apnea, even at recommended dosages of Remifentanil hydrochloride for injection. Elderly, cachectic, or debilitated patients may have altered pharmacokinetics or altered clearance compared to younger, healthier patients resulting in greater risk for respiratory depression. Monitor such patients closely including vital signs, particularly when initiating and titrating Remifentanil hydrochloride for injection and when Remifentanil hydrochloride for injection is given concomitantly with other drugs that depress respiration. To reduce the risk of respiratory depression, proper dosing and titration of Remifentanil hydrochloride for injection are essential [see Dosage and Administration (2.11) ]. 
+
+5.3 Risks from Use as Postoperative Analgesia with Concomitant Benzodiazepines or Other CNS Depressants
+
+When benzodiazepines or other CNS depressants are used with Remifentanil hydrochloride for injection, pulmonary arterial pressure may be decreased. This fact should be considered by those who conduct diagnostic and surgical procedures where interpretation of pulmonary arterial pressure measurements might determine final management of the patient. When high dose or anesthetic dosages of Remifentanil hydrochloride for injection are employed, even relatively small dosages of diazepam may cause cardiovascular depression.
+
+When Remifentanil hydrochloride for injection is used with CNS depressants, hypotension can occur. If it occurs, consider the possibility of hypovolemia and manage with appropriate parenteral fluid therapy. When operative conditions permit, consider repositioning the patient to improve venous return to the heart. Exercise care in moving and repositioning of patients because of the possibility of orthostatic hypotension. If volume expansion with fluids plus other countermeasures do not correct hypotension, consider administration of pressor agents other than epinephrine. Epinephrine may paradoxically decrease blood pressure in patients treated with a neuroleptic that blocks alpha adrenergic activity.
+
+Hypotension, profound sedation, respiratory depression, coma, and death may result from the concomitant use of ULTIVA with benzodiazepines and/or other CNS depressants, including alcohol (e.g., non-benzodiazepine sedatives/hypnotics, anxiolytics, tranquilizers, muscle relaxants, general anesthetics, antipsychotics, gabapentinoids [gabapentin and pregabalin], and other opioids). Patients should be advised to avoid alcohol for 24 hours after surgery [ see Drug Interactions (7) 
+].
+
+Observational studies have demonstrated that concomitant use of opioid analgesics and benzodiazepines increases the risk of drug-related mortality compared to use of opioid analgesics alone. Because of similar pharmacological properties, it is reasonable to expect similar risk with the concomitant use of other CNS depressant drugs with opioid analgesics [see Drug Interactions (7) ] .
+
+If the decision is made to manage postoperative pain with Remifentanil hydrochloride for injection concomitantly with a benzodiazepine or other CNS depressant, start dosing with the lowest effective dosage and titrate based on clinical response. Monitor patients closely for signs and symptoms of respiratory depression, sedation, and hypotension. Fluids or other measures to counter hypotension should be available [see Drug Interactions (7) ] .
+
+5.4 Opioid-Induced Hyperalgesia and Allodynia
+
+------------------------------------------------------------
+
+Cases of OIH have been reported, both with short-term and longer-term use of opioid analgesics. Though the mechanism of OIH is not fully understood, multiple biochemical pathways have been implicated. Medical literature suggests a strong biologic plausibility between opioid analgesics and OIH and allodynia. If a patient is suspected to be experiencing OIH, carefully consider appropriately decreasing the dose of the current opioid analgesic or opioid rotation (safely switching the patient to a different opioid moiety) [see Dosage and Administration (2) , Warnings and Precautions (5.2) ] .
+
+5.5 Serotonin Syndrome with Concomitant Use of Serotonergic Drugs
+
+Cases of serotonin syndrome, a potentially life-threatening condition, have been reported during concomitant use of Remifentanil hydrochloride for injection with serotonergic drugs. Serotonergic drugs include selective serotonin reuptake inhibitors (SSRIs), serotonin and norepinephrine reuptake inhibitors (SNRIs), tricyclic antidepressants (TCAs), triptans, 5-HT3 receptor antagonists, drugs that affect the serotonergic neurotransmitter system (e.g., mirtazapine, trazodone, tramadol), certain muscle relaxants (i.e., cyclobenzaprine, metaxalone), and drugs that impair metabolism of serotonin (including MAO inhibitors, both those intended to treat psychiatric disorders and also others, such as linezolid and intravenous methylene blue) [see Drug Interactions (7) ] . This may occur within the recommended dosage range.
+
+Serotonin syndrome symptoms may include mental status changes (e.g., agitation, hallucinations, coma), autonomic instability (e.g., tachycardia, labile blood pressure, hyperthermia), neuromuscular aberrations (e.g., hyperreflexia, incoordination, rigidity), and/or gastrointestinal symptoms (e.g., nausea, vomiting, diarrhea) and can be fatal. The onset of symptoms generally occurs within several hours to a few days of concomitant use, but may occur later than that. Discontinue Remifentanil hydrochloride for injection if serotonin syndrome is suspected.
+
+5.6 Skeletal Muscle Rigidity
+
+------------------------------------------------------------
+
+a Does not include adverse events from cardiac studies or the neonatal study. See Tables 14, 15, and 16 for cardiac information.
+
+b See Table 1 for recommended doses. Not all doses of Remifentanil hydrochloride for injection were equipotent to the comparator opioid. Administration of Remifentanil hydrochloride for injection in excess of the recommended dose (i.e., doses > 1 and up to 20 mcg/kg) resulted in a higher incidence of some adverse events: muscle rigidity (37%), bradycardia (12%), hypertension (4%), and tachycardia (4%).
+
+c Included in the muscle rigidity incidence is chest wall rigidity (5%). The overall muscle rigidity incidence is < 1% when remifentanil is administered concurrently or after a hypnotic induction agent.
+
+In the elderly population (> 65 years), the incidence of hypotension is higher, whereas the incidence of nausea and vomiting is lower.
+
+Table 12: Incidence (%) of Most Common Adverse Events by Gender in General Anesthesia Studies a at the Recommended Doses b of 
+Remifentanil hydrochloride for injection 
+
+Adverse Event 
+
+Induction Maintenance 
+
+Postoperative Analgesia 
+
+After Discontinuation 
+
+Remifentanil hydrochloride for injection 
+
+Alfentanil/ 
+
+Fentanyl 
+
+Remifentanil hydrochloride for injection 
+
+Morphine 
+
+Remifentanil hydrochloride for injection 
+
+Alfentanil/ 
+
+Fentanyl 
+
+Male 326 
+
+Female 595 
+
+Male 183 
+
+Female 283 
+
+Male 85 
+
+Female 196 
+
+Male 36 
+
+Female 62 
+
+Male 332 
+
+Female 597 
+
+Male 183 
+
+Female 283 
+
+Nausea 
+
+2% 
+
+< 1% 
+
+0 
+
+0 
+
+12% 
+
+26% 
+
+8% 
+
+19% 
+
+22% 
+
+45% 
+
+30% 
+
+52% 
+
+Hypotension 
+
+29% 
+
+14% 
+
+7% 
+
+6% 
+
+0 
+
+0 
+
+0 
+
+0 
+
+2% 
+
+2% 
+
+2% 
+
+2% 
+
+Vomiting 
+
+< 1% 
+
+< 1% 
+
+0 
+
+< 1% 
+
+4% 
+
+10% 
+
+0 
+
+8% 
+
+5% 
+
+22% 
+
+8% 
+
+27% 
+
+Muscle rigidity 
+
+17% 
+
+7% 
+
+14% 
+
+4% 
+
+6% 
+
+1% 
+
+0 
+
+0 
+
+< 1% 
+
+< 1% 
+
+0 
+
+< 1% 
+
+
+------------------------------------------------------------
+
+a Does not include adverse events from cardiac studies or the neonatal study
+
+b See Table 1 for recommended doses. Not all doses of Remifentanil hydrochloride for injection were equipotent to the comparator opioid. 
+
+The frequencies of adverse events from the clinical studies at the recommended doses of Remifentanil hydrochloride for injection in monitored anesthesia care are given in Table 13.
+
+Table 13: Adverse Events Reported in ≥ 1% of Adult Patients in Monitored Anesthesia Care Studies at the Recommended Doses a of 
+Remifentanil hydrochloride for injection 
+
+Adverse Event 
+
+Remifentanil hydrochloride for injection 
+(n = 159) 
+
+Remifentanil hydrochloride for injection + 2 mg Midazolam b 
+
+(n = 103) 
+
+Propofol (0.5 mg/kg then 50 mcg/kg/min)
+(n = 63) 
+
+Nausea 
+
+70 (44%) 
+
+19 (18%) 
+
+20 (32%) 
+
+Vomiting 
+
+35 (22%) 
+
+5 (5%) 
+
+13 (21%) 
+
+Pruritus 
+
+28 (18%) 
+
+16 (16%) 
+
+0 
+
+Headache 
+
+28 (18%) 
+
+12 (12%) 
+
+6 (10%) 
+
+Sweating 
+
+10 (6%) 
+
+0 
+
+1 (2%) 
+
+Shivering 
+
+8 (5%) 
+
+1 (< 1%) 
+
+1 (2%) 
+
+Dizziness 
+
+8 (5%) 
+
+5 (5%) 
+
+1 (2%) 
+
+Hypotension 
+
+7 (4%) 
+
+0 
+
+6 (10%) 
+
+Bradycardia 
+
+6 (4%) 
+
+0 
+
+7 (11%) 
+
+Respiratory depression 
+
+4 (3%) 
+
+1 (< 1%) a 
+
+0 
+
+Muscle rigidity 
+
+4 (3%) 
+
+0 
+
+1 (2%) 
+
+Chills 
+
+2 (1%) 
+
+0 
+
+2 (3%) 
+
+Flushing 
+
+2 (1%) 
+
+0 
+
+0 
+
+Warm sensation 
+
+2 (1%) 
+
+0 
+
+0 
+
+Pain at study IV site 
+
+2 (1%) 
+
+0 
+
+(17%) 
+
+a See Table 3 for recommended doses. Administration of Remifentanil hydrochloride for injection in excess of the recommended infusion rate (i.e., starting doses > 0.1 mcg/kg/min) resulted in a higher incidence of some adverse events: nausea (60%), apnea (8%), and muscle rigidity (5%).
+
+b With higher midazolam doses, higher incidences of respiratory depression and apnea were observed.
+
+Other Adverse Events in Adult Patients 
+
+The frequencies of less commonly reported adverse clinical events from all controlled general anesthesia and monitored anesthesia care studies are presented below. 
+
+Event frequencies are calculated as the number of patients who were administered Remifentanil hydrochloride for injection and reported an event divided by the total number of patients exposed to Remifentanil hydrochloride for injection in all controlled studies including cardiac dose-ranging and neurosurgery studies (n = 1,883 general anesthesia, n = 609 monitored anesthesia care).
+
+Incidence Less than 1% 
+
+Digestive: constipation, abdominal discomfort, xerostomia, gastro-esophageal reflux, dysphagia, diarrhea, ileus.
+
+Cardiovascular: various atrial and ventricular arrhythmias, heart block, ECG change consistent with myocardial ischemia, elevated CPK-MB level, syncope.
+
+Musculoskeletal: muscle stiffness, musculoskeletal chest pain.
+
+Respiratory: cough, dyspnea, bronchospasm, laryngospasm, rhonchi, stridor, nasal congestion, pharyngitis, pleural effusion, hiccup(s), pulmonary edema, rales, bronchitis, rhinorrhea.
+
+Nervous: anxiety, involuntary movement, prolonged emergence from anesthesia, confusion, awareness under anesthesia without pain, rapid awakening from anesthesia, tremors, disorientation, dysphoria, nightmare(s), hallucinations, paresthesia, nystagmus, twitch, seizure, amnesia.
+
+Body as a Whole: decreased body temperature, anaphylactic reaction, delayed recovery from neuromuscular block.
+
+Skin: rash, urticaria.
+
+Urogenital: urine retention, oliguria, dysuria, urine incontinence.
+
+Infusion Site Reaction: erythema, pruritus, rash.
+
+Metabolic and Nutrition: abnormal liver function, hyperglycemia, electrolyte disorders, increased CPK level.
+
+Hematologic and Lymphatic: anemia, lymphopenia, leukocytosis, thrombocytopenia.
+
+The frequencies of adverse events from the clinical studies at the recommended doses of Remifentanil hydrochloride for injection in cardiac surgery are given in Tables 14, 15, and 16. These tables represent adverse events collected during discrete phases of cardiac surgery. Any event should be viewed as temporally associated with drug administration and the phase indicated should not be perceived as the only time the event might occur.
+
+Table 14: Adverse Events Reported in ≥ 1% of Patients in the Induction/Intubation and Maintenance Phases of Cardiac Surgery Studies at the Recommended Doses a of Remifentanil hydrochloride for injection 
+
+Induction/Intubation 
+
+Maintenance 
+
+Adverse Event 
+
+Remifentanil hydrochloride for injection 
+
+(n = 227) 
+
+Fentanyl 
+
+(n = 176) 
+
+Sufentanil 
+(n = 41) 
+
+Remifentanil hydrochloride for injection 
+
+(n = 227) 
+
+Fentanyl 
+
+(n = 176) 
+
+Sufentanil 
+
+(n = 41) 
+
+Hypotension 
+
+18 (8%) 
+
+6 (3%) 
+
+7 (17%) 
+
+26 (11%) 
+
+6 (3%) 
+
+1 (2%) 
+
+Bradycardia 
+
+9 (4%) 
+
+5 (3%) 
+
+0 
+
+3 (1%) 
+
+1 (< 1%) 
+
+1 (2%) 
+
+Hypertension 
+
+3 (1%) 
+
+2 (1%) 
+
+2 (5%) 
+
+8 (4%) 
+
+6 (3%) 
+
+1 (2%) 
+
+Constipation 
+
+9 (4%) 
+
+1 (< 1%) 
+
+3 (7%) 
+
+0 
+
+0 
+
+1 (2%) 
+
+Muscle rigidity 
+
+2 (< 1%) 
+
+2 (1%) 
+
+0 
+
+5 (2%) 
+
+8 (5%) 
+
+0 
+
+Premature ventricular beats 
+
+1 (< 1%) 
+
+0 
+
+0 
+
+3 (1%) 
+
+1 (< 1%) 
+
+0 
+
+Myocardial ischemia 
+
+0 
+
+0 
+
+0 
+
+7 (3%) 
+
+8 (5%) 
+
+1 (2%) 
+
+Atrial fibrillation 
+
+0 
+
+0 
+
+0 
+
+7 (3%) 
+
+3 (2%) 
+
+1 (2%) 
+
+Decreased cardiac output 
+
+0 
+
+0 
+
+0 
+
+5 (2%) 
+
+1 (< 1%) 
+
+1 (2%) 
+
+Tachycardia 
+
+0 
+
+1 (< 1%) 
+
+0 
+
+4 (2%) 
+
+2 (1%) 
+
+0 
+
+Coagulation disorder 
+
+0 
+
+0 
+
+0 
+
+4 (2%) 
+
+0 
+
+1 (2%) 
+
+Arrhythmia 
+
+0 
+
+0 
+
+0 
+
+3 (1%) 
+
+0 
+
+0 
+
+Ventricular fibrillation 
+
+0 
+
+0 
+
+0 
+
+3 (1%) 
+
+1 (< 1%) 
+
+1 (2%) 
+
+Postoperative complication 
+
+0 
+
+0 
+
+0 
+
+3 (1%) 
+
+0 
+
+
+------------------------------------------------------------
+
+Remifentanil hydrochloride for injection has been studied in 342 pediatric patients in controlled clinical studies for maintenance of general anesthesia. In the pediatric population (birth to 12 years), the most commonly reported events were nausea, vomiting, and shivering.
+
+The frequencies of adverse events during general anesthesia with the recommended doses of Remifentanil hydrochloride for injection are given in Table 17. Each patient was counted once for each type of adverse event.
+
+
+------------------------------------------------------------
+
+There were no adverse events ≥ 1% for any treatment group during the maintenance period in the pediatric patient general anesthesia studies.
+
+
+------------------------------------------------------------
+
+Table 17: Adverse Events Reported in ≥ 1% of Pediatric Patients Receiving Remifentanil hydrochloride for injection in General Anesthesia Studies at the Recommended Doses a of Remifentanil hydrochloride for injection 
+
+Recovery 
+
+Follow-up b 
+
+Adverse Event 
+
+Remifentanil hydrochloride for injection 
+
+(n = 342) 
+
+Fentanyl 
+
+(n = 103) 
+
+Bupivacaine 
+
+(n = 86) 
+
+Remifentanil hydrochloride for injection 
+
+(n = 342) 
+
+Fentanyl 
+
+(n = 103) 
+
+Bupivacaine 
+
+(n = 86) 
+
+Vomiting 
+
+40 (12%) 
+
+9 (9%) 
+
+10 (12%) 
+
+56 (16%) 
+
+8 (8%) 
+
+12 (14%) 
+
+Nausea 
+
+23 (8%) 
+
+7 (7%) 
+
+1 (1%) 
+
+17 (6%) 
+
+6 (6%) 
+
+5 (6%) 
+
+Shivering 
+
+9 (3%) 
+
+0 
+
+0 
+
+0 
+
+0 
+
+0 
+
+Rhonchi 
+
+8 (3%) 
+
+2 (2%) 
+
+0 
+
+0 
+
+0 
+
+0 
+
+Postoperative complication 
+
+5 (2%) 
+
+2 (2%) 
+
+0 
+
+4 (1%) 
+
+0 
+
+0 
+
+Stridor 
+
+4 (1%) 
+
+2 (2%) 
+
+0 
+
+0 
+
+0 
+
+0 
+
+Cough 
+
+4 (1%) 
+
+1 (< 1%) 
+
+0 
+
+0 
+
+0 
+
+0 
+
+a See Table 2 for recommended doses.
+
+b In subjects receiving halothane (n = 22), 10 (45%) experienced vomiting.
+
+6.2 Postmarketing Experience
+
+------------------------------------------------------------
+
+  Pediatric Use : Remifentanil hydrochloride for injection has not been studied in pediatric patients for use as a postoperative analgesic or as an analgesic component of monitored anesthesia care. ( 8.4 )
+
+8.1 Pregnancy
+
+Risk Summary 
+
+
+------------------------------------------------------------
+
+Use of opioid analgesics for an extended period of time during pregnancy may cause neonatal opioid withdrawal syndrome. Available data with remifentanil hydrochloride in pregnant women are insufficient to inform a drug-associated risk for major birth defects and miscarriage. In animal reproduction studies, reduced fetal rat body weight and pup weights were reported at 2.2 times a human intravenous infusion of an induction dose of 1 mcg/kg with a maintenance dose of 2 mcg/kg/min for a surgical procedure lasting 3 hours. There were no malformations noted when remifentanil was administered via bolus injection to pregnant rats or rabbits during organogenesis at doses approximately 5 times and approximately equal, respectively, to a human intravenous infusion of an induction dose of 1 mcg/kg with a maintenance dose of 2 mcg/kg/min for a surgical procedure lasting 3 hours [ see Data 
+]. The estimated background risk of major birth defects and miscarriage for the indicated population is unknown. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2-4% and 15-20%, respectively.
+
+Clinical Considerations 
+
+Labor or Delivery 
+
+
+------------------------------------------------------------
+
+Opioids cross the placenta and may produce respiratory depression and psycho-physiologic effects in neonates. An opioid overdose reversal agent, such as naloxone or nalmefene, must be available for reversal of opioid-induced respiratory depression in the neonate. Remifentanil hydrochloride for injection is not recommended for use in pregnant women during or immediately prior to labor, when other analgesic techniques are more appropriate. Opioid analgesics, including Remifentanil hydrochloride for injection, can prolong labor through actions which temporarily reduce the strength, duration, and frequency of uterine contractions. However, this effect is not consistent and may be offset by an increased rate of cervical dilation, which tends to shorten labor. Monitor neonates exposed to opioid analgesics during labor for signs of excess sedation and respiratory depression.
+
+Data
+
+Data 
+
+Human Data 
+
+
+------------------------------------------------------------
+
+In a human clinical trial, the average maternal remifentanil concentrations were approximately twice those seen in the fetus. In some cases, however, fetal concentrations were similar to those in the mother. The umbilical arteriovenous ratio of remifentanil concentrations was approximately 30% suggesting metabolism of remifentanil in the neonate.
+
+Animal Data 
+
+Pregnant rats were treated from Gestation Day 6 to 15 with intravenous remifentanil doses of 0.5, 1.6, or 5 mg/kg/day (0.2, 0.7, or 2.2 times a human intravenous infusion of an induction dose of 1 mcg/kg with a maintenance dose of 2 mcg/kg/min based on body surface area for a surgical procedure lasting 3 hours based on body surface area, respectively). Reduced fetal weights were reported in the high dose group; however, no malformations were reported in surviving fetuses despite a non-dose dependent increase in maternal mortality.
+
+Pregnant rabbits were treated from Gestation Day 6 to 18 with intravenous remifentanil doses of 0.1, 0.5, or 0.8 mg/kg/day (0.09, 0.4, or 0.7 times a human intravenous infusion of an induction dose of 1 mcg/kg with a maintenance dose of 2 mcg/kg/min based on body surface area for a surgical procedure lasting 3 hours based on body surface area, respectively). No malformations were reported in surviving fetuses despite clear maternal toxicity (decreased food consumption and body weights and increased mortality in all treatment groups).
+
+Pregnant rats were treated from Gestation Day 6 to Lactation Day 21 with intravenous boluses of remifentanil 0.5, 1.6, or 5 mg/kg/day (0.2, 0.7, or 2.2 times a human intravenous infusion of an induction dose of 1 mcg/kg with a maintenance dose of 2 mcg/kg/min based on body surface area for a surgical procedure lasting 3 hours based on body surface area, respectively). Reduced birth weights were noted in the high-dose groups in the presence of maternal toxicity (increased mortality in all groups).
+
+8.2 Lactation
+
+------------------------------------------------------------
+
+8.4 Pediatric Use
+
+
+------------------------------------------------------------
+
+The efficacy and safety of Remifentanil hydrochloride for injection as an analgesic agent for use in the maintenance of general anesthesia in outpatient and inpatient pediatric surgery have been established in controlled clinical studies in pediatric patients from birth to 12 years [see Clinical Studies (14.4) ] . 
+
+
+------------------------------------------------------------
+
+The initial maintenance infusion regimen of Remifentanil hydrochloride for injection evaluated in pediatric patients from birth to 2 months of age was 0.4 mcg/kg/min, the approved adult regimen for use with N 2 O. The clearance rate observed in neonates was highly variable and on average was 2 times higher than in the young healthy adult population. Therefore, while a starting infusion rate of 0.4 mcg/kg/min may be appropriate for some neonates, an increased infusion rate may be necessary to maintain adequate surgical anesthesia, and additional bolus doses may be required. The individual dose for each patient should be carefully titrated. [See Clinical Pharmacology: Specific Populations: Pediatric Population (12.3) and Dosage and Administration, Table 2 and Maintenance of Anesthesia (2.2) .] 
+
+
+------------------------------------------------------------
+
+Remifentanil hydrochloride for injection has not been studied in pediatric patients for use as a postoperative analgesic or as an analgesic component of monitored anesthesia care.
+
+8.5 Geriatric Use
+
+Respiratory depression is the chief risk for elderly patients treated with opioids and has occurred after large initial doses were administered to patients who were not opioid-tolerant or when opioids were co-administered with other agents that depress respiration. Titrate the dosage of Remifentanil hydrochloride for injection slowly in geriatric patients and frequently reevaluate the patient for signs of central nervous system and respiratory depression [see Warnings and Precautions (5.2) ]. 
+
+
+------------------------------------------------------------
+
+Of the total number of subjects in clinical studies of Remifentanil hydrochloride for injection, 486 were 65 and over (age range 66 to 90 years). While the effective biological half-life of remifentanil is unchanged, elderly patients have been shown to be twice as sensitive as the younger population to the pharmacodynamic effects of remifentanil. The recommended starting dose of Remifentanil hydrochloride for injection should be decreased by 50% in patients over 65 years of age [see Clinical Pharmacology (12.3) and Dosage and Administration (2.2) ] . Titrate the dosage of Remifentanil hydrochloride for injection slowly in geriatric patients. [See Warnings and Precautions (5.5) .] 
+
+The clearance of remifentanil is reduced (approximately 25%) in the elderly (> 65 years of age) compared to young adults (average 25 years of age). However, remifentanil blood concentrations fall as rapidly after termination of administration in the elderly as in young adults.
+
+This drug is known to be substantially excreted by the kidney, and the risk of adverse reactions to this drug may be greater in patients with impaired renal function. Because elderly patients are more likely to have decreased renal function, care should be taken in dose selection, and it may be useful to monitor renal function.
+
+8.6 Use in Morbidly Obese Patients
+
+------------------------------------------------------------
+
+As for all potent opioids, caution is required with use in morbidly obese patients because of alterations in cardiovascular and respiratory physiology [see Dosage and Administration (2.2) ] . 
+
+8.7 Long-Term Use in the ICU
+
+No data are available on the long-term (longer than 16 hours) use of Remifentanil hydrochloride for injection as an analgesic in ICU patients.
+
+9 DRUG ABUSE AND DEPENDENCE
+
+------------------------------------------------------------
+
+Remifentanil hydrochloride for injection should not be rapidly reduced or abruptly discontinued in a physically-dependent patient [see Dosage and Administration (2) ]. If Remifentanil hydrochloride for injection is rapidly reduced or abruptly discontinued in a physically-dependent patient, a withdrawal syndrome may occur, typically characterized by restlessness, lacrimation, rhinorrhea, perspiration, chills, myalgia, and mydriasis. Other signs and symptoms also may develop, including irritability, anxiety, backache, joint pain, weakness, abdominal cramps, insomnia, nausea, anorexia, vomiting, diarrhea, or increased blood pressure, respiratory rate, or heart rate.
+
+Infants born to mothers physically dependent on opioids will also be physically dependent and may exhibit respiratory difficulties and withdrawal signs [see Use in Specific Populations (8.1) ] .
+
+10 OVERDOSAGE
+
+------------------------------------------------------------
+
+The minimum effective analgesic concentration will vary widely among patients, especially among patients who have been previously treated with opioid agonists [see Dosage and Administration (2.1 , 2.2) ] . The minimum effective analgesic concentration of remifentanil for any individual patient may increase over time due to an increase in pain, the development of a new pain syndrome and/or the development of analgesic tolerance.
+
+Concentration–Adverse Reaction Relationships 
+
+
+------------------------------------------------------------
+
+There is a relationship between increasing remifentanil plasma concentration and increasing frequency of dose-related opioid adverse reactions such as nausea, vomiting, CNS effects, and respiratory depression. In opioid-tolerant patients, the situation may be altered by the development of tolerance to opioid-related adverse reactions [see Dosage and Administration (2.1 , 2.2) ] .
+
+Hemodynamics 
+
+In premedicated patients undergoing anesthesia, 1-minute infusions of < 2 mcg/kg of Remifentanil hydrochloride for injection cause dose-dependent hypotension and bradycardia. While additional doses > 2 mcg/kg (up to 30 mcg/kg) do not produce any further decreases in heart rate or blood pressure, the duration of the hemodynamic change is increased in proportion to the blood concentrations achieved. Peak hemodynamic effects occur within 3 to 5 minutes of a single dose of Remifentanil hydrochloride for injection or an infusion rate increase. Glycopyrrolate, atropine, and vagolytic neuromuscular blocking agents attenuate the hemodynamic effects associated with Remifentanil hydrochloride for injection. When appropriate, bradycardia and hypotension can be reversed by reduction of the rate of infusion of Remifentanil hydrochloride for injection, or the dose of concurrent anesthetics, or by the administration of fluids or vasopressors.
+
+Respiration 
+
+Remifentanil hydrochloride for injection depresses respiration in a dose-related fashion. Unlike other fentanyl analogs, the duration of action of Remifentanil hydrochloride for injection at a given dose does not increase with increasing duration of administration, due to lack of drug accumulation. When Remifentanil hydrochloride for injection and alfentanil were dosed to equal levels of respiratory depression, recovery of respiratory drive after 3-hour infusions was more rapid and less variable with Remifentanil hydrochloride for injection (see Figure 1).
+
+[FIGURE OR TABLE SUPPLIED AS AN IMAGE - ITS CONTENT IS NOT IN THE TEXT OF THIS LABEL]
+
+------------------------------------------------------------
+
+Remifentanil hydrochloride for injection is synergistic with the activity of hypnotics (propofol and thiopental), inhaled anesthetics, and benzodiazepines [see Clinical Studies (14.1) , Warnings and Precautions (5) , and Dosage and Administration (2) ] .
+
+Age 
+
+
+------------------------------------------------------------
+
+The pharmacodynamic activity of Remifentanil hydrochloride for injection (as measured by the EC 50 for development of delta waves on the EEG) increases with increasing age. The EC 50 of remifentanil for this measure was 50% less in patients over 65 years of age when compared to healthy volunteers (25 years of age) [see Dosage and Administration (2.2) ] .
+
+Sex 
+
+No differences have been shown in the pharmacodynamic activity (as measured by the EEG) of Remifentanil hydrochloride for injection between men and women.
+
+Drug Interactions 
+
+In animals the duration of muscle paralysis from succinylcholine is not prolonged by remifentanil.
+
+Intraocular Pressure 
+
+There was no change in intraocular pressure after the administration of Remifentanil hydrochloride for injection prior to ophthalmic surgery under monitored anesthesia care.
+
+Cerebrodynamics 
+
+Under isoflurane-nitrous oxide anesthesia (PaCO 2 < 30 mmHg), a 1-minute infusion of Remifentanil hydrochloride for injection (0.5 or 1.0 mcg/kg) produced no change in intracranial pressure. Mean arterial pressure and cerebral perfusion decreased as expected with opioids. In patients receiving Remifentanil hydrochloride for injection and nitrous oxide anesthesia, cerebrovascular reactivity to carbon dioxide remained intact. In humans, no epileptiform activity was seen on the EEG (n = 44) at remifentanil doses up to 8 mcg/kg/min.
+
+Renal Dysfunction 
+
+The pharmacodynamics of Remifentanil hydrochloride for injection (ventilatory response to hypercarbia) are unaltered in patients with end stage renal disease (creatinine clearance < 10 mL/min).
+
+Hepatic Dysfunction 
+
+The pharmacodynamics of Remifentanil hydrochloride for injection (ventilatory response to hypercarbia) are unaltered in patients with severe hepatic dysfunction awaiting liver transplant.
+
+figure-1 
+
+12.3 Pharmacokinetics
+
+------------------------------------------------------------
+
+Age: Pediatric Population 
+
+
+------------------------------------------------------------
+
+In pediatric patients, 5 days to 17 years of age (n = 47), the clearance and volume of distribution of remifentanil were increased in younger children and declined to young healthy adult values by age 17. The average clearance of remifentanil in neonates (less than 2 months of age) was approximately 90.5 ± 36.8 mL/min/kg (mean ± SD) while in adolescents (13 to 16 years) this value was 57.2 ± 21.1 mL/min/kg. The total (steady-state) volume of distribution in neonates was 452 ± 144 mL/kg versus 223 ± 30.6 mL/kg in adolescents. The half-life of remifentanil was the same in neonates and adolescents. Clearance of remifentanil was maintained at or above normal adult values in patients 5 days to 17 years of age. 
+
+Sex 
+
+There is no significant difference in the pharmacokinetics of remifentanil in male and female patients after correcting for differences in weight. 
+
+Hepatic Impairment 
+
+The pharmacokinetics of remifentanil and its carboxylic acid metabolite are unchanged in patients with severe hepatic impairment. 
+
+Renal Impairment 
+
+The pharmacokinetic profile of Remifentanil hydrochloride for injection is not changed in patients with end stage renal disease (creatinine clearance < 10 mL/min). In anephric patients, the half-life of the carboxylic acid metabolite increases from 90 minutes to 30 hours. The metabolite is removed by hemodialysis with a dialysis extraction ratio of approximately 30%. 
+
+Obesity 
+
+There is no difference in the pharmacokinetics of remifentanil in non-obese versus obese (greater than 30% over IBW) patients when normalized to IBW. 
+
+Cardiopulmonary Bypass (CPB) 
+
+Remifentanil clearance is reduced by approximately 20% during hypothermic CPB. 
+
+Drug Interaction Studies 
+
+Remifentanil clearance is not altered by concomitant administration of thiopental, isoflurane, propofol, or temazepam during anesthesia. In vitro studies with atracurium, mivacurium, esmolol, echothiophate, neostigmine, physostigmine, and midazolam revealed no inhibition of remifentanil hydrolysis in whole human blood by these drugs. 
+
+figure-2 
+
+13 NONCLINICAL TOXICOLOGY
+
+------------------------------------------------------------
+
+Remifentanil hydrochloride for injection was evaluated in 3,341 patients undergoing general anesthesia (n = 2,706) and monitored anesthesia care (n = 639). These patients were evaluated in the following settings: inpatient (n = 2,079) which included cardiovascular (n = 426), and neurosurgical (n = 61), and outpatient (n = 1,349). Four-hundred and eighty-six (486) elderly patients (age range 66 to 90 years) and 410 pediatric patients (age range birth to 12 years) received Remifentanil hydrochloride for injection. Of the general anesthesia patients, 682 also received Remifentanil hydrochloride for injection as an IV analgesic agent during the immediate postoperative period. 
+
+14.1 Induction and Maintenance of General Anesthesia - Inpatient/Outpatient
+
+The efficacy of Remifentanil hydrochloride for injection was investigated in 1,562 patients in 15 randomized, controlled trials as the analgesic component for the induction and maintenance of general anesthesia. Eight of these studies compared Remifentanil hydrochloride for injection to alfentanil and two studies compared Remifentanil hydrochloride for injection to fentanyl. In these studies, doses of Remifentanil hydrochloride for injection up to the ED 90 were compared to recommended doses (approximately ED 50 ) of alfentanil or fentanyl. 
+
+Induction of Anesthesia 
+
+Remifentanil hydrochloride for injection was administered with isoflurane, propofol, or thiopental for the induction of anesthesia (n = 1,562). The majority of patients (80%) received propofol as the concurrent agent. Remifentanil hydrochloride for injection reduced the propofol and thiopental requirements for loss of consciousness. Compared to alfentanil and fentanyl, a higher relative dose of Remifentanil hydrochloride for injection resulted in fewer responses to intubation (see Table 19). Overall, hypotension occurred in 5% of patients receiving Remifentanil hydrochloride for injection compared to 2% of patients receiving the other opioids. 
+
+Remifentanil hydrochloride for injection has been used as a primary agent for the induction of anesthesia; however, it should not be used as a sole agent because loss of consciousness cannot be assured and because of a high incidence of apnea, muscle rigidity, and tachycardia. The administration of an induction dose of propofol or thiopental or a paralyzing dose of a muscle relaxant prior to or concurrently with Remifentanil hydrochloride for injection during the induction of anesthesia markedly decreased the incidence of muscle rigidity from 20% to < 1%.
+
+Table 19: Response to Intubation (Propofol/Opioid Induction a ) 
+
+Opioid 
+
+Treatment 
+
+Group/ 
+
+(No. of Patients) 
+
+Initial Dose (mcg/kg) 
+
+Pre-Intubation Infusion Rate (mcg/kg/min) 
+
+No. (%) 
+
+Muscle 
+
+Rigidity 
+
+No. (%) 
+
+Hypotension 
+
+During Induction 
+
+No. (%) Response to Intubation 
+
+Study 1: 
+
+Remifentanil hydrochloride for injection (35) 
+
+1 
+
+0.1 
+
+1 (3%) 
+
+0 
+
+27 (77%) 
+
+Remifentanil hydrochloride for injection (35) 
+
+1 
+
+0.4 
+
+3 (9%) 
+
+0 
+
+11 (31%) b 
+
+Alfentanil (35) 
+
+20 
+
+1.0 
+
+2 (6%) 
+
+0 
+
+26 (74%) 
+
+Study 2: 
+
+Remifentanil hydrochloride for injection (116)
+
+1
+
+0.5
+
+9 (8%) 
+
+5 (4%) 
+
+17 (15%) b 
+
+Alfentanil (118)
+
+25
+
+1.0
+
+6 (5%) 
+
+5 (4%) 
+
+33 (28%) 
+
+Study 3: 
+
+Remifentanil hydrochloride for injection (134)
+
+1
+
+0.5
+
+2 (1%) 
+
+4 (3%) 
+
+25 (19%) 
+
+Alfentanil (66) 
+
+20
+
+2.0
+
+0
+
+0
+
+19 (29%) 
+
+Study 4: 
+
+Remifentanil hydrochloride for injection (98)
+
+1
+
+0.2
+
+11 (11%) b 
+
+2 (2%) 
+
+35 (36%) 
+
+Remifentanil hydrochloride for injection (91)
+
+2 c 
+
+0.4
+
+11 (12%) b 
+
+2 (2%) 
+
+12 (13%) b 
+
+Fentanyl (97) 
+
+3
+
+NA
+
+------------------------------------------------------------
+
+14.4 Pediatric Anesthesia
+
+
+------------------------------------------------------------
+
+Remifentanil hydrochloride for injection has been evaluated for maintenance of general anesthesia in 410 pediatric patients from birth to 12 years undergoing inpatient and outpatient procedures. Four clinical studies have been performed. 
+
+Study 1, an open-label, randomized, controlled clinical trial (n = 129), compared Remifentanil hydrochloride for injection (n = 68) with alfentanil (n = 19), isoflurane (n = 22), or propofol (n = 20) in children 2 to 12 years of age undergoing strabismus surgery. After induction of anesthesia which included the administration of atropine, Remifentanil hydrochloride for injection was administered as an initial infusion of 1 mcg/kg/min with 70% nitrous oxide. The infusion rate required during maintenance of anesthesia was 0.73 to 1.95 mcg/kg/min. Time to extubation and to purposeful movement was a median of 10 minutes (range 1 to 24 minutes). 
+
+Study 2, a double-blind, randomized, controlled trial (n = 222), compared Remifentanil hydrochloride for injection (n = 119) to fentanyl (n = 103) in children 2 to 12 years of age undergoing tonsillectomy with or without adenoidectomy. After induction of anesthesia, patients received a 0.25 mcg/kg/min infusion of Remifentanil hydrochloride for injection or fentanyl by IV bolus with nitrous oxide/oxygen (2:1) and either halothane or sevoflurane for maintenance of anesthesia. The mean infusion rate required during maintenance of anesthesia was 0.3 mcg/kg/min (range 0.2 to 1.3 mcg/kg/min). The continuous infusion rate was decreased to 0.05 mcg/kg/min approximately 10 minutes prior to the end of surgery. Time to spontaneous purposeful movement was a median of 8 minutes (range 1 to 19 minutes). Time to extubation was a median of 9 minutes (range 2 to 19 minutes). 
+
+Study 3, an open-label, randomized, controlled trial (n = 271), compared Remifentanil hydrochloride for injection (n = 185) with a regional anesthetic technique (n = 86) in children 1 to 12 years of age undergoing major abdominal, urological, or orthopedic surgery. Patients received a 0.25 mcg/kg/min infusion of Remifentanil hydrochloride for injection following a 1.0 mcg/kg bolus or bupivacaine by epidural infusion, along with isoflurane and nitrous oxide after the induction of anesthesia. The mean infusion rate required during maintenance of anesthesia was 0.25 mcg/kg/min (range 0 to 0.75 mcg/kg/min). Both treatments were effective in attenuating responses to skin incision during surgery. The hemodynamic profile of the Remifentanil hydrochloride for injection group was consistent with an opioid-based general anesthetic technique. Time to spontaneous purposeful movement was a median of 15 minutes (range, 2 to 75 minutes) in the remifentanil group. Time to extubation was a median of 13 minutes (range, 4 to 31 minutes) in the remifentanil group. 
+
+
+------------------------------------------------------------
+
+Study 4, an open-label, randomized, controlled trial (n = 60), compared Remifentanil hydrochloride for injection (n = 38) with halothane (n = 22) in ASA 1 or 2, full term neonates and infants ≤ 8 weeks of age weighing at least 2500 grams who were undergoing pyloromyotomy. After induction of anesthesia, which included the administration of atropine, patients received 0.4 mcg/kg/min of Remifentanil hydrochloride for injection or 0.4% halothane with 70% nitrous oxide for initial maintenance of anesthesia and then both agents were adjusted according to clinical response. Bolus doses of 1 mcg/kg administered over 30 to 60 seconds were used to treat brief episodes of hypertension and tachycardia, and infusion rates were increased by 50% to treat sustained hypertension and tachycardia. The range of infusion rates of Remifentanil hydrochloride for injection required during maintenance of anesthesia was 0.4 to 1 mcg/kg/min. 
+
+Seventy-one percent (71%) of Remifentanil hydrochloride for injection patients required supplementary boluses or rate increases from the starting dose of 0.4 mcg/kg/min to treat hypertension, tachycardia, movement or somatic signs of light anesthesia. Twenty-four percent of the patients required an increase from the initial rate of 0.4 mcg/kg/min prior to incision and 26% of patients required an infusion rate between 0.8 and 1.0 mcg/kg/min, most often during gastric manipulation. The continuous infusion rate was decreased to 0.05 mcg/kg/min approximately 10 minutes before the end of surgery. 
+
+In the Remifentanil hydrochloride for injection group, median time from discontinuation of anesthesia to spontaneous purposeful movement was 6.5 minutes (range, 1 to 13 minutes) and median time to extubation was 8.5 minutes (range, 1 to 14 minutes). 
+
+
+------------------------------------------------------------
+
+The initial maintenance infusion regimen of Remifentanil hydrochloride for injection evaluated in pediatric patients from birth to 2 months of age was 0.4 mcg/kg/min, the approved adult regimen for use with N 2 O. The clearance rate observed in the neonatal population was highly variable and on average was two times higher than in the young healthy adult population. [See Clinical Pharmacology: Specific Populations: Pediatric Population (12.3) and Dosage and Administration, Table 2 (2.2) .] 
+
+
+------------------------------------------------------------
+
+No pediatric patients receiving Remifentanil hydrochloride for injection required naloxone during the immediate postoperative recovery period.
+
+14.5 Coronary Artery Bypass Surgery
+
+Remifentanil hydrochloride for injection was originally administered to 225 subjects undergoing elective CABG surgery in two dose-ranging studies without active comparators. Subsequently, two double-blind, double-dummy clinical studies (N = 426) evaluated Remifentanil hydrochloride for injection (n = 236) at recommended doses versus active comparators (n = 190).
+
+The first comparator study, a multi-center, randomized, double-blind, double-dummy, parallel-group study (N = 369), compared Remifentanil hydrochloride for injection (n = 201) with fentanyl (n = 168) in adult patients undergoing elective CABG surgery. Subjects received 1 to 3 mg midazolam and 0.05 mg/kg morphine IV as premedication. Anesthesia was induced with propofol 0.5 mg/kg (higher doses administered with Remifentanil hydrochloride for injection were associated with excessive hypotension) over one minute plus 10-mg boluses every 10 seconds until loss of consciousness followed by either cisatracurium 0.2 mg/kg or vecuronium 0.15 mg/kg. Patients randomized to Remifentanil hydrochloride for injection received a 1 mcg/kg/min infusion of Remifentanil hydrochloride for injection followed by a placebo bolus administered over 3 minutes. In the active control group, a placebo IV infusion was started and a fentanyl bolus 10 mcg/kg was administered over 3 minutes. All subjects received isoflurane titrated initially to end tidal concentration of 0.5%. During maintenance, the group randomized to Remifentanil hydrochloride for injection received as needed 0.5-1 mcg/kg/min IV rate increases (to a maximum of 4 mcg/kg/min) of Remifentanil hydrochloride for injection and 1 mcg/kg IV boluses of Remifentanil hydrochloride for injection. The active control group received 2 mcg/kg IV boluses of fentanyl and increases in placebo IV infusion rate. 
+
+The second comparator study, a multi-center, double-blind, randomized, parallel group study (N = 57), compared Remifentanil hydrochloride for injection (n = 35) to fentanyl (n = 22) in adult patients undergoing elective CABG surgery with poor left ventricular function (ejection fraction < 0.35). Subjects received oral lorazepam 40 mcg/kg as premedication. Anesthesia was induced using etomidate until loss of consciousness, followed by a low-dose propofol infusion (3 mg/kg/hr) and pancuronium 0.15 mg/kg. Subjects in the group administered Remifentanil hydrochloride for injection received a placebo bolus dose and a continuous infusion of Remifentanil hydrochloride for injection 1 mcg/kg/min and subjects in the fentanyl group received a bolus loading dose of 15 mcg/kg and placebo continuous infusion. During maintenance, supplemental bolus doses of Remifentanil hydrochloride for injection (0.5 mcg/kg) and infusion rate increases of 0.5 to 1 mcg/kg/min (maximum rate allowed was 4 mcg/kg/min) of Remifentanil hydrochloride for injection were administered to one group; while the fentanyl group was given intermittent maintenance bolus doses of 2 mcg/kg and increases in the placebo infusion rate. 
+
+In these two studies, using a high dose opioid technique with Remifentanil hydrochloride for injection as a component of a balanced or total intravenous anesthetic regimen, the remifentanil regimen effectively attenuated response to maximal sternal spread generally better than the dose and regimen studied for the active control (fentanyl). While this provides evidence for the efficacy of remifentanil as an analgesic in this setting, caution must be exercised in interpreting these results as evidence of superiority of remifentanil over the active control, since these studies did not make any attempt to evaluate and compare the optimal analgesic doses of either drug in this setting. 
+
+14.6 Neurosurgery

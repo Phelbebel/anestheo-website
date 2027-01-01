@@ -1,0 +1,464 @@
+DRUG       : morphine
+SOURCE     : DailyMed (FDA Structured Product Label)
+LABEL      : MORPHINE SULFATE INJECTION, SOLUTION [HOSPIRA, INC.]
+SET ID     : be420e8b-bcb0-49b5-bb4d-1df8b9959809
+PUBLISHED  : Oct 16, 2026
+DOCUMENT   : HUMAN PRESCRIPTION DRUG LABEL
+URL        : https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be420e8b-bcb0-49b5-bb4d-1df8b9959809
+RETRIEVED  : 2026-12-20
+REJECTED   : MORPHINE SULFATE EXTENDED RELEASE (MORPHINE SULFATE) TABLET, FILM COATED, EXTENDED RELEASE [AMERICAN HEALTH PACKAGING]  [excluded product or form] | MORPHINE SULFATE TABLET [ASCEND LABORATORIES, LLC]  [excluded product or form] | MORPHINE SULFATE CAPSULE, EXTENDED RELEASE [ACTAVIS PHARMA, INC.]  [excluded product or form] | MORPHINE SULFATE TABLET, EXTENDED RELEASE [SPECGX LLC]  [excluded product or form] | MORPHINE SULFATE SOLUTION [PRECISION DOSE, INC.]  [not identified as a parenteral product] | MORPHINE SULFATE SOLUTION [PRECISION DOSE, INC.]  [not identified as a parenteral product]
+
+================================================================
+
+Dosage and Administration ( 2.4 )
+
+12/2025
+
+Warnings and Precautions ( 5.1 , 5.2 , 5.3 , 5.12 , 5.14 )
+
+12/2025
+
+WARNING: SERIOUS AND LIFE‑THREATENING RISKS FROM USE OF MORPHINE SULFATE INJECTION 
+
+------------------------------------------------------------
+
+Advise pregnant women using opioids for an extended period of time of the risk of Neonatal Opioid Withdrawal Syndrome, which may be life-threatening if not recognized and treated. Ensure that management by neonatology experts will be available at delivery. ( 5.4 ) 
+
+Addiction, Abuse, and Misuse 
+
+Because the use of Morphine Sulfate Injection exposes patients and other users to the risks of opioid addiction, abuse, and misuse, which can lead to overdose and death, assess each patient's risk prior to prescribing and reassess all patients regularly for the development of these behaviors and conditions [see Warnings and Precautions (5.1) ] . 
+
+Life-Threatening Respiratory Depression 
+
+Serious, life-threatening, or fatal respiratory depression may occur with use of Morphine Sulfate Injection, especially during initiation or following a dosage increase. To reduce the risk of respiratory depression, proper dosing and titration of ‎Morphine Sulfate Injection are essential‎ [see Warnings and Precautions (5.2) ]. 
+
+Risks from Concomitant Use with Benzodiazepines or Other CNS Depressants 
+
+Concomitant use of opioids with benzodiazepines or other central nervous system (CNS) depressants, including alcohol, may result in profound sedation, respiratory depression, coma, and death. Reserve concomitant prescribing of Morphine Sulfate Injection and benzodiazepines or other CNS depressants for use in patients for whom alternative treatment options are inadequate [see Warnings and Precautions (5.3) , Drug Interactions (7) ] . 
+
+
+------------------------------------------------------------
+
+Neonatal Opioid Withdrawal Syndrome (NOWS) 
+
+Advise pregnant women using opioids 
+
+
+------------------------------------------------------------
+
+for an extended period of time of the risk of Neonatal Opioid Withdrawal Syndrome, which may be life-threatening if not recognized and treated. Ensure that management by neonatology experts ‎will be available at delivery [see Warnings and Precautions (5.4) ] . 
+
+1 INDICATIONS AND USAGE
+
+Morphine Sulfate Injection is indicated for the management of pain severe enough to require an opioid analgesic and for which alternative treatments are inadequate.
+
+Morphine Sulfate Injection is an opioid agonist indicated for the management of pain severe enough to require an opioid analgesic and for which alternative treatments are inadequate. ( 1 )
+
+Limitations of Use 
+
+Because of the risks of addiction, abuse, misuse, overdose, and death, which can occur at any dosage or duration and persist over the course of therapy, reserve opioid analgesics, including Morphine Sulfate Injection, for use in patients for whom alternative treatment options are ineffective, not tolerated, or would be otherwise inadequate to provide sufficient management of pain.‎ ( 1 , 5.1 )
+
+Limitations of Use: 
+
+Because of the risks of addiction, abuse, misuse, overdose, and death , which can occur at any dosage or duration and persist over the course of therapy 
+[see Warnings and Precautions (5.1) ] , reserve opioid analgesics, including Morphine Sulfate Injection , for use in patients for whom alternative treatment options are ineffective, not tolerated, or would be otherwise inadequate to provide sufficient management of pain. 
+
+
+------------------------------------------------------------
+
+2 DOSAGE AND ADMINISTRATION
+
+• Morphine Sulfate Injection should be prescribed only by healthcare ‎professionals who are knowledgeable about the use of opioids and how ‎to mitigate the associated risks. ( 2.1 )‎
+
+• Use the lowest effective dosage for the shortest duration of time consistent with individual patient treatment goals. Reserve titration to higher ‎doses of Morphine Sulfate Injection for patients in whom lower doses are ‎insufficiently effective and in whom the expected benefits of using a ‎higher dose opioid clearly outweigh the substantial risks. ( 2.1 , 5 )
+
+• Many acute pain conditions (e.g., the pain that occurs with a number ‎of surgical procedures or acute musculoskeletal injuries) require no ‎more than a few days of an opioid analgesic. Clinical guidelines on ‎opioid prescribing for some acute pain conditions are available. ( 2.1 )‎
+
+• Initiate the dosing regimen for each patient ‎individually, taking into account the patient’s underlying cause and ‎severity of pain, prior analgesic treatment and response, and risk ‎factors for addiction, abuse, and misuse. ( 2.1 , 5.1 )‎
+
+• Respiratory depression can occur at any time during opioid therapy, ‎especially when initiating and following dosage increases with ‎Morphine Sulfate Injection. Consider this risk when selecting an initial ‎dose and when making dose adjustments. ( 2.1 , 5.2 )‎
+
+• 
+Direct Intravenous Injection: The usual starting dose in adults is 0.1 mg to 0.2 mg per kg every 4 hours as needed for pain management. ( 2.2 )
+
+• Periodically reassess patients receiving Morphine Sulfate Injection to evaluate the continued need for opioid analgesics to maintain pain control, for the signs or symptoms of adverse reactions, and for the development of addiction, abuse, or misuse. ( 2.3 )
+
+• Do not rapidly reduce or abruptly discontinue Morphine Sulfate Injection in a physically-dependent patient. ( 2.4 , 5.14 )
+
+
+------------------------------------------------------------
+
+2.1 Important Dosage and Administration Instructions
+
+• Morphine Sulfate Injection is for intravenous administration.
+
+• Morphine Sulfate Injection is available in five concentrations as Carpuject™ cartridges for use with the Carpuject Holder ONLY, and in four concentrations as NexJect™ syringes for intravenous administration. Dosing errors can result in accidental overdose and death. Avoid dosing errors that may result from confusion between mg and mL and confusion with morphine injections of different concentrations when prescribing, dispensing, and administering Morphine Sulfate Injection. Ensure that the dose is communicated and dispensed accurately.
+
+• Morphine Sulfate Injection should be prescribed only by healthcare ‎professionals who are knowledgeable about the use of opioids and how ‎to mitigate the associated risks.
+
+• Use the lowest effective dosage for the shortest duration of time consistent with individual patient treatment goals [see Warnings and Precautions (5) ] . Because the risk of overdose increases as opioid doses ‎increase, reserve titration to higher doses of Morphine Sulfate Injection for ‎patients in whom lower doses are insufficiently effective and in whom the ‎expected benefits of using a higher dose opioid clearly outweigh the ‎substantial risks.‎
+
+• Many acute pain conditions (e.g., the pain that occurs with a number ‎of surgical procedures or acute musculoskeletal injuries) require no ‎more than a few days of an opioid analgesic. Clinical guidelines on ‎opioid prescribing for some acute pain conditions are available.‎
+
+• There is variability in the opioid analgesic dose and duration needed to ‎adequately manage pain due both to the cause of pain and to ‎individual patient factors. Initiate the dosing regimen for each patient individually, taking into account the patient's underlying cause and severity of pain, prior analgesic treatment and response, and risk factors for addiction, abuse, and misuse [see Warnings and Precautions (5.1) ] .
+
+• Respiratory depression can occur at any time during opioid therapy, especially when initiating and following dosage increases with Morphine Sulfate Injection. Consider this risk when selecting an initial dose and when making dose adjustments [see Warnings and Precautions (5.2) ] .
+
+• Morphine must be injected slowly; rapid intravenous administration may result in chest wall rigidity.
+
+• Inspect Morphine Sulfate Injection for particulate matter and discoloration prior to administration. Do not use if color is darker than pale yellow, if it is discolored in any other way, or if it contains a precipitate.
+
+2.2 Initial Dosage
+
+------------------------------------------------------------
+
+3 DOSAGE FORMS AND STRENGTHS
+
+
+------------------------------------------------------------
+
+Morphine Sulfate Injection, USP is a sterile, nonpyrogenic solution of morphine sulfate, free of antioxidants and preservatives to be administered by the intravenous route, available in the following dosage forms and strengths:
+
+• Single-dose ‎Carpuject™ Cartridges to be used ONLY with Carpuject™ Holders 2 mg/mL, 4 mg/mL, 8 mg/mL, 10 mg/mL, and 15 mg/mL
+
+• Single-dose ‎NexJect™ Syringes 2 mg/mL, 4 mg/mL, 8 mg/mL, and 10 mg/mL
+
+• Injectable for intravenous administration, Carpuject™ Single-dose Cartridges with Luer Lock for the Carpuject™ Syringe System for use ONLY with the Carpuject Holder: 2 mg/mL, 4 mg/mL, 8 mg/mL, 10 mg/mL, and 15 ‎mg/mL. ( 3 )‎
+
+• Injectable for intravenous administration, NexJect™ Single-dose Prefilled Syringe with Luer Lock: 2 mg/mL, 4 mg/mL, 8 mg/mL, and 10 mg/mL. ( 3 )‎
+
+
+------------------------------------------------------------
+
+4 CONTRAINDICATIONS
+
+Morphine Sulfate Injection is contraindicated in patients with:
+
+• Significant respiratory depression [see Warnings and Precautions (5.2) ] 
+
+• Acute or severe bronchial asthma in an unmonitored setting or in the absence of resuscitative equipment [see 
+
+Warnings and Precautions (5.7) 
+
+] 
+
+• Concurrent use of monoamine oxidase inhibitors (MAOIs) or use of MAOIs within the last 14 days [see 
+
+Warnings and Precautions (5.8) 
+
+] 
+
+• Known or suspected gastrointestinal obstruction, including paralytic ileus [see 
+
+Warnings and Precautions (5.12) 
+
+] 
+
+• Hypersensitivity to morphine (e.g., anaphylaxis) [see Adverse Reactions (6) ] 
+
+• Significant respiratory depression. ( 4 )
+
+• Acute or severe bronchial asthma in an unmonitored setting or in absence of resuscitative equipment. ( 4 )
+
+• Concurrent use of monoamine oxidase inhibitors (MAOIs) or use of MAOIs within the last 14 days. ( 4 )
+
+• Known or suspected gastrointestinal obstruction, including paralytic ileus. ( 4 )
+
+• Hypersensitivity to morphine. ( 4 )
+
+5 WARNINGS AND PRECAUTIONS
+
+------------------------------------------------------------
+
+To reduce the risk of respiratory depression, proper dosing and titration of Morphine Sulfate Injection are essential [see Dosage and Administration (2.3) ] . Overestimating the Morphine Sulfate Injection dosage when converting patients from another opioid product can result in a fatal overdose with the first dose.
+
+
+------------------------------------------------------------
+
+Opioids can cause sleep-related breathing disorders including central sleep apnea (CSA) and sleep-related hypoxemia. Opioid use increases the risk of CSA in a dose-dependent fashion. In patients who present with CSA, consider decreasing the opioid dosage using best practices for opioid taper [see Dosage and Administration (2.3) ] .
+
+5.3 Risks from Concomitant Use with Benzodiazepines or Other Central Nervous System Depressants 
+
+Profound sedation, respiratory depression, coma, and death may result from the concomitant use of Morphine Sulfate Injection with benzodiazepines and/or other CNS depressants, including alcohol (e.g., non-benzodiazepine sedatives/hypnotics, anxiolytics, tranquilizers, muscle relaxants, general anesthetics, antipsychotics, gabapentinoids [gabapentin or pregabalin], and other opioids). Because of these risks, reserve concomitant prescribing of these drugs for use in patients for whom alternative treatment options are inadequate.
+
+Observational studies have demonstrated that concomitant use of opioid analgesics and benzodiazepines increases the risk of drug-related mortality compared to use of opioid analgesics alone. Because of similar pharmacological properties, it is reasonable to expect similar risk with the concomitant use of other CNS depressant drugs with opioid analgesics [see Drug Interactions (7) ] .
+
+If the decision is made to prescribe a benzodiazepine or other CNS depressant concomitantly with an opioid analgesic, prescribe the lowest effective dosages and minimum durations of concomitant use. In patients already receiving an opioid analgesic, prescribe a lower initial dose of the benzodiazepine or other CNS depressant than indicated in the absence of an opioid, and titrate based on clinical response. If an opioid analgesic is initiated in a patient already taking a benzodiazepine or other CNS depressant, prescribe a lower initial dose of the opioid analgesic, and titrate based on clinical response. Monitor patients closely for signs and symptoms of respiratory depression and sedation.
+
+Advise both patients and caregivers about the risks of respiratory depression and sedation when Morphine Sulfate Injection is used with benzodiazepines or other CNS depressants (including alcohol and illicit drugs). Advise patients not to drive or operate heavy machinery until the effects of concomitant use of the benzodiazepine or other CNS depressant have been determined. Screen patients for risk of substance use disorders, including opioid abuse and misuse, and warn them of the risk for overdose and death associated with the use of additional CNS depressants including alcohol and illicit drugs [see Drug Interactions (7) ] .
+
+
+------------------------------------------------------------
+
+5.4 Neonatal Opioid Withdrawal Syndrome
+
+
+------------------------------------------------------------
+
+Use of Morphine Sulfate Injection for an extended period of time during pregnancy can result in withdrawal in the neonate. Neonatal opioid withdrawal syndrome, unlike opioid withdrawal syndrome in adults, may be life-threatening if not recognized and treated, and requires management according to protocols developed by neonatology experts. Observe newborns for signs of neonatal opioid withdrawal syndrome and manage accordingly. Advise pregnant women using opioids for an extended period of time of the risk of neonatal opioid withdrawal syndrome and ensure that management by neonatology experts will be available at delivery [see Use in Specific Populations (8.1) ] .
+
+5.5 Cardiovascular Instability 
+
+While low doses of intravenously administered morphine have little effect on cardiovascular stability, high doses are excitatory, resulting from sympathetic hyperactivity and increase in circulatory catecholamines. Have naloxone injection and resuscitative equipment immediately available for use in case of life-threatening or intolerable side effects and whenever morphine therapy is being initiated.
+
+5.6 Opioid-Induced Hyperalgesia and Allodynia 
+
+------------------------------------------------------------
+
+Cases of OIH have been reported, both with short-term and longer-term use of opioid analgesics. Though the mechanism of OIH is not fully understood, multiple biochemical pathways have been implicated. Medical literature suggests a strong biologic plausibility between opioid analgesics and OIH and allodynia. If a patient is suspected to be experiencing OIH, carefully consider appropriately decreasing the dose of the current opioid analgesic or opioid rotation (safely switching the patient to a different opioid moiety) [see Dosage and Administration (2.4) ; Warnings and Precautions (5.14) ] .
+
+5.7 Life-Threatening Respiratory Depression in Patients with Chronic Pulmonary Disease or in Elderly, Cachectic, or Debilitated Patients
+
+The use of Morphine Sulfate Injection in patients with acute or severe bronchial asthma in an unmonitored setting or in the absence of resuscitative equipment is contraindicated.
+
+Patients with Chronic Pulmonary Disease: Morphine Sulfate Injection-treated patients with significant chronic obstructive pulmonary disease or cor pulmonale, and those with a substantially decreased respiratory reserve, hypoxia, hypercapnia, or pre-existing respiratory depression are at increased risk of decreased respiratory drive including apnea, even at recommended dosages of Morphine Sulfate Injection [see Warnings and Precautions (5.2) ] .
+
+Elderly, Cachectic, or Debilitated Patients: Life-threatening respiratory depression is more likely to occur in elderly, cachectic, or debilitated patients because they may have altered pharmacokinetics or altered clearance compared to younger, healthier patients [see Warnings and Precautions (5.2) ] .
+
+Monitor such patients closely, particularly when initiating and titrating Morphine Sulfate Injection and when Morphine Sulfate Injection is given concomitantly with other drugs that depress respiration [see Warnings and Precautions (5.2) ] . Alternatively, consider the use of non-opioid analgesics in these patients.
+
+5.8 Interaction with Monoamine Oxidase Inhibitors
+
+------------------------------------------------------------
+
+When discontinuing Morphine Sulfate Injection in a physically-dependent patient, gradually taper the dosage [see Dosage and Administration (2.4) ] . Do not rapidly reduce or abruptly discontinue Morphine Sulfate Injection in these patients [see Drug Abuse and Dependence (9.3) ] .
+
+5.15 Risks of Driving and Operating Machinery
+
+Morphine Sulfate Injection may impair the mental or physical abilities needed to perform potentially hazardous activities such as driving a car or operating machinery. Warn patients not to drive or operate dangerous machinery unless they are tolerant to the effects of Morphine Sulfate Injection and know how they will react to the medication.
+
+6 ADVERSE REACTIONS
+
+------------------------------------------------------------
+
+• Neonatal Opioid Withdrawal Syndrome [see 
+
+Warnings and Precautions (5.4) 
+
+] 
+
+• Cardiovascular Instability [see Warnings and Precautions (5.5) ] 
+
+• Opioid-Induced Hyperalgesia and Allodynia [see Warnings and Precautions (5.6) ] 
+
+• Adrenal Insufficiency [see 
+
+Warnings and Precautions (5.9) 
+
+] 
+
+• Severe Hypotension [see 
+
+Warnings and Precautions (5.10) 
+
+] 
+
+• Gastrointestinal Adverse Reactions [see 
+
+Warnings and Precautions (5.12) 
+
+] 
+
+• Seizures [see 
+
+Warnings and Precautions (5.13) 
+
+] 
+
+• Withdrawal [see 
+
+Warnings and Precautions (5.14) 
+
+] 
+
+The following adverse reactions associated with the use of morphine were identified in clinical studies or postmarketing reports. Because some of these reactions were reported voluntarily from a population of uncertain size, it is not always possible to reliably estimate their frequency or establish a causal relationship to drug exposure.
+
+Serious adverse reactions associated with Morphine Sulfate Injection included respiratory depression, apnea, and to a lesser degree, circulatory depression, respiratory arrest, shock, and cardiac arrest. Rarely, anaphylactoid reactions have been reported when morphine or other phenanthrene alkaloids of opium are administered intravenously.
+
+The most frequently observed adverse reactions included sedation, lightheadedness, dizziness, nausea, vomiting, constipation, and diaphoresis. 
+
+Other possible adverse reactions included:
+
+Central Nervous System  – Euphoria, dysphoria, weakness, headache, agitation, tremor, uncoordinated muscle movements, visual disturbances, transient hallucinations and disorientation.
+
+Gastrointestinal – Constipation, biliary tract spasm.
+
+Cardiovascular  – Tachycardia, bradycardia, palpitation, faintness, syncope, and orthostatic hypotension.
+
+Genitourinary  – Oliguria and urinary retention; an antidiuretic effect has been reported.
+
+Allergic  – Pruritus, urticaria, and skin rashes. Anaphylactoid reactions have been reported following intravenous administration.
+
+Other  – Opioid-induced histamine release may be responsible for the flushing of the face, diaphoresis, and pruritus often seen with these drugs. Wheals and urticaria at the site of injection are probably related to histamine release. Local tissue irritation, pain and induration have been reported following repeated subcutaneous injection. Morphine may alter temperature regulation in susceptible individuals and will depress the cough reflex. 
+
+Serotonin syndrome : Cases of serotonin syndrome, a potentially life-threatening condition, have been reported during concomitant use of opioids with serotonergic drugs.
+
+Adrenal insufficiency : Cases of adrenal insufficiency have been reported with opioid use, more often following greater than one month of use. 
+
+Anaphylaxis : Anaphylaxis has been reported with ingredients contained in Morphine Sulfate Injection.
+
+Androgen deficiency : Cases of androgen deficiency have occurred with use of opioids for an extended period of time [see Clinical Pharmacology (12.2) ] .
+
+Hyperalgesia and Allodynia : Cases of hyperalgesia and allodynia have been ‎reported with opioid therapy of any duration [see 
+
+Warnings and Precautions ‎‎(5.6) 
+
+]‎. 
+
+Hypoglycemia : Cases of hypoglycemia have been reported in patients ‎taking opioids. Most reports were in ‎patients with at least one ‎predisposing risk factor (e.g., diabetes).‎
+
+Opioid-induced esophageal dysfunction (OIED) : Cases of OIED have been reported in patients taking opioids and may occur more frequently in patients taking higher doses of opioids, and/or in patients taking opioids longer term [see Warnings and Precautions (5.12) ]. 
+
+Adverse Reactions from Observational Studies 
+
+A prospective, observational cohort study estimated the risks of addiction, abuse, and misuse in patients initiating long-term use of Schedule II opioid analgesics between 2017 and 2021. Study participants included in one or more analyses had been enrolled in selected insurance plans or health systems for at least one year, were free of at least one outcome at baseline, completed a minimum number of follow-up assessments, and either: 1) filled multiple extended-release/long-acting opioid analgesic prescriptions during a 90-day period (n=978); or 2) filled any Schedule II opioid analgesic prescriptions covering at least 70 of 90 days (n=1,244). Those included also had no dispensing of the qualifying opioids in the previous 6 months.
+
+Over 12 months:
+
+1. approximately 1% to 6% of participants across the two cohorts newly met criteria for addiction, as assessed with two validated interview-based measures of moderate-to-severe opioid use disorder based on Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5) criteria, and
+
+2. approximately 9% and 22% of participants across the two cohorts newly met criteria for prescription opioid abuse and misuse [defined in Drug Abuse and Dependence (9.2) ] , respectively, as measured with a validated self-reported instrument. 
+
+A retrospective, observational cohort study estimated the risk of opioid-involved overdose or opioid overdose-related death in patients with new long-term use of Schedule II opioid analgesics from 2006 through 2016 (n=220,249). Included patients had been enrolled in either one of two commercial insurance programs, one managed care program, or one Medicaid program for at least 9 months. New long-term use was defined as having Schedule II opioid analgesic prescriptions covering at least 70 days’ supply over the 3 months prior to study entry and none during the preceding 6 months. Patients were excluded if they had an opioid-involved overdose in the 9 months prior to study entry. Overdose was measured using a validated medical code-based algorithm with linkage to the National Death Index database. The 5-year cumulative incidence estimates for opioid-involved overdose or opioid overdose-related death ranged from approximately 1.5% to 4% across study sites, counting only the first event during follow-up. Approximately 17% of first opioid overdoses observed over the entire study period (5‑11 years, depending on the study site) were fatal. Higher baseline opioid dose was the strongest and most consistent predictor of opioid-involved overdose or opioid overdose-related death. Study exclusion criteria may have selected patients at lower risk of overdose, and substantial loss to follow-up (approximately 80%) also may have biased estimates. 
+
+The risk estimates from the studies described above may not be generalizable to all patients receiving opioid analgesics, such as those with exposures shorter or longer than the duration evaluated in the studies.
+
+The most serious adverse reactions encountered are respiratory depression, apnea, circulatory depression, respiratory arrest, shock, and cardiac arrest. Other common frequently observed adverse reactions include: sedation, lightheadedness, dizziness, nausea, vomiting, and constipation. ( 6 )
+
+To report SUSPECTED ADVERSE REACTIONS, contact Pfizer, Inc. at 1-800-438-1985, or FDA at 1-800-FDA-1088 or 
+www.fda.gov/medwatch 
+. 
+
+7 DRUG INTERACTIONS
+
+------------------------------------------------------------
+
+Use of opioid analgesics for an extended period of time during pregnancy can cause neonatal opioid withdrawal syndrome [see Warnings and Precautions (5.4) ] . There are no available data with Morphine Sulfate Injection in pregnant women to inform a drug-associated risk for major birth defects and miscarriage or adverse maternal outcomes. There are adverse outcomes reported with fetal exposure to opioid analgesics [see Clinical ‎‎Considerations ] ‎. Published studies with morphine use during pregnancy have not reported a clear association with morphine and major birth defects [see Human Data ] . In published animal reproduction studies, morphine administered subcutaneously during the early gestational period produced neural tube defects (i.e., exencephaly and cranioschisis) at 5 and 16 times the human daily dose of 60 mg based on body surface area (HDD) in hamsters and mice, respectively, lower fetal body weight and increased incidence of abortion at 0.4 times the HDD in the rabbit, growth retardation at 6 times the HDD in the rat, and axial skeletal fusion and cryptorchidism at 16 times the HDD in the mouse. Administration of morphine sulfate to pregnant rats during organogenesis and through lactation resulted in cyanosis, hypothermia, decreased brain weights, pup mortality, decreased pup body weights, and adverse effects on reproductive tissues at 3-4 times the HDD; and long-term neurochemical changes in the brain of offspring which correlate with altered behavioral responses that persist through adulthood at exposures comparable to and less than the HDD [see Animal Data ] . Based on animal data, advise pregnant women of the potential risk to a fetus.
+
+The background risk of major birth defects and miscarriage for the indicated population is unknown. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2 to 4% and 15 to 20%, respectively.
+
+Clinical Considerations 
+
+
+------------------------------------------------------------
+
+Fetal/Neonatal Adverse Reactions 
+
+
+------------------------------------------------------------
+
+Use of opioid analgesics for an extended period of time during pregnancy for medical or nonmedical purposes can result in physical dependence in the neonate and neonatal opioid withdrawal syndrome shortly after birth. Neonatal opioid withdrawal syndrome presents as irritability, hyperactivity and abnormal sleep pattern, high pitched cry, tremor, vomiting, diarrhea, and failure to gain weight. The onset, duration, and severity of neonatal withdrawal syndrome vary based on the specific opioid used, duration of use, timing and amount of last maternal use, and rate of elimination of the drug by the newborn. Observe newborns for signs of neonatal opioid withdrawal syndrome and manage accordingly [see 
+
+Warnings and Precautions (5.4) 
+
+] .
+
+Labor or Delivery 
+
+
+------------------------------------------------------------
+
+Opioids cross the placenta and may produce respiratory depression and psycho-physiologic effects in neonates. An opioid overdose reversal agent, such as naloxone or nalmefene, must be available for reversal of opioid induced respiratory depression in the neonate. Morphine Sulfate Injection is not recommended for use in women during and immediately prior to labor, when use of shorter-acting analgesics or other analgesic techniques are more appropriate. Opioid analgesics, including Morphine Sulfate Injection, can prolong labor through actions that temporarily reduce the strength, duration, and frequency of uterine contractions. However, this effect is not consistent and may be offset by an increased rate of cervical dilatation, which tends to shorten labor. Monitor neonates exposed to opioid analgesics during labor for signs of excess sedation and respiratory depression.
+
+Data 
+
+Human Data 
+
+The results from a population-based prospective cohort, including 70 women exposed to morphine during the first trimester of pregnancy and 448 women exposed to morphine at any time during pregnancy, indicate no increased risk for congenital malformations. However, these studies cannot definitely establish the absence of any risk because of methodological limitations, including small sample size and non-randomized study design.
+
+Animal Data 
+
+Formal reproductive and developmental toxicology studies for morphine have not been conducted. Exposure margins for the following published study reports are based on human daily dose of 60 mg morphine using a body surface area comparison (HDD).
+
+Neural tube defects (exencephaly and cranioschisis) were noted following subcutaneous administration of morphine sulfate (35–322 mg/kg) on Gestation Day 8 to pregnant hamsters (4.7 to 43.5 times the HDD). A no adverse effect level was not defined in this study and the findings cannot be clearly attributed to maternal toxicity. Neural tube defects (exencephaly), axial skeletal fusions, and cryptorchidism were reported following a single subcutaneous (SC) injection of morphine sulfate to pregnant mice (100–500 mg/kg) on Gestation Day 8 or 9 at 200 mg/kg or greater (16 times the HDD) and fetal resorption at 400 mg/kg or higher (32 times the HDD). No adverse effects were noted following 100 mg/kg morphine in this model (8 times the HDD). In one study, following continuous subcutaneous infusion of doses greater than or equal to 2.72 mg/kg to mice (0.2 times the HDD), exencephaly, hydronephrosis, intestinal hemorrhage, split supraoccipital, malformed sternebrae, and malformed xiphoid were noted. The effects were reduced with increasing daily dose; possibly due to rapid induction of tolerance under these infusion conditions. The clinical significance of this report is not clear.
+
+Decreased fetal weights were observed in pregnant rats treated with 20 mg/kg/day morphine sulfate (3.2 times the HDD) from Gestation Day 7 to 9. There was no evidence of malformations despite maternal toxicity (10% mortality). In a second rat study, decreased fetal weight and increased incidences of growth retardation were noted at 35 mg/kg/day (5.7 times the HDD) and there was a reduced number of fetuses at 70 mg/kg/day (11.4 times the HDD) when pregnant rats were treated with 10, 35, or 70 mg/kg/day morphine sulfate via continuous infusion from Gestation Day 5 to 20. There was no evidence of fetal malformations or maternal toxicity.
+
+An increased incidence of abortion was noted in a study in which pregnant rabbits were treated with 2.5 (0.8 times the HDD) to 10 mg/kg morphine sulfate via subcutaneous injection from Gestation Day 6 to 10. In a second study, decreased fetal body weights were reported following treatment of pregnant rabbits with increasing doses of morphine (10–50 mg/kg/day) during the pre-mating period and 50 mg/kg/day (16 times the HDD) throughout the gestation period. No overt malformations were reported in either publication; although only limited endpoints were evaluated.
+
+In published studies in rats, exposure to morphine during gestation and/or lactation periods is associated with: decreased pup viability at 12.5 mg/kg/day or greater (2 times the HDD); decreased pup body weights at 15 mg/kg/day or greater (2.4 times the HDD); decreased litter size, decreased absolute brain and cerebellar weights, cyanosis, and hypothermia at 20 mg/kg/day (3.2 times the HDD); alteration of behavioral responses (play, social-interaction) at 1 mg/kg/day or greater (0.2 times the HDD); alteration of maternal behaviors (e.g., decreased nursing and pup retrievals) in mice at 1 mg/kg or higher (0.08 times the HDD) and rats at 1.5 mg/kg/day or higher (0.2 times the HDD); and a host of behavioral abnormalities in the offspring of rats, including altered responsiveness to opioids at 4 mg/kg/day (0.7 times the HDD) or greater.
+
+
+------------------------------------------------------------
+
+Fetal and/or postnatal exposure to morphine in mice and rats has been shown to result in morphological changes in fetal and neonatal brain and neuronal cell loss, alteration of a number of neurotransmitter and neuromodulator systems, including opioid and non-opioid systems, and impairment in various learning and memory tests that appear to persist into adulthood. These studies were conducted with morphine treatment usually in the range of 4 to 20 mg/kg/day (0.7 to 3.2 times the HDD).
+
+Additionally, delayed sexual maturation and decreased sexual behaviors in female offspring at 20 mg/kg/day (3.2 times the HDD), and decreased plasma and testicular levels of luteinizing hormone and testosterone, decreased testes weights, seminiferous tubule shrinkage, germinal cell aplasia, and decreased spermatogenesis in male offspring were also observed at 20 mg/kg/day (3.2 times the HDD). Decreased litter size and viability were observed in the offspring of male rats that were intraperitoneally administered morphine sulfate for 1 day prior to mating at 25 mg/kg/day (4.1 times the HDD) and mated to untreated females. Decreased viability and body weight and/or movement deficits in both first and second generation offspring were reported when male mice were treated for 5 days with escalating doses of 120 to 240 mg/kg/day morphine sulfate (9.7 to 19.5 times the HDD) or when female mice treated with escalating doses of 60 to 240 mg/kg/day (4.9 to 19.5 times the HDD) followed by a 5-day treatment-free recovery period prior to mating. Similar multigenerational findings were also seen in female rats pre‑gestationally treated with escalating doses of 10 to 22 mg/kg/day morphine (1.6 to 3.6 times the HDD).
+
+8.2 Lactation
+
+------------------------------------------------------------
+
+8.4 Pediatric Use
+
+
+------------------------------------------------------------
+
+The safety and effectiveness of Morphine Sulfate Injection in pediatric patients below the age of 18 have not been established.
+
+8.5 Geriatric Use
+
+The pharmacodynamic effects of morphine in the elderly are more variable than in the younger population. Older patients will vary widely in the effective initial dose, rate of development of tolerance and the frequency and magnitude of associated adverse effects as the dose is increased. Initial elderly patients (aged 65 years or older) may have increased sensitivity to morphine. In general, use caution when selecting a dosage for an elderly patient, usually starting at the low end of the dosing range, reflecting the greater frequency of decreased hepatic, renal, or cardiac function and of concomitant disease or other drug therapy.
+
+Respiratory depression is the chief risk for elderly patients treated with opioids and has occurred after large initial doses were administered to patients who were not opioid-tolerant or when opioids were co-administered with other agents that depress respiration. Titrate the dosage of Morphine Sulfate Injection slowly in geriatric patients and monitor closely for signs of central nervous system and respiratory depression [see 
+
+Warnings and Precautions (5.7) 
+
+] .
+
+Morphine is known to be substantially excreted by the kidney, and the risk of adverse reactions to this drug may be greater in patients with impaired renal function. Because elderly patients are more likely to have decreased renal function, care should be taken in dose selection, and it may be useful to monitor renal function.
+
+8.6 Hepatic Impairment
+
+------------------------------------------------------------
+
+Morphine Sulfate Injection should not be rapidly reduced or abruptly discontinued in a physically‑dependent patient [see Dosage and Administration (2.4) ]. If Morphine Sulfate Injection is rapidly reduced or abruptly discontinued in a physically‑dependent patient, a withdrawal syndrome may occur, typically ‎characterized by restlessness, lacrimation, rhinorrhea, perspiration, chills, myalgia, and mydriasis. Other signs and symptoms also may develop, including, irritability, anxiety, backache, joint pain, weakness, abdominal cramps, insomnia, nausea, anorexia, vomiting, diarrhea, or increased blood pressure, respiratory rate, or heart rate.
+
+Infants born to mothers physically-dependent on opioids will also be physically-dependent and may exhibit respiratory difficulties and withdrawal signs [see Use in Specific Populations (8.1) ]. 
+
+10 OVERDOSAGE
+
+------------------------------------------------------------
+
+The minimum effective analgesic concentration will vary widely among patients, especially among patients who have been previously treated with opioid agonists. The minimum effective analgesic concentration of morphine for any individual patient may increase over time due to an increase in pain, the development of a new pain syndrome, and/or the development of analgesic tolerance [see Dosage and Administration (2.1 , 2.2 )] .
+
+Concentration–Adverse Reaction Relationships 
+
+
+------------------------------------------------------------
+
+There is a relationship between increasing morphine sulfate plasma concentration and increasing frequency of dose-related opioid adverse reactions such as nausea, vomiting, CNS effects, and respiratory depression. In opioid-tolerant patients, the situation may be altered by the development of tolerance to opioid-related adverse reactions [see Dosage and Administration (2.1 , 2.2 , 2.4) ]. 
+
+12.3 Pharmacokinetics
+
+Distribution 
+
+Morphine has an apparent volume of distribution ranging from 1.0 to 4.7 L/kg after parenteral administration. Protein binding is low, about 36%, and muscle tissue binding is reported as 54%. A blood‑brain barrier exists, and when morphine is introduced outside of the CNS, plasma concentrations of morphine remain higher than the corresponding CSF morphine levels.
+
+Elimination 
+
+Morphine has a total plasma clearance which ranges from 0.9 to 1.2 L/kg/h in postoperative patients, but shows considerable inter individual variation. 
+
+Metabolism 
+
+The major pathway of clearance is hepatic glucuronidation to morphine-3-glucuronide, which is pharmacologically inactive. 
+
+Excretion 
+
+The major excretion path of the conjugate is through the kidneys, with about 10% in the feces. Morphine is also eliminated by the kidneys, 2 to 12% being excreted unchanged in the urine. Terminal half-life is commonly reported to vary from 1.5 to 4.5 hours, although the longer half-lives were obtained when morphine levels were monitored over protracted periods with very sensitive radioimmunoassay methods. The accepted elimination half-life in normal subjects is 1.5 to 2 hours. 
+
+Specific population 
+
+Sex 
+
+While evidence of greater post-operative Morphine Sulfate Injection consumption in men compared to women is present in the literature, clinically significant differences in analgesic outcomes and pharmacokinetic parameters have not been consistently demonstrated. Some studies have shown an increased sensitivity to the adverse effects of Morphine Sulfate Injection, including respiratory depression, in women compared to men. 
+
+Hepatic Impairment 
+
+Morphine pharmacokinetics are altered in patients with cirrhosis. Clearance was found to decrease with a corresponding increase in half-life. The M3G and M6G to morphine AUC ratios also decreased in these subjects, indicating diminished metabolic activity. Adequate studies of the pharmacokinetics of morphine in patients with severe hepatic impairment have not been conducted.
+
+Renal Impairment 
+
+Morphine pharmacokinetics are altered in patients with renal failure. The AUC is increased and clearance is decreased and the metabolites, M3G and M6G, may accumulate to much higher plasma levels in patients with renal failure as compared to patients with normal renal function. Adequate studies of the pharmacokinetics of morphine in patients with severe renal impairment have not been conducted.
+
+13 NONCLINICAL TOXICOLOGY

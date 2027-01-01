@@ -21,7 +21,7 @@
  */
 const { chromium } = require('/home/user/anestheo-website/node_modules/playwright');
 const fs = require('fs');
-const MOCK = fs.readFileSync(process.env.NB_MOCK || '/tmp/adm/mock.js', 'utf8');
+const MOCK = fs.readFileSync(process.env.NB_MOCK || require('path').join(__dirname, 'fixtures', 'supabase-mock.js'), 'utf8');
 const BASE = process.env.NB_BASE || 'http://127.0.0.1:8890';
 
 let pass = 0, fail = 0;
@@ -85,7 +85,7 @@ const readVideos = pg => pg.evaluate(() => {
 });
 
 (async () => {
-  const b = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+  const b = await chromium.launch({ executablePath: process.env.PW_CHROME || '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
 
   /* ── 1 · real IDs in, real embeds out ─────────────────────────────────── */
   console.log('\n── a working feed produces real embeds ──');

@@ -1,0 +1,230 @@
+DRUG       : ketamine
+SOURCE     : DailyMed (FDA Structured Product Label)
+LABEL      : KETAMINE HYDROCHLORIDE INJECTION, SOLUTION, CONCENTRATE [HOSPIRA, INC.]
+SET ID     : bb912318-2e22-4469-b0a2-774803ee1bb8
+PUBLISHED  : Dec 17, 2026
+DOCUMENT   : HUMAN PRESCRIPTION DRUG LABEL
+URL        : https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb912318-2e22-4469-b0a2-774803ee1bb8
+RETRIEVED  : 2026-12-20
+REJECTED   : ZETAMINE (KETAMINE HYDROCHLORIDE) INJECTION [MWI ANIMAL HEALTH]  [excluded product or form] | KETAMINE HYDROCHLORIDE (KETAMINE HYDROCHLORIDE INJECTION) INJECTION [COVETRUS]  [excluded product or form] | KETAMINE HYDROCHLORIDE INJECTION [DECHRA VETERINARY PRODUCTS LLC]  [excluded product or form]
+
+================================================================
+
+Dosage and Administration ( 2.1 , 2.3 )
+
+03/2026
+
+Warnings and Precautions ( 5.6 , 5.7 )
+
+03/2026
+
+Adverse Reactions ( 6 )
+
+03/2026
+
+1 INDICATIONS AND USAGE
+
+------------------------------------------------------------
+
+2 DOSAGE AND ADMINISTRATION
+
+
+------------------------------------------------------------
+
+• See Full Prescribing Information for important dosage and administration instructions. ( 2 )
+
+• 
+Induction of Anesthesia :
+
+  -- Intravenous Route : Initially, 1 to 4.5 mg/kg administered slowly (over a period of 60 seconds). Alternatively, administer a dose of 1 to 2 mg/kg at a rate of 0.5 mg/kg/min. ( 2.2 )
+
+  -- Intramuscular Route : Initially, 6.5 to 13 mg/kg. ( 2.2 )
+
+• 
+Maintenance of Anesthesia : Increments of one-half to the full induction dose may be repeated as needed ( 2.2 ). Adjust the dose according to the patient's anesthetic needs and whether an additional anesthetic agent is employed. ( 2.2 )
+
+• 
+Supplement to Other Anesthetic Agents : The regimen of a reduced dose of Ketamine Hydrochloride Injection supplemented with diazepam can be used to produce balanced anesthesia by combination with other agents. ( 2.2 )
+
+
+------------------------------------------------------------
+
+2.1 Important Dosage and Administration Information
+
+Ketamine Hydrochloride Injection should be administered by or under the direction of physicians experienced in the administration of general anesthetics, maintenance of a patent airway, and oxygenation and ventilation. Continuously monitor vital signs in patients receiving Ketamine Hydrochloride Injection.
+
+Emergency airway equipment must be immediately available.
+
+Ketamine Hydrochloride Injection is a clear, colorless sterile solution. Parenteral drug products should be inspected visually for particulate matter and discoloration prior to administration, whenever solution and container permit. Discard if product is discolored or contains particulate matter. 
+
+
+------------------------------------------------------------
+
+Do not administer the 100 mg/mL concentration of Ketamine Hydrochloride Injection intravenously without proper dilution [see Dosage and Administration (2.3) ] . Must be used immediately after dilution.
+
+While some degree of airway protection may be afforded due to active laryngeal-pharyngeal reflexes, vomiting and aspiration may occur with ketamine. Ketamine Hydrochloride Injection is not recommended for use in patients who have not followed nil per os guidelines.
+
+Due to the potential for salivation during Ketamine Hydrochloride Injection administration, administer an antisialagogue prior to induction of anesthesia.
+
+
+------------------------------------------------------------
+
+2.2 Recommended Dosage and Administration
+
+The Ketamine Hydrochloride Injection dosage must be individualized and titrated to the desired clinical effect.
+
+If a longer duration of effect is desired, additional increments can be administered intravenously or intramuscularly to maintain anesthesia. However, a higher total dose will result in a longer time to complete recovery.
+
+Induction of Anesthesia 
+
+Intravenous Route: The initial dose of Ketamine Hydrochloride Injection administered intravenously may range from 1 mg/kg to 4.5 mg/kg. The average amount required to produce 5 to 10 minutes of surgical anesthesia within 30 seconds following injection is 2 mg/kg. Administer Ketamine Hydrochloride Injection slowly (i.e., over a period of 60 seconds). Rapid administration may result in respiratory depression and enhanced vasopressor response. The induction dose may be administered as an intravenous infusion at a rate of 0.5 mg/kg/min.
+
+Intramuscular Route: The initial dose of Ketamine Hydrochloride Injection administered intramuscularly may range from 6.5 to 13 mg/kg. A dose of 9 to 13 mg/kg usually produces surgical anesthesia within 3 to 4 minutes following injection, with the anesthetic effect usually lasting 12 to 25 minutes. Administer a benzodiazepine, if clinically indicated, for the prevention of neuropsychological manifestations during emergence from anesthesia.
+
+Maintenance of Anesthesia 
+
+Adjust the maintenance dose according to the patient's anesthetic needs and whether an additional anesthetic agent is administered.
+
+Repeat increments of one-half to the full induction dose as needed for maintenance of anesthesia. Purposeless and tonic-clonic movements of extremities may occur during the course of ketamine anesthesia. These movements do not imply a light plane and are not indicative of the need for additional doses of the anesthetic.
+
+Ketamine Hydrochloride Injection given by slow microdrip infusion technique at a dose of 0.1 to 0.5 mg/minute will maintain general anesthesia in adult patients induced with ketamine. Augment Ketamine Hydrochloride Injection with an intravenous benzodiazepine for the prevention of neuropsychological manifestations during emergence.
+
+Supplement to Other Anesthetic Agents 
+
+Ketamine Hydrochloride Injection can be administered to supplement other general and local anesthetic agents. Continuously monitor patients for changes in respiratory and hemodynamic parameters.
+
+A reduced dose of Ketamine Hydrochloride Injection can be used to produce balanced anesthesia when used in combination with other anesthetic agents.
+
+2.3 Preparation of Dilution
+
+------------------------------------------------------------
+
+3 DOSAGE FORMS AND STRENGTHS
+
+Ketamine Hydrochloride Injection, USP is a clear, colorless, sterile solution available in multiple-dose vials containing either 50 mg ketamine base/mL (equivalent to 57.7 mg ketamine hydrochloride) or 100 mg ketamine base/mL (equivalent to 115.3 mg ketamine hydrochloride).
+
+• 500 mg/10 mL (50 mg/mL)
+
+• 500 mg/5 mL (100 mg/mL)
+
+Injection: 500 mg/10 mL (50 mg/mL) and 500 mg/5 mL (100 mg/mL) multiple-dose vials. ( 3 )
+
+
+------------------------------------------------------------
+
+4 CONTRAINDICATIONS
+
+• Ketamine Hydrochloride Injection is contraindicated in patients for whom a significant elevation of blood pressure would constitute a serious hazard [see Warnings and Precautions (5.1) ] .
+
+• Ketamine Hydrochloride Injection is contraindicated in patients with known hypersensitivity to ketamine or to any excipient [see Adverse Reactions (6) ] .
+
+• In patients for whom a significant elevation of blood pressure would be a serious hazard. ( 4 )
+
+• Known hypersensitivity to ketamine or to any excipient. ( 4 )
+
+5 WARNINGS AND PRECAUTIONS
+
+------------------------------------------------------------
+
+Pediatric Neurotoxicity : Long-term cognitive deficits may occur when used for longer than 3 hours in children ≤3 years. ( 5.5 )
+
+5.1 Hemodynamic Instability
+
+
+------------------------------------------------------------
+
+Transient increases in blood pressure, heart rate, and cardiac index are frequently observed following administration of Ketamine Hydrochloride Injection. Decreases in blood pressure and heart rate, arrhythmias, and cardiac decompensation have also been observed. Monitor vital signs and cardiac function during Ketamine Hydrochloride Injection administration. Ketamine Hydrochloride Injection is contraindicated in patients for whom a significant elevation of blood pressure would constitute a serious hazard [see Contraindications (4) ] .
+
+5.2 Emergence Reactions
+
+Emergence delirium (postoperative confusional states or agitation) has occurred in approximately 12% of patients during the recovery period, and the duration is generally a few hours. The neuropsychological manifestations vary in severity between pleasant dream-like states, vivid imagery, hallucinations, and emergence delirium. In some cases, these states have been accompanied by confusion, excitement, and irrational behavior, which have been recalled as unpleasant experiences. No residual psychological effects are known to have resulted from use of Ketamine Hydrochloride Injection during induction and maintenance of anesthesia.
+
+Intramuscular administration results in a lower incidence of emergence reactions.
+
+
+------------------------------------------------------------
+
+The incidence of psychological manifestations during emergence, particularly dream-like observations and emergence delirium, may be reduced by using lower recommended dosages of Ketamine Hydrochloride Injection in conjunction with an intravenous benzodiazepine during induction and maintenance of anesthesia [see Dosage and Administration (2.3) ] . Also, these reactions may be reduced if verbal, tactile, and visual stimulation of the patient is minimized during the recovery period. This does not preclude the monitoring of vital signs.
+
+5.3 Respiratory Depression
+
+Respiratory depression may occur with overdosage or a rapid rate of administration of Ketamine Hydrochloride Injection. Maintain adequate oxygenation and ventilation.
+
+5.4 Risks of Ketamine Hydrochloride Injection Alone for Procedures of the Pharynx, Larynx, or Bronchial Tree
+
+------------------------------------------------------------
+
+5.5 Pediatric Neurotoxicity
+
+Published animal studies demonstrate that the administration of anesthetic and sedation drugs that block NMDA receptors and/or potentiate GABA activity increase neuronal apoptosis in the developing brain and result in long-term cognitive deficits when used for longer than 3 hours. The clinical significance of these findings is not clear. However, based on the available data, the window of vulnerability to these changes is believed to correlate with exposures in the third trimester of gestation through the first several months of life, but may extend out to approximately three years of age in humans [see Use in Specific Populations (8.1 , 8.4) , Nonclinical Toxicology (13.2) ] .
+
+Some published studies in children suggest that similar deficits may occur after repeated or prolonged exposures to anesthetic agents early in life and may result in adverse cognitive or behavioral effects. These studies have substantial limitations, and it is not clear if the observed effects are due to the anesthetic/sedation drug administration or other factors such as the surgery or underlying illness.
+
+Anesthetic and sedation drugs are a necessary part of the care of children needing surgery, other procedures, or tests that cannot be delayed, and no specific medications have been shown to be safer than any other. Decisions regarding the timing of any elective procedures requiring anesthesia should take into consideration the benefits of the procedure weighed against the potential risks.
+
+5.6 Drug-Induced Liver Injury
+
+------------------------------------------------------------
+
+• Pediatric Neurotoxicity [see Warnings and Precautions (5.5) ] 
+
+• Drug-Induced Liver Injury [see Warnings and Precautions (5.6) ] 
+
+The following adverse reactions associated with the use of Ketamine Hydrochloride Injection were identified in clinical studies or postmarketing reports. Because some of these reactions were reported voluntarily from a population of uncertain size, it is not always possible to reliably estimate their frequency or establish a causal relationship to drug exposure.
+
+Cardiovascular disorders : Elevated blood pressure, heart rate, and cardiac index; decreases in blood pressure and heart rate; arrhythmias; cardiac decompensation (in patients with suspected catecholamine depletion).
+
+Eye disorders : Diplopia, nystagmus, elevation in intraocular pressure.
+
+Gastrointestinal disorders : Anorexia, nausea, vomiting; hepatobiliary dysfunction, biliary duct dilatation, biliary duct stricture and/or stenosis with or without evidence of biliary obstruction; secondary sclerosing cholangitis [see Warnings and Precautions (5.6) ] . 
+
+Administration site disorders : Local pain and exanthema at the injection site.
+
+Immune system disorders : Anaphylaxis.
+
+Neurologic disorders : Emergence reactions (post-operative delirium), [see Warnings and Precautions (5.2) ] . During administration, enhanced muscle tone and spasms (resembling a partial motor or generalized motor seizure).
+
+Psychiatric disorders : Adverse psychiatric events have occurred and/or persisted days to weeks after ketamine exposure.
+
+Renal and urinary disorders : In individuals with a history of long-term ketamine use or abuse, urinary tract complications related to cystitis, reduced bladder capacity, ureteral stenosis (strictures), ureteral obstruction, and hydronephrosis have been reported 
+[see Warnings and Precautions (5.7) ] . Cystitis (including cystitis non-infective, cystitis interstitial, cystitis ulcerative, cystitis erosive and cystitis hemorrhagic) and reduced bladder capacity may present with genitourinary pain, dysuria, increased urinary frequency, urgency, urge incontinence, and hematuria. Ureteral stenosis (strictures), ureteral obstruction, and hydronephrosis may present with flank and/or pelvic pain, recurrent urinary tract infections, hematuria, nausea and vomiting, and acute kidney injury. 
+
+Respiratory disorders : Respiratory depression and apnea following rapid intravenous administration of high doses of ketamine hydrochloride injection; laryngospasm, and airway obstruction.
+
+Skin and subcutaneous tissue disorders : Transient erythema and/or morbilliform rash.
+
+The most common adverse reactions are emergence reactions and elevated blood pressure and pulse. ( 6) 
+
+To report SUSPECTED ADVERSE REACTIONS, contact Pfizer Inc. at 1-800-438-1985 or FDA at 1-800-FDA-1088 or www.fda.gov/medwatch . 
+
+7 DRUG INTERACTIONS
+
+------------------------------------------------------------
+
+8.4 Pediatric Use
+
+
+------------------------------------------------------------
+
+Safety and effectiveness in pediatric patients below the age of 16 have not been established.
+
+Published juvenile animal studies demonstrate that the administration of anesthetic and sedation drugs, such as Ketamine Hydrochloride Injection, that either block NMDA receptors or potentiate the activity of GABA during the period of rapid brain growth or synaptogenesis, results in widespread neuronal and oligodendrocyte cell loss in the developing brain and alterations in synaptic morphology and neurogenesis. Based on comparisons across species, the window of vulnerability to these changes is believed to correlate with exposures in the third trimester of gestation through the first several months of life but may extend out to approximately 3 years of age in humans.
+
+
+------------------------------------------------------------
+
+In primates, exposure to 3 hours of ketamine that produced a light surgical plane of anesthesia did not increase neuronal cell loss, however, treatment regimens of 5 hours or longer of isoflurane increased neuronal cell loss. Data from isoflurane-treated rodents and ketamine-treated primates suggest that the neuronal and oligodendrocyte cell losses are associated with prolonged cognitive deficits in learning and memory. The clinical significance of these nonclinical findings is not known, and healthcare providers should balance the benefits of appropriate anesthesia in neonates and young children who require procedures with the potential risks suggested by the nonclinical data [see Warnings and Precautions (5.5) , Use in Specific Populations (8.1) , and Nonclinical Toxicology (13.2) ] .
+
+8.5 Geriatric Use
+
+Clinical studies of ketamine hydrochloride did not include sufficient numbers of subjects aged 65 and over to determine whether they respond differently from younger subjects. Other reported clinical experience has not identified differences in responses between the elderly and younger patients. In general, dose selection for an elderly patient should be cautious, usually starting at the low end of the dosing range, reflecting the greater frequency of decreased hepatic, renal, or cardiac function, and of concomitant disease or other drug therapy.
+
+9 DRUG ABUSE AND DEPENDENCE
+
+------------------------------------------------------------
+
+In primates, exposure to 3 hours of an anesthetic regimen that produced a light surgical plane of anesthesia did not increase neuronal cell loss, however, treatment regimens of 5 hours or longer increased neuronal cell loss. Data in rodents and in primates suggest that the neuronal and oligodendrocyte cell losses are associated with subtle but prolonged cognitive deficits in learning and memory. The clinical significance of these nonclinical findings is not known, and healthcare providers should balance the benefits of appropriate anesthesia in neonates and young children who require procedures against the potential risks suggested by the nonclinical data [see Warnings and Precautions (5.5) , Use in Specific Populations (8.1 , 8.4) ] .
+
+In published studies, intraperitoneal administration of ketamine at doses greater than 40 mg/kg induced vacuolation in neuronal cells of the posterior cingulate and retrosplenial cortices in adult rats, similar to what has been reported in rodents administered other NMDA receptor antagonists. These vacuoles were demonstrated to be reversible and did not progress to degeneration or neuronal death up to doses of 80 mg/kg (1.2 times the human dose of 10 mg/kg based on body surface area). A no-effect level for neuronal vacuolation was 20 mg/kg intraperitoneal (0.3 times a human dose of 10 mg/kg on a body surface area basis). The window of vulnerability to these changes is believed to correlate with exposures in humans from the onset of puberty through adulthood. The relevance of this finding to humans is unknown.
+
+14 CLINICAL STUDIES

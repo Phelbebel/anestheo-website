@@ -1,0 +1,125 @@
+DRUG       : atropine
+SOURCE     : electronic Medicines Compendium (UK SmPC)
+LABEL      : Atropine sulfate 0.5 mg/5 ml, solution for injection in pre-filled syringe
+URL        : https://www.medicines.org.uk/emc/product/5000/smpc
+RETRIEVED  : 2026-12-20
+
+================================================================
+
+Contraindications 
+
+Excipients 
+
+Storage precautions 
+
+Print SmPC information 
+
+Expand All 
+
+1. Name of the medicinal product Atropine sulfate 0.5 mg/5 ml, solution for injection in pre-filled syringe 
+2. Qualitative and quantitative composition Each ml of solution for injection contains 0.1 mg atropine sulfate monohydrate, equivalent to 0.083 mg atropine. Each 5 ml syringe contains 0.5 mg atropine sulfate monohydrate, equivalent to 0.415 mg atropine. Excipient with known effect: sodium Each ml of solution for injection contains 3.5 mg equivalent to 0.154 mmol of sodium. Each 5 ml syringe contains 17.7 mg equivalent to 0.770 mmol of sodium. For the full list of excipients, see section 6.1. 
+3. Pharmaceutical form Solution for injection in pre-filled syringe. Clear and colourless solution. pH 3.2  4.0. 
+4. Clinical particulars 
+
+------------------------------------------------------------
+
+4.1 Therapeutic indications Atropine sulfate 0.5 mg/5 ml, solution for injection in pre-filled syringe is indicated in adults and in paediatric population from birth, but with a body weight superior to 3 kg (see section 4.2). - As a pre-anaesthetic medication to prevent vagal reactions associated with tracheal intubation and surgical manipulation, - To limit the muscarinic effects of neostigmine, when given postsurgically to counteract non-depolarising muscle relaxants - Treatment of hemodynamically compromising bradycardia and/ or atrioventricular block due to excessive vagal tone in emergency situation - Cardiopulmonary resuscitation: to treat symptomatic bradycardia and AV block As antidote following overdosage or poisoning with acetylcholinesterase-inhibitors e.g. anticholinesterases, organophosphorus, carbamates and muscarinic mushrooms 
+
+------------------------------------------------------------
+
+4.2 Posology and method of administration Atropine sulfate 0.5 mg/5 ml, solution for injection in pre-filled syringe must be administered under medical supervision. Posology: 
+Pre-anaesthetic medication 
+Intravenous administration immediately before surgery; if necessary an intramuscular administration 30-60 minutes before surgery is possible. Adults: 
+
+------------------------------------------------------------
+
+0.3  0.6 mg IV (3  6 ml) Paediatric population: 
+The usual dose in children is between 0.01-0.02 mg/kg body weight (maximum 0.6 mg per dose), dosage should be adjusted according to the patient's response and tolerance. In combination with neostigmine to limit its muscarinic effects : Adults: 
+
+------------------------------------------------------------
+
+0.6-1.2 mg IV (6 to 12 ml) Paediatric population 
+0.02 mg/kg IV Treatment of hemodynamically compromising bradycardia, atrioventricular block, cardiopulmonary resuscitation: 
+Adults: 
+
+------------------------------------------------------------
+
+- Sinus bradycardia: 0.5 mg IV (5ml), every 2-5 minutes until the desired heart rate is achieved. - AV block: 0.5 mg IV (5ml), every 3-5 minutes (maximum 3 mg) Paediatric population 
+0.02 mg/kg IV in a single dose (maximum dose 0.6 mg). As an antidote to organophosphates (pesticides, nerve gases), to cholinesterase inhibitors and in muscarinic mushroom poisoning: 
+Intravenous use. Adults: 
+
+------------------------------------------------------------
+
+0.5 - 2 mg atropine sulfate (5 - 20 ml), can be repeated after 5 minutes and subsequently every 10-15 minutes as required, until signs and symptoms disappear (this dose may be exceeded many times). Paediatric population: 
+0.02 mg atropine sulfate/kg body weight possibly repeated several times until signs and symptoms disappear. Dose adjustments 
+
+------------------------------------------------------------
+
+In general, dosage should be adjusted according to patient's response and tolerance. Dosage to a total maximum dose of 3 mg in adults and 0.6 mg in children is usually increased until adverse effects become intolerable; then a slight reduction in dosage generally yields the maximum dosage tolerated by the patient. Paediatric Population 
+
+------------------------------------------------------------
+
+This medicinal product is not appropriate to deliver a dose of less than 0.5 ml and should therefore not be used in neonates for which the body weight is inferior to 3 kg (see section 4.1). The dosage ranges for the paediatric weight groups as stated below are values for guidance. The usual dose in children is between 0.01-0.02 mg/kg body weight (maximum 0.6 mg per dose), dosage should be adjusted according to the patient's response and tolerance. Body weight (kg) 
+Dose of 0.01 mg/kg body weight 
+Atropine sulfate 0.5 mg/5 ml Solution for Injection (ml)
+
+Dose of 0.02 mg/kg body weight 
+Atropine sulfate 0.5 mg/5 ml Solution for Injection (ml)
+
+3 - 5 
+0.5 ml 
+0.5-1.0 ml 
+
+5-10 
+0.5-1.0 ml 
+1.0-2.0 ml 
+
+10 - 15 
+1.0-1.5 ml 
+2.0-3.0 ml 
+
+15 - 20 
+1.5-2.0 ml 
+3.0-4.0 ml 
+
+20 - 30 
+2.0-3.0 ml 
+4.0-6.0 ml 
+
+30 - 50 
+3.0-5.0 ml 
+6.0 ml 
+
+Special populations 
+Caution is advised for patients with renal or hepatic impairment and in elderly (see section 4.4). Method of administration 
+Atropine is administered by intravenous injection or intramuscular injection. Other pharmaceutical forms/strengths may be more appropriate in the cases where a dose above 0.5 mg is required. 
+
+------------------------------------------------------------
+
+4.3 Contraindications - Hypersensitivity to the active substance or to any of the excipients - Closed-angle glaucoma - Risk of urinary retention because of prostatic or urethral disease - Achalasia of the esophagus, paralytic ileus, and toxic megacolon All these contra-indications are however not relevant in life-threatening emergencies (such as bradyarrhythmia, poisoning). 
+4.4 Special warnings and precautions for use Use with caution in case of: - Prostatic enlargement - Renal or hepatic insufficiency - Cardiac insufficiency, arrhythmias, hyperthyroidism - Chronic obstructive pulmonary disease, as a reduction in bronchial secretions may lead to the formation of bronchial plugs - Intestinal atonia in elderly - Pyloric stenosis - Fever, or when ambient temperature is high - In children and elderly, who may be more susceptible to its adverse effects - In reflux oesophagitis, as atropine may delay gastric emptying, decrease gastric motility and relax oesophageal sphincter Atropine should not be given to patients with myasthenia gravis unless given in conjunction with anticholinesterase. Atropine administration should not delay implementation of external pacing for unstable patients, particularly those with high-degree (Mobitz type II second-degree or third-degree) block. Antimuscarinics block vagal inhibition of the SA nodal pacemaker and should thus be used with caution in patients with tachyarrhythmias, congestive heart failure or coronary heart disease. This medicinal product contains sodium. Sodium level is lower than 1 mmol per syringe, i.e. 'without sodium'. 
+4.5 Interaction with other medicinal products and other forms of interaction Combinations to be taken into account 
+Other drugs with anticholinergic activity, such as tricyclic antidepressants, some H1-antihistamines, antiparkinsonian drugs, disopyramide, mequitazine, phenothiazines, neuroleptic drugs, atropinic antispasmodics, clozapine and quinidine, because of the risk of potentialisation of atropinic adverse effects (urinary retention, constipation, dry mouth). 
+4.6 Fertility, pregnancy and lactation Pregnancy 
+
+------------------------------------------------------------
+
+Paediatric population 
+Infants, children and children with spastic paralysis or brain damage may be more susceptible to antimuscarinic effects. Special populations 
+Atropine may cause excitement, incoordination, confusion and/or hallucinations especially in the elderly. An epidemiological study similarly reported lower cognitive performance in elderly patients receiving antimuscarinics. Patients with Down syndrome may be more susceptible to antimuscarinic effects. Reporting of suspected adverse reactions 
+Reporting suspected adverse reactions after authorisation of the medicinal product is important. It allows continued monitoring of the benefit/risk balance of the medicinal product. Healthcare professionals are asked to report any suspected adverse reactions via: United Kingdom 
+Yellow Card Scheme Website: www.mhra.gov.uk/yellowcard. 
+4.9 Overdose Symptoms : Flushing and dryness of the skin, dilated pupils with photophobia, dry mouth and tongue accompanied by a burning sensation, difficulty in swallowing, tachycardia, rapid respiration, hyperpyrexia, nausea, vomiting, hypertension, rash and excitement. Symptoms of CNS stimulation include restlessness, confusion, hallucinations, paranoid and psychotic reactions, incoordination, delirium and occasionally convulsions. In severe overdose, drowsiness, stupor and CNS depression may occur with coma, circulatory and respiratory failure and death. Treatment: 
+Treatment should be supportive. An adequate airway should be maintained. Diazepam may be administered to control excitement and convulsions but the risk of CNS depression should be considered. 
+5. Pharmacological properties 
+5.1 Pharmacodynamic properties Pharmacotherapeutic group: Belladonna alkaloids, tertiary amines. ATC code: A03BA01. Atropine is an antimuscarinic agent which competitively antagonises acetylcholine at postganglionic nerve endings, thus affecting receptors in the exocrine glands, smooth muscle, cardiac muscle and the central nervous system. Peripheral effects include decreased production of saliva, sweat, nasal, lachrymal and gastric secretions, decreased intestinal motility and inhibition of micturition. Atropine increases sinus rate and sinoatrial and AV conduction. Usually heart rate is increased, but there may be an initial bradycardia. Atropine inhibits secretions throughout the respiratory tract and relaxes bronchial smooth muscle producing bronchodilation. 
+5.2 Pharmacokinetic properties Absorption 
+
+------------------------------------------------------------
+
+The elimination half-life is about 2 to 5 hours. Up to 50% of the dose is protein bound. Paediatric Population 
+Children, particularly those younger than two years, may be more susceptible to the actions of atropine. The elimination half-life is more than doubled in children less than two years compared to adults. Elderly 
+The elimination half-life of atropine is more than doubled in the elderly (>65 years old) compared to adults. 
+5.3 Preclinical safety data Effects in non-clinical studies were observed only at exposures considered sufficiently in excess of the maximum human exposure indicating little relevance to clinical use. Atropine sulfate reduced fertility in male rats, presumably as a consequence of an inhibitory effect on the transport of sperm and semen during the process of emission. 
+6. Pharmaceutical particulars 
+6.1 List of excipients Sodium chloride Concentrated hydrochloric acid (for pH adjustment) Water for injections 

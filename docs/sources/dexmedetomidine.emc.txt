@@ -1,0 +1,119 @@
+DRUG       : dexmedetomidine
+SOURCE     : electronic Medicines Compendium (UK SmPC)
+LABEL      : Dexdor 100 micrograms/ml concentrate for solution for infusion
+URL        : https://www.medicines.org.uk/emc/product/4783/smpc
+RETRIEVED  : 2026-12-20
+
+================================================================
+
+Contraindications 
+
+Excipients 
+
+Storage precautions 
+
+Print SmPC information 
+
+Expand All 
+
+1. Name of the medicinal product Dexdor 100 micrograms/ml concentrate for solution for infusion
+
+2. Qualitative and quantitative composition Each 1 ml of concentrate contains dexmedetomidine hydrochloride equivalent to 100 micrograms dexmedetomidine. 
+Each 2 ml ampoule contains 200 micrograms of dexmedetomidine.
+Each 2 ml vial contains 200 micrograms of dexmedetomidine.
+Each 4 ml vial contains 400 micrograms of dexmedetomidine.
+Each 10 ml vial contains 1000 micrograms of dexmedetomidine.
+The concentration of the final solution after dilution should be either 4 micrograms/ml or 8 micrograms/ml. 
+For the full list of excipients, see section 6.1.
+
+3. Pharmaceutical form Concentrate for solution for infusion (sterile concentrate). 
+The concentrate is a clear, colourless solution, pH 4.5 – 7.0 
+
+4. Clinical particulars 
+4.1 Therapeutic indications For sedation of adult ICU (Intensive Care Unit) patients requiring a sedation level not deeper than arousal in response to verbal stimulation (corresponding to Richmond Agitation-Sedation Scale (RASS) 0 to -3).
+For sedation of non-intubated adult patients prior to and/or during diagnostic or surgical procedures requiring sedation, i.e. procedural/awake sedation.
+
+
+------------------------------------------------------------
+
+4.2 Posology and method of administration For sedation of adult ICU (Intensive Care Unit) patients requiring a sedation level not deeper than arousal in response to verbal stimulation (corresponding to Richmond Agitation-Sedation Scale (RASS) 0 to -3). 
+For hospital use only. Dexdor should be administered by healthcare professionals skilled in the management of patients requiring intensive care.
+Posology 
+Patients already intubated and sedated may switch to dexmedetomidine with an initial infusion rate of 0.7 micrograms/kg/h which may then be adjusted stepwise within the dose range 0.2 to 1.4 micrograms/kg/h in order to achieve the desired level of sedation, depending on the patient's response. A lower starting infusion rate should be considered for frail patients. Dexmedetomidine is very potent and the infusion rate is given per hour . After dose adjustment, a new steady state sedation level may not be reached for up to one hour.
+Maximum dose 
+The maximum dose of 1.4 micrograms/kg/h should not be exceeded. Patients failing to achieve an adequate level of sedation with the maximum dose of dexmedetomidine should be switched to an alternative sedative agent.
+Use of a loading dose of Dexdor in ICU sedation is not recommended and is associated with increased adverse reactions. Propofol or midazolam may be administered if needed until clinical effects of dexmedetomidine are established. 
+Duration 
+There is no experience in the use of Dexdor for more than 14 days. The use of Dexdor for longer than this period should be regularly reassessed.
+For sedation of non-intubated adult patients prior to and/or during diagnostic or surgical procedures requiring sedation, i.e. procedural/awake sedation. 
+Dexdor should be administered only by health care professionals skilled in the anaesthetic management of patients in the operating room or during diagnostic procedures. When Dexdor is administered for conscious sedation, patients should be continuously monitored by persons not involved in the conduct of the diagnostic or surgical procedure. Patients should be monitored continuously for early signs of hypotension, hypertension, bradycardia, respiratory depression, airway obstruction, apnoea, dyspnoea and/or oxygen desaturation (see section 4.8).
+Supplemental oxygen should be immediately available and provided when indicated. The oxygen saturation should be monitored by pulse oximetry.
+Dexdor is given as a loading infusion followed by maintenance infusion. Depending on the procedure concomitant local anaesthesia or analgesia may be needed in order to achieve the desired clinical effect. Additional analgesia or sedatives (e.g. opioids, midazolam, or propofol) are recommended in case of painful procedures or if increased depth of sedation is necessary. The pharmacokinetic distribution half –life of Dexdor has been estimated to be around 6 min, which can be taken into consideration, together with the effects of other administered medications, when assessing the appropriate time needed for titration to desired clinical effect of Dexdor.
+Initiation of Procedural Sedation: 
+- A loading infusion of 1.0 microgram/kg over 10 minutes. For less invasive procedures such as ophthalmic surgery, a loading infusion of 0.5 micrograms/kg given over 10 minutes may be suitable.
+Maintenance of Procedural Sedation: 
+- The maintenance infusion is generally initiated at 0.6-0.7 microgram/kg/hour and titrated to achieve desired clinical effect with doses ranging from 0.2 to 1 microgram/kg/hour. The rate of the maintenance infusion should be adjusted to achieve the targeted level of sedation.
+Special populations 
+Elderly 
+No dose adjustment is normally required for elderly patients (see section 5.2). Elderly patients appear to have an increased risk for hypotension (see section 4.4) but the limited data available from procedural sedation do not suggest a clear dose dependency. 
+Renal impairment 
+No dose adjustment is required for patients with renal impairment.
+Hepatic impairment 
+Dexmedetomidine is metabolised in the liver and should be used with caution in patients with hepatic impairment. A reduced maintenance dose may be considered (see sections 4.4 and 5.2).
+
+------------------------------------------------------------
+
+Paediatric population 
+The safety and efficacy of Dexdor in children aged 0 to 18 years have not been established. Currently available data are described in sections 4.8, 5.1 and 5.2 but no recommendation on a posology can be made.
+Method of administration 
+Dexdor must be administered only as a diluted intravenous infusion using a controlled infusion device. For instructions on dilution of the medicinal product before administration, see section 6.6.
+
+
+------------------------------------------------------------
+
+4.3 Contraindications Hypersensitivity to the active substance or to any of the excipients listed in section 6.1.
+Advanced heart block (grade 2 or 3) unless paced.
+Uncontrolled hypotension.
+Acute cerebrovascular conditions.
+
+4.4 Special warnings and precautions for use Monitoring 
+
+------------------------------------------------------------
+
+Paediatric population 
+
+------------------------------------------------------------
+
+Children > 1 month post-natal, predominantly post-operative, have been evaluated for treatment up to 24 hours in the ICU and demonstrated a similar safety profile as in adults. Data in new-born infants (28 – 44 weeks gestation) is very limited and restricted to maintenance doses ≤ 0.2 mcg/kg/h. A single case of hypothermic bradycardia in a neonate has been reported in the literature.
+Reporting of suspected adverse reactions 
+Reporting suspected adverse reactions after authorisation of the medicinal product is important. It allows continued monitoring of the benefit/risk balance of the medicinal product. Healthcare professionals are asked to report any suspected adverse reactions via the Yellow Card Scheme
+Website: www.mhra.gov.uk/yellowcard or search for MHRA Yellow Card in the Google Play or Apple App Store.
+
+4.9 Overdose Symptoms 
+
+------------------------------------------------------------
+
+Evidence of paediatric efficacy was seen in a dose-controlled ICU study in a largely post-operative population aged 1 month to ≤ 17 years. Approximately 50% of patients treated with dexmedetomidine did not require rescue addition of midazolam during a median treatment period of 20.3 hours, not exceeding 24 hours. Data on treatment for > 24 hours is not available. Data in new-born infants (28 – 44 weeks gestation) is very limited and restricted to low doses (≤ 0.2 mcg/kg/h) (see sections 5.2 and 4.4). New-born infants may be particularly sensitive to the bradycardic effects of Dexdor in the presence of hypothermia and in conditions of heart rate-dependent cardiac output. 
+In double blind comparator controlled ICU studies the incidence of cortisol suppression in patients treated with dexmedetomidine (n=778) was 0.5% compared with 0% in patients treated with either midazolam (n=338) or propofol (n=275). The event was reported as mild in 1 and moderate in 3 cases.
+Procedural/awake sedation 
+The safety and efficacy of dexmedetomidine for sedation of non-intubated patients prior to and/or during surgical and diagnostic procedures was evaluated in two randomised, double-blind, placebo-controlled multicentre clinical trials.
+▪ Study 1 randomised patients undergoing elective surgeries/procedures under monitored anaesthesia care and local/regional anaesthesia to receive a loading infusion of dexmedetomidine either 1 µg/kg (n=129) or 0.5 µg/kg (n=134), or placebo (normal saline; n=63) given over 10 minutes and followed by a maintenance infusion started at 0.6 µg/kg/h. The maintenance infusion of study drug could be titrated from 0.2 µg/kg/h to 1 µg/kg/h. The proportion of patients that achieved the targeted sedation level (Observer's Assessment of Alertness/Sedation Scale ≤4) without need for rescue midazolam was 54% of the patients receiving dexmedetomidine 1 µg/kg and 40% of the patients receiving dexmedetomidine 0.5 µg/kg compared to 3% of patients receiving the placebo.The risk difference in proportion of subjects randomised to dexmedetomidine 1 µg/kg group and dexmedetomidine 0.5 µg/kg group not requiring rescue midazolam was 48% (95% CI: 37 % - 57%) and 40% (95% CI: 28 % - 48%), respectively compared placebo. The median (range) midazolam rescue dose was 1.5 (0.5-7.0) mg in the dexmedetomidine1.0 µg/kg group, 2.0 (0.5-8.0) mg in the dexmedetomidine 0.5 µg/kg group, and 4.0 (0.5-14.0) mg in the placebo group. The difference in means in dose of rescue midazolam in dexmedetomidine 1 µg/kg and dexmedetomidine 0.5 µg/kg group compared to placebo was -3.1 mg (95% CI: -3.8 - -2.5) and -2.7 mg (95% CI: -3.3 - -2.1), respectively favouring dexmedetomidine.The median time to first rescue dose was 114 minutes in the dexmedetomidine 1.0 µg/kg group, 40 minutes in the dexmedetomidine 0.5 µg/kg group, and 20 minutes in the placebo group. 
+▪ Study 2 randomised patients undergoing awake fibreoptic intubation under topical anaesthesia to receive a loading infusion of dexmedetomidine 1 µg/kg (n=55) or placebo (normal saline) (n=50) given over 10 minutes and followed by a fixed maintenance infusion of 0.7 µg/kg/h. To maintain a Ramsay Sedation Scale ≥2 53% of the patients receiving dexmedetomidine did not require midazoloam rescue vs. 14% of patients receiving placebo. The risk difference in proportion of subjects randomised to dexmedetomidine not requiring rescue midazolam was 43% (95% CI: 23 % - 57%) compared placebo. The mean midazolam rescue dose was 1.1 mg in the dexmedetomidine group, and 2.8 mg in the placebo group. The difference in means in dose of rescue midazolam was -1.8 mg (95% CI: -2.7 - -0.86) favouring dexmedetomidine.
+
+5.2 Pharmacokinetic properties The pharmacokinetics of dexmedetomidine has been assessed following short term IV administration in healthy volunteers and long term infusion in ICU population. 
+Distribution 
+Dexmedetomidine exhibits a two-compartment disposition model. In healthy volunteers it exhibits a rapid distribution phase with a central estimate of the distribution half-life (t1/2α) of about 6 minutes. The mean estimate of the terminal elimination half-life (t1/2) is approximately 1.9 to 2.5 h (min 1.35, max 3.68 h) and the mean estimate of the steady-state volume of distribution (Vss) is approximately 1.16 to 2.16 l/kg (90 to 151 litres). Plasma clearance (Cl) has a mean estimated value of 0.46 to 0.73 l/h/kg (35.7 to 51.1 l/h). The mean body weight associated with these Vss and Cl estimates was 69 kg. Plasma pharmacokinetics of dexmedetomidine is similar in the ICU population following infusion >24 h. The estimated pharmacokinetic parameters are: t1/2 approximately 1.5 hours, Vss approximately 93 litres and Cl approximately 43 l/h. The pharmacokinetics of dexmedetomidine is linear in the dosing range from 0.2 to 1.4 µg/kg/h and it does not accumulate in treatments lasting up to 14 days. Dexmedetomidine is 94% bound to plasma proteins. Plasma protein binding is constant over the concentration range of 0.85 to 85 ng/ml. Dexmedetomidine binds to both human serum albumin and Alpha-1-acid glycoprotein with serum albumin as the major binding protein of dexmedetomidine in plasma.
+Biotransformation and Elimination 
+Dexmedetomidine is eliminated by extensive metabolism in the liver. There are three types of initial metabolic reactions; direct N-glucuronidation, direct N-methylation and cytochrome P450 catalysed oxidation. The most abundant circulating dexmedetomidine metabolites are two isomeric N-glucuronides. Metabolite H-1, N-methyl 3-hydroxymethyl dexmedetomidine O-glucuronide, is also a major circulating product of dexmedetomidine biotransformation. Cytochrome P-450 catalyses the formation of two minor circulating metabolites, 3-hydroxymethyl dexmedetomidine produced by hydroxylation at the 3-methyl group of dexmedetomidine and H-3 produced by oxidation in the imidazole ring. Available data suggest that the formation of the oxidised metabolites is mediated by several CYP forms (CYP2A6, CYP1A2, CYP2E1, CYP2D6 and CYP2C19). These metabolites have negligible pharmacological activity. 
+Following IV administration of radiolabeled dexmedetomidine an average 95% of radioactivity was recovered in the urine and 4% in the faeces after nine days. The major urinary metabolites are the two isomeric N-glucuronides, which together accounted for approximately 34% of the dose and N-methyl 3-hydroxymethyl dexmedetomidine O-glucuronide that accounted for 14.51% of the dose. The minor metabolites dexmedetomidine carboxylic acid, 3-hydroxymethyl dexmedetomidine and its O-glucuronide individually comprised 1.11 to 7.66% of the dose. Less than 1% of unchanged parent drug was recovered in the urine. Approximately 28% of the urinary metabolites are unidentified minor metabolites. 
+Special Populations 
+No major pharmacokinetic differences have been observed based on gender or age.
+Dexmedetomidine plasma protein binding is decreased in subjects with hepatic impairment compared with healthy subjects. The mean percentage of unbound dexmedetomidine in plasma ranged from 8.5% in healthy subjects to 17.9% in subjects with severe hepatic impairment. Subjects with varying degrees of hepatic impairment (Child-Pugh Class A, B, or C) had decreased hepatic clearance of dexmedetomidine and prolonged plasma elimination t1/2. The mean plasma clearance values of unbound dexmedetomidine for subjects with mild, moderate, and severe hepatic impairment were 59%, 51% and 32% of those observed in the normal healthy subjects, respectively. The mean t1/2 for the subjects with mild, moderate or severe hepatic impairment was prolonged to 3.9, 5.4, and 7.4 hours, respectively. Although dexmedetomidine is administered to effect, it may be necessary to consider initial/maintenance dose reduction in patients with hepatic impairment depending on the degree of impairment and the response.
+The pharmacokinetics of dexmedetomidine in subjects with severe renal impairment (creatinine clearance <30 ml/min) is not altered relative to healthy subjects. 
+Data in new-born infants (28 - 44 weeks gestation) to children 17 years of age are limited. Dexmedetomidine half life in children (1 months to 17 years) appears similar to that seen in adults, but in new-born infants (under 1 month) it appears higher. In the age groups 1 months to 6 years, body weight-adjusted plasma clearance appeared higher but decreased in older children. Body weight-adjusted plasma clearance in new-born infants (under 1 month) appeared lower (0.9 l/h/kg) than in the older groups due to immaturity. The available data is summarised in the following table;
+
+Mean (95% CI)
+
+Age
+
+N

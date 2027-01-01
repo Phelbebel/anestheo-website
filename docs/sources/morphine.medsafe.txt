@@ -1,0 +1,91 @@
+DRUG       : morphine
+SOURCE     : Medsafe (New Zealand Data Sheet)
+LABEL      : Morphine Sulfate (Biomed) 1 mg/mL Solution for injection
+URL        : https://www.medsafe.govt.nz/profs/Datasheet/m/Morphinesulphateinjbiomed.pdf
+PUBLISHED  : 18 June 2026
+RETRIEVED  : 2026-12-28
+NOTE       : Sections 4.2 (acute pain) and 4.3 only.
+
+================================================================
+
+4.2 Dose and method of administration
+Dose
+Note: Opioid antagonists and facilities for administration of oxygen and control of respiration
+should be available during and immediately following parenteral administration.
+Slow Intravenous Administration
+Adults: Morphine may be administered intravenously when a rapid onset of action is
+desired. The dose is usually in the range of 2.5 to 15 mg given slowly over 4 to 5 minutes.
+Children: When a rapid onset of action is desirable, in a closely monitored environment,
+morphine may be titrated intravenously with caution, in a dose of 0.05 to 0.1 mg/kg,
+incrementally over 5 to 15 minutes. Repeat intravenous dosing is unsubstantiated as a
+method of analgesia in children.
+Morphine is not usually given pre-operatively in children under 1 year, and it should be given
+with extreme care to neonates. It should not be given to premature infants (see section 4.3
+Contraindications).
+Continuous Intravenous Infusion
+The dosage of morphine should be titrated according to the patient’s analgesic requirements
+and previous opiate experience. For the management of acute pain via intravenous infusion,
+most adults with no previous history of opioid intake can be continued on 0.5 to 2.0 mg/hour
+after adequate analgesia has been established.
+In children, an infusion dose of 0.01 to 0.05 mg/kg/hour morphine to a maximum intravenous
+dose of 4 mg/hour is recommended.
+It is recommended that an opioid antagonist and equipment for artificial ventilation be
+available.
+Patient-Controlled Analgesia (PCA)
+Patient-controlled analgesia allows patients to assess their own level of pain and
+consequently titrate the amount of morphine they require for adequate pain control against
+sedation and other side effects.
+The dosages and time intervals are preset into a microprocessor-controlled infusion pump.
+When the patient experiences pain, a button is depressed by the patient and a dose of
+morphine is administered intravenously. If the patient should depress the button before the
+preset time interval (lockout interval) has elapsed, no extra drug is administered.
+For adults, demand doses of 0.5 to a maximum of 1.5 mg morphine have been given via
+PCA using a lockout interval of 6 to 10 minutes. Along with the self-administered dose of
+morphine, some syringe pumps also deliver a background continuous infusion of morphine
+at a basal rate. If a background infusion is adopted, a dose of 1 mg/hour morphine is often
+used in adults. Some PCA pumps allow a maximum dosage over a defined period to be
+preset in order to avoid patient overdosage.
+There is limited clinical experience of the use of patient-controlled analgesia in children.
+However, a demand dose of 0.01 to 0.025 mg/kg morphine has been used successfully in
+children and adolescents between the ages of 7 to 19 years with a lockout interval of
+6 to 10 minutes. If a background infusion is employed, an infusion dose of 0.015 mg/kg/hour
+morphine may be used in children.
+The demand dosage and lockout interval should be determined according to the patient’s
+analgesic requirements. Patients receiving a background infusion of morphine should
+generally receive a smaller demand dose relative to equivalent patients utilising a demand
+dose only.
+Techniques such as PCA with background continuous infusion are associated with a higher
+rate of adverse effects and require close monitoring.
+[cancer-pain and dose-escalation text omitted]
+4.3 Contraindications
+Morphine sulfate is contraindicated in the following situations:
+ • patients with known hypersensitivity to morphine or other opioids;
+ • patients with asthma or other obstructive airways disorder;
+ • patients with severe respiratory disorder, acute respiratory disorder, respiratory
+ depression or failure, especially in the presence of cyanosis and/or excessive bronchial
+ secretion;
+ other conditions where respiratory reserve is depleted, such as emphysema, chronic
+ bronchitis or kyphoscoliosis;
+ • cor pulmonale;
+ • severe depressed level of consciousness;
+ • diabetic ketoacidosis where there is a danger of coma;
+ • severe liver disease or incipient hepatic encephalopathy;
+ • following biliary tract surgery or surgical anastomosis;
+ • biliary pain;
+ • gastrointestinal obstruction;
+ • paralytic ileus;
+ • suspected surgical abdomen;
+ • acute diarrhoeal conditions associated with antibiotic-induced pseudomembranous
+ colitis;
+ • diarrhoea caused by poisoning (until the toxic material has been eliminated);
+ • in patients who are taking or who have taken monoamine oxidase inhibitors
+ (MAOI’s) within the previous fourteen days;
+ • phaeochromocytoma (due to risk of pressor response to histamine release);
+ • arrhythmia;
+ • cardiac failure secondary to lung disorder;
+ • alcoholism or delirium tremens;
+ • comatose patients;
+ • head injury;
+ • brain tumour;
+ • increased intracranial or cerebrospinal pressure and in convulsive states such as status
+ epilepticus, tetanus or strychnine poisoning. (see section

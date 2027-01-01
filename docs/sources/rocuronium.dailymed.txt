@@ -1,0 +1,1443 @@
+DRUG       : rocuronium
+SOURCE     : DailyMed (FDA Structured Product Label)
+LABEL      : ROCURONIUM (ROCURONIUM BROMIDE) INJECTION, SOLUTION [PHLOW CORPORATION]
+SET ID     : ad34ecc7-ff1f-4ee5-a235-e453873d0313
+PUBLISHED  : Dec 11, 2026
+DOCUMENT   : HUMAN PRESCRIPTION DRUG LABEL
+URL        : https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ad34ecc7-ff1f-4ee5-a235-e453873d0313
+RETRIEVED  : 2026-12-20
+REJECTED   : ROCURONIUM BROMIDE SOLUTION [MEDICAL PURCHASING SOLUTIONS, LLC]  [not identified as a parenteral product] | ROCURONIUM BROMIDE SOLUTION [MEDICAL PURCHASING SOLUTIONS, LLC]  [not identified as a parenteral product] | ROCURONIUM BROMIDE SOLUTION [XGEN PHARMACEUTICALS DJB, INC.]  [not identified as a parenteral product]
+
+================================================================
+
+2 DOSAGE AND ADMINISTRATION
+
+To be administered only by experienced clinicians or adequately trained individuals supervised by an experienced clinician familiar with the use, actions, characteristics, and complications of neuromuscular
+
+blocking agents. ( 2.1 )
+
+Individualize the dose for each patient. ( 2.1 )
+
+Peripheral nerve stimulator recommended for determination of drug response and need for additional doses, and to evaluate recovery. ( 2.1 )
+
+Store Rocuronium Bromide Injection with cap and ferrule intact and in a manner that minimizes the possibility of selecting the wrong product. ( 2.1 )
+
+Tracheal intubation: Recommended initial dose is 0.6 mg/kg. ( 2.2 )
+
+Rapid sequence intubation: 0.6 to 1.2 mg/kg. ( 2.3 )
+
+Maintenance doses: Guided by response to prior dose, not administered until recovery is evident. ( 2.4 )
+
+Continuous infusion: Initial rate of 10 to 12 mcg/kg/min. Start only after early evidence of spontaneous recovery from an intubating dose. ( 2.5 )
+
+2.1 Important Dosing and Administration Information
+
+------------------------------------------------------------
+
+[see Dosage and Administration ( 2.6 ), Warnings and Precautions ( 5.10 ,
+
+5.13 ), Drug Interactions ( 7.2 ,
+
+7.3 ,
+
+7.4 ,
+
+7.5 ,
+
+7.6 ,
+
+7.8 ,
+
+7.10 ), and Use in Specific Populations ( 8.6 )].
+
+Risk of Medication Errors: 
+Accidental administration of neuromuscular blocking agents may be fatal. Store Rocuronium Bromide Injection with the cap and ferrule intact and in a manner that minimizes the possibility of selecting the wrong product
+
+[see Warnings and Precautions ( 5.3 )].
+
+2.2 Dose for Tracheal Intubation
+
+------------------------------------------------------------
+
+[see   Dosage and Administration ( 
+2.7 
+) 
+].   These infusion solutions should be used within 24 hours of mixing. Unused portions of infusion solutions should be discarded.
+
+Infusion rates of Rocuronium Bromide Injection can be individualized for each patient using the following tables for 3 different concentrations of rocuronium bromide solution as guidelines:
+
+TABLE 1: Infusion Rates Using Rocuronium Bromide Injection (0.5 mg/mL)* 
+
+Patient 
+
+Weight 
+
+Drug Delivery Rate (mcg/kg/min) 
+
+(kg) 
+
+(lbs) 
+
+4 
+
+5 
+
+6 
+
+7 
+
+8 
+
+9 
+
+10 
+
+12 
+
+14 
+
+16 
+
+Infusion Delivery Rate (mL/hr) 
+
+10 
+
+22 
+
+4.8 
+
+6 
+
+7.2 
+
+8.4 
+
+9.6 
+
+10.8 
+
+12 
+
+14.4 
+
+16.8 
+
+19.2 
+
+15 
+
+33 
+
+7.2 
+
+9 
+
+10.8 
+
+12.6 
+
+14.4 
+
+16.2 
+
+18 
+
+21.6 
+
+25.2 
+
+28.8 
+
+20 
+
+44 
+
+9.6 
+
+12 
+
+14.4 
+
+16.8 
+
+19.2 
+
+21.6 
+
+24 
+
+28.8 
+
+33.6 
+
+38.4 
+
+25 
+
+55 
+
+12 
+
+15 
+
+18 
+
+21 
+
+24 
+
+27 
+
+30 
+
+36 
+
+42 
+
+48 
+
+35 
+
+77 
+
+16.8 
+
+21 
+
+25.2 
+
+29.4 
+
+33.6 
+
+37.8 
+
+42 
+
+50.4 
+
+58.8 
+
+67.2 
+
+50 
+
+110 
+
+24 
+
+30 
+
+36 
+
+42 
+
+48 
+
+54 
+
+60 
+
+72 
+
+84 
+
+96 
+
+60 
+
+132 
+
+28.8 
+
+36 
+
+43.2 
+
+50.4 
+
+57.6 
+
+64.8 
+
+72 
+
+86.4 
+
+100.8 
+
+115.2 
+
+70 
+
+154 
+
+33.6 
+
+42 
+
+50.4 
+
+58.8 
+
+67.2 
+
+75.6 
+
+84 
+
+100.8 
+
+117.6 
+
+134.4 
+
+80 
+
+176 
+
+38.4 
+
+48 
+
+57.6 
+
+67.2 
+
+76.8 
+
+86.4 
+
+96 
+
+115.2 
+
+134.4 
+
+153.6 
+
+90 
+
+198 
+
+43.2 
+
+54 
+
+64.8 
+
+75.6 
+
+86.4 
+
+97.2 
+
+108 
+
+129.6 
+
+151.2 
+
+172.8 
+
+100 
+
+220 
+
+48 
+
+60 
+
+72 
+
+84 
+
+96 
+
+108 
+
+120 
+
+144 
+
+168 
+
+192 
+
+* 50 mg Rocuronium Bromide Injection in 100 mL solution.
+
+TABLE 2: Infusion Rates Using Rocuronium Bromide Injection (1 mg/mL)* 
+
+Patient 
+
+Weight 
+
+Drug Delivery Rate (mcg/kg/min) 
+
+(kg) 
+
+(lbs) 
+
+4 
+
+5 
+
+6 
+
+7 
+
+8 
+
+9 
+
+10 
+
+12 
+
+14 
+
+16 
+
+Infusion Delivery Rate (mL/hr) 
+
+10 
+
+22 
+
+2.4 
+
+3 
+
+3.6 
+
+4.2 
+
+4.8 
+
+5.4 
+
+6 
+
+7.2 
+
+8.4 
+
+9.6 
+
+15 
+
+33 
+
+3.6 
+
+4.5 
+
+5.4 
+
+6.3 
+
+7.2 
+
+8.1 
+
+9 
+
+10.8 
+
+12.6 
+
+14.4 
+
+20 
+
+44 
+
+4.8 
+
+6 
+
+7.2 
+
+8.4 
+
+9.6 
+
+------------------------------------------------------------
+
+Pediatric Patients: 
+
+The recommended initial intubation dose of Rocuronium Bromide Injection is 0.6 mg/kg; however, a lower dose of 0.45 mg/kg may be used depending on anesthetic technique and the age of the patient.
+
+For sevoflurane (induction) Rocuronium Bromide Injection doses of 0.45 mg/kg and 0.6 mg/kg in general produce excellent to good intubating conditions within 75 seconds.  When halothane is used, a 0.6 mg/kg dose of Rocuronium Bromide Injection resulted in excellent to good intubating conditions within 60 seconds.
+
+
+------------------------------------------------------------
+
+The time to maximum block for an intubating dose was shortest in infants (28 days up to 3 months) and longest in neonates (birth to less than 28 days). The duration of clinical relaxation following an intubating dose is shortest in children (greater than 2 years up to 11 years) and longest in infants.
+
+
+------------------------------------------------------------
+
+When sevoflurane is used for induction and isoflurane/nitrous oxide for maintenance of general anesthesia, maintenance dosing of Rocuronium Bromide Injection can be administered as bolus doses of 0.15 mg/kg at reappearance of T 3 in all pediatric age groups. Maintenance dosing can also be administered at the reappearance of T 2 at a rate of 7 to 10 mcg/kg/min, with the lowest dose requirement for neonates (birth to less than 28 days) and the highest dose requirement for children (greater than 2 years up to 11 years).
+
+
+------------------------------------------------------------
+
+When halothane is used for general anesthesia, patients ranging from 3 months old through adolescence can be administered Rocuronium Bromide Injection maintenance doses of 0.075 to 0.125 mg/kg upon return of T 1 to 0.25% to provide clinical relaxation for 7 to 10 minutes.  Alternatively, a continuous infusion of Rocuronium Bromide Injection initiated at a rate of 12 mcg/kg/min upon return of T 1 to 10% (one twitch present in train-of-four) may also be used to maintain neuromuscular blockade in pediatric patients.
+
+
+------------------------------------------------------------
+
+Additional information for administration to pediatric patients of all age groups is presented elsewhere in the label
+
+[see   Clinical Pharmacology ( 12.2 ) 
+]. 
+
+The infusion of Rocuronium Bromide Injection must be individualized for each patient. The rate of administration should be adjusted according to the patient’s twitch response as monitored with the use of a peripheral nerve stimulator.  Spontaneous recovery and reversal of neuromuscular blockade following discontinuation of Rocuronium Bromide Injection infusion may be expected to proceed at rates comparable to that following similar total exposure to single bolus doses
+
+[see   Clinical Pharmacology ( 12.2 ) 
+]. 
+
+
+------------------------------------------------------------
+
+Rocuronium Bromide Injection is not recommended for rapid sequence intubation in pediatric patients.
+
+Geriatric Patients:
+
+Geriatric patients (65 years or older) exhibited a slightly prolonged median (range) clinical duration of 46 (22 to 73), 62 (49 to 75), and 94 (64 to 138) minutes under opioid/nitrous oxide/oxygen anesthesia following doses of 0.6, 0.9, and 1.2 mg/kg, respectively.  No differences in duration of neuromuscular blockade following maintenance doses of Rocuronium Bromide Injection were observed between these subjects and younger subjects, but greater sensitivity of some older individuals cannot be ruled out
+
+[see Clinical Pharmacology ( 
+
+12.2 
+
+) and Clinical Studies ( 
+
+14.2 
+
+)]. [See also Warnings and Precautions ( 
+
+5.5 
+
+)]. 
+
+Patients with Renal or Hepatic Impairment: 
+
+No differences from patients with normal hepatic and kidney function were observed for onset time at a dose of 0.6 mg/kg Rocuronium Bromide Injection.  When compared to patients with normal renal and hepatic function, the mean clinical duration is similar in patients with end-stage renal disease undergoing renal transplant, and is about 1.5 times longer in patients with hepatic disease.  Patients with renal failure may have a greater variation in duration of effect
+
+[see Use in Specific Populations ( 
+
+8.6 
+
+, 
+
+8.7 
+
+) and Clinical Pharmacology ( 
+
+12.3 
+
+)]. 
+
+Obese Patients: 
+
+In obese patients, the initial dose of Rocuronium Bromide Injection 0.6 mg/kg should be based upon the patient’s actual body weight
+
+[see   Clinical Studies ( 
+14.1) 
+
+]. 
+
+An analysis across all US controlled clinical studies indicates that the pharmacodynamics of Rocuronium Bromide Injection are not different between obese and nonobese patients when dosed based upon their actual body weight. 
+
+Patients with Reduced Plasma Cholinesterase Activity: 
+
+Rocuronium metabolism does not depend on plasma cholinesterase so dosing adjustments are not needed in patients with reduced plasma cholinesterase activity. 
+
+Patients with Prolonged Circulation Time: 
+
+Because higher doses of Rocuronium Bromide Injection produce a longer duration of action, the initial dosage should usually not be increased in these patients to reduce onset time; instead, in these situations, when feasible, more time should be allowed for the drug to achieve onset of effect
+
+[see Warnings and Precautions ( 
+
+5.8 
+
+)]. 
+
+Patients with Drugs or Conditions Causing Potentiation of Neuromuscular Block: 
+
+The neuromuscular blocking action of Rocuronium Bromide Injection is potentiated by isoflurane and enflurane anesthesia.  Potentiation is minimal when administration of the recommended dose of Rocuronium Bromide Injection occurs prior to the administration of these potent inhalation agents.  The median clinical duration of a dose of 0.57 to 0.85 mg/kg was 34, 38, and 42 minutes under opioid/nitrous oxide/oxygen, enflurane and isoflurane maintenance anesthesia, respectively.  During 1 to 2 hours of infusion, the infusion rate of Rocuronium Bromide Injection required to maintain about 95% block was decreased by as much as 40% under enflurane and isoflurane anesthesia
+
+[see   Drug Interactions ( 
+7.3 
+) 
+]. 
+
+2.7 Preparation for Administration of Rocuronium Bromide Injection
+
+------------------------------------------------------------
+
+3 DOSAGE FORMS AND STRENGTHS
+
+Rocuronium Bromide Injection is available as
+
+5 mL multiple dose vials containing 50 mg rocuronium bromide injection (10 mg/mL)
+
+5 mL multiple dose vials containing 50 mg rocuronium bromide injection (10 mg/mL). ( 3 )
+
+
+------------------------------------------------------------
+
+4 CONTRAINDICATIONS
+
+Rocuronium Bromide Injection is contraindicated in patients known to have hypersensitivity (e.g., anaphylaxis) to rocuronium bromide or other neuromuscular blocking agents
+
+[see  
+
+Warnings and Precautions (5.2) 
+
+]. 
+
+Hypersensitivity (e.g., anaphylaxis) to rocuronium bromide or other neuromuscular blocking agents. ( 4 )
+
+5 WARNINGS AND PRECAUTIONS
+
+------------------------------------------------------------
+
+[see Dosage and Administration ( 2.6 )].
+
+5.9 QT Interval Prolongation
+
+
+------------------------------------------------------------
+
+The overall analysis of ECG data in pediatric patients indicates that the concomitant use of Rocuronium Bromide Injection with general anesthetic agents can prolong the QTc interval
+
+[see   
+Clinical Studies (14.3) 
+
+]. 
+
+5.10 Conditions/Drugs Causing Potentiation of, or Resistance to, Neuromuscular Block
+
+------------------------------------------------------------
+
+[see Dosage and Administration ( 
+2.6 
+)].
+
+Resistance: 
+
+Resistance to nondepolarizing agents, consistent with up-regulation of skeletal muscle acetylcholine receptors, is associated with burns, disuse atrophy, denervation, and direct muscle trauma.  Receptor up-regulation may also contribute to the resistance to nondepolarizing muscle relaxants which sometimes develops in patients with cerebral palsy, patients chronically receiving anticonvulsant agents such as carbamazepine or phenytoin, or with chronic exposure to nondepolarizing agents.  When Rocuronium Bromide Injection is administered to these patients, shorter durations of neuromuscular block may occur, and infusion rates may be higher due to the development of resistance to nondepolarizing muscle relaxants.
+
+Potentiation or Resistance: 
+
+Severe acid-base and/or electrolyte abnormalities may potentiate or cause resistance to the neuromuscular blocking action of Rocuronium Bromide Injection.  No data are available in such patients and no dosing recommendations can be made.
+
+Rocuronium Bromide Injection-induced neuromuscular blockade was modified by alkalosis and acidosis in experimental pigs.  Both respiratory and metabolic acidosis prolonged the recovery time.  The potency of Rocuronium Bromide Injection was significantly enhanced in metabolic acidosis and alkalosis, but was reduced in respiratory alkalosis.  In addition, experience with other drugs has suggested that acute (e.g., diarrhea) or chronic (e.g., adrenocortical insufficiency) electrolyte imbalance may alter neuromuscular blockade.  Since electrolyte imbalance and acid-base imbalance are usually mixed, either enhancement or inhibition may occur.
+
+5.11 Incompatibility with Alkaline Solutions
+
+------------------------------------------------------------
+
+In pediatric patient studies worldwide (n=704), tachycardia occurred at an incidence of 5.3% (n=37), and it was judged by the investigator as related in 10 cases (1.4%).
+
+6.2 Postmarketing Experience
+
+The following adverse reactions have been identified during post-approval use of Rocuronium Bromide Injection. Because these reactions are reported voluntarily from a population of uncertain size, it is not always possible to reliably estimate their frequency or establish a causal relationship to drug exposure.
+
+Immune system disorders: In clinical practice, there have been reports of severe allergic reactions (anaphylactic and anaphylactoid reactions and shock) with Rocuronium Bromide Injection, including some that have been life-threatening and fatal
+
+[see Warnings and Precautions ( 5.2 )] .
+
+General disorders and administration site conditions: There have been reports of malignant hyperthermia with the use of Rocuronium Bromide Injection 
+
+[see Warnings and Precautions ( 5.7 )].
+
+7 DRUG INTERACTIONS
+
+------------------------------------------------------------
+
+[see Dosage and Administration ( 2.6 ) and Warnings and Precautions ( 5.10 )].
+
+7.4 Lithium Carbonate
+
+Lithium has been shown to increase the duration of neuromuscular block and decrease infusion requirements of neuromuscular blocking agents
+
+[see Warnings and Precautions ( 5.10 )].
+
+7.5 Local Anesthetics
+
+------------------------------------------------------------
+
+Pediatric Use: Onset time and duration will vary with dose, age, and anesthetic technique. Not recommended for rapid sequence intubation in pediatric patients. ( 8.4 )
+
+8.1 Pregnancy
+
+Developmental toxicology studies have been performed with rocuronium bromide in pregnant, conscious, nonventilated rabbits and rats.  Inhibition of neuromuscular function was the endpoint for high-dose selection.  The maximum tolerated dose served as the high-dose and was administered intravenously 3 times a day to rats (0.3 mg/kg, 15% to 30% of human intubation dose of 0.6 to 1.2 mg/kg based on the body surface unit of mg/m 2 ) from Day 6 to 17 and to rabbits (0.02 mg/kg, 25% human dose) from Day 6 to 18 of pregnancy.  High-dose treatment caused acute symptoms of respiratory dysfunction due to the pharmacological activity of the drug.  Teratogenicity was not observed in these animal species.  The incidence of late embryonic death was increased at the high dose in rats, most likely due to oxygen deficiency.  Therefore, this finding probably has no relevance for humans because immediate mechanical ventilation of the intubated patient will effectively prevent embryo-fetal hypoxia.  However, there are no adequate and well-controlled studies in pregnant women.  Rocuronium Bromide Injection should be used during pregnancy only if the potential benefit justifies the potential risk to the fetus.
+
+8.2 Labor and Delivery
+
+------------------------------------------------------------
+
+8.4 Pediatric Use
+
+
+------------------------------------------------------------
+
+The use of Rocuronium Bromide Injection has been studied in pediatric patients 3 months to 14 years of age under halothane anesthesia.  Of the pediatric patients anesthetized with halothane who did not receive atropine for induction, about 80% experienced a transient increase (30% or greater) in heart rate after intubation.  One of the 19 infants anesthetized with halothane and fentanyl who received atropine for induction experienced this magnitude of change
+
+
+------------------------------------------------------------
+
+[see Dosage and Administration ( 
+
+2.6 
+
+) and Clinical Studies ( 
+
+14.3 
+
+)]. 
+
+
+------------------------------------------------------------
+
+Rocuronium Bromide Injection was also studied in pediatric patients up to 17 years of age, including neonates, under sevoflurane (induction) and isoflurane/nitrous oxide (maintenance) anesthesia. Onset time and clinical duration varied with dose, the age of the patient, and anesthetic technique.  The overall analysis of ECG data in pediatric patients indicates that the concomitant use of Rocuronium Bromide Injection with general anesthetic agents can prolong the QTc interval.  The data also suggest that Rocuronium Bromide Injection may increase heart rate.  However, it was not possible to conclusively identify an effect of Rocuronium Bromide Injection independent of that of anesthesia and other factors.  Additionally, when examining plasma levels of Rocuronium Bromide Injection in correlation to QTc interval prolongation, no relationship was observed
+
+
+------------------------------------------------------------
+
+[see Dosage and Administration ( 
+
+2.6 
+
+), Warnings and Precautions ( 
+
+5.9 
+
+), and Clinical Studies ( 
+
+14.3 
+
+)]. 
+
+
+------------------------------------------------------------
+
+Rocuronium Bromide Injection is not recommended for rapid sequence intubation in pediatric patients.  Recommendations for use in pediatric patients are discussed in other sections
+
+
+------------------------------------------------------------
+
+[see Dosage and Administration ( 
+
+2.6 
+
+) and Clinical Pharmacology ( 
+
+12.2 
+
+)]. 
+
+8.5 Geriatric Use
+
+------------------------------------------------------------
+
+[see   Dosage and Administration ( 
+2.6 
+) 
+,  
+Warnings and Precautions ( 
+5.5 
+) 
+,  
+
+Clinical Pharmacology (12.2) 
+
+, and  
+
+Clinical Studies (14.2) 
+
+]. 
+
+8.6 Patients with Hepatic Impairment
+
+------------------------------------------------------------
+
+].   If used for rapid sequence induction in patients with ascites, an increased initial dosage may be necessary to assure complete block.  Duration will be prolonged in these cases.  The use of doses higher than 0.6 mg/kg has not been studied [see   Dosage and Administration ( 
+2.6 
+) 
+]. 
+
+8.7 Patients with Renal Impairment
+
+------------------------------------------------------------
+
+Pediatric
+
+† 1 to 12 yrs 
+
+0.6 (n=12) 
+
+100% 
+
+1.0 (0.5 to 2.3) 
+
+* Excludes patients undergoing Cesarean section.
+
+
+------------------------------------------------------------
+
+† Pediatric patients were under halothane anesthesia.
+
+Excellent intubating conditions = jaw relaxed, vocal cords apart and immobile, no diaphragmatic movement.
+
+Good intubating conditions = same as excellent but with some diaphragmatic movement. 
+
+Table 5
+
+------------------------------------------------------------
+
+presents the time to onset and clinical duration for the initial dose of Rocuronium Bromide Injection under opioid/nitrous oxide/oxygen anesthesia in adults and geriatric patients, and under halothane anesthesia in pediatric patients.
+
+
+------------------------------------------------------------
+
+TABLE 5:  Median (Range) Time to Onset and Clinical Duration Following Initial (Intubating) Dose During Opioid/Nitrous Oxide/Oxygen Anesthesia (Adults) and Halothane Anesthesia (Pediatric Patients) 
+
+Rocuronium Bromide 
+
+Injection Dose (mg/kg) 
+
+Administered 
+
+over 5 sec 
+
+Time to 
+
+≥80% Block 
+
+(min) 
+
+Time to 
+
+Maximum Block 
+
+(min) 
+
+Clinical 
+
+Duration 
+
+(min) 
+
+Adults 18 to 64 yrs 
+
+0.45 (n=50) 
+
+0.6 (n=142) 
+
+0.9 (n=20) 
+
+1.2 (n=18) 
+
+1.3 (0.8 to 6.2) 
+
+1.0 (0.4 to 6.0) 
+
+1.1 (0.3 to 3.8) 
+
+0.7 (0.4 to 1.7) 
+
+3.0 (1.3 to 8.2) 
+
+1.8 (0.6 to 13.0) 
+
+1.4 (0.8 to 6.2) 
+
+1.0 (0.6 to 4.7) 
+
+22 (12 to 31) 
+
+31 (15 to 85) 
+
+58 (27 to 111) 
+
+67 (38 to 160) 
+
+Geriatric ≥65 yrs 
+
+0.6 (n=31) 
+
+0.9 (n=5) 
+
+1.2 (n=7) 
+
+2.3 (1.0 to 8.3) 
+
+2.0 (1.0 to 3.0) 
+
+1.0 (0.8 to 3.5) 
+
+3.7 (1.3 to 11.3) 
+
+2.5 (1.2 to 5.0) 
+
+1.3 (1.2 to 4.7) 
+
+46 (22 to 73) 
+
+62 (49 to 75) 
+
+94 (64 to 138) 
+
+Infants 3 mo to 1 yr 
+
+0.6 (n=17) 
+
+0.8 (n=9) 
+
+    — 
+
+    — 
+
+0.8 (0.3 to 3.0) 
+
+0.7 (0.5 to 0.8) 
+
+41 (24 to 68) 
+
+40 (27 to 70) 
+
+
+------------------------------------------------------------
+
+Pediatric 1 to 12 yrs 
+
+0.6 (n=27) 
+
+0.8 (n=18) 
+
+0.8 (0.4 to 2.0) 
+
+    — 
+
+1.0 (0.5 to 3.3) 
+
+0.5 (0.3 to 1.0) 
+
+26 (17 to 39) 
+
+30 (17 to 56) 
+
+n = the number of patients who had time to maximum block recorded.
+
+Clinical duration = time until return to 25% of control T 1 .  Patients receiving doses of 0.45 mg/kg who achieved less than 90% block (16% of these patients) had about 12 to 15 minutes to 25% recovery.
+
+
+------------------------------------------------------------
+
+Table 6 presents the time to onset and clinical duration for the initial dose of Rocuronium Bromide Injection under sevoflurane (induction) and isoflurane/nitrous oxide (maintenance) anesthesia in pediatric patients.
+
+
+------------------------------------------------------------
+
+TABLE 6: Median (Range) Time to Onset and Clinical Duration Following Initial (Intubating) Dose During Sevoflurane (induction) and Isoflurane/Nitrous Oxide (maintenance) Anesthesia (Pediatric Patients) 
+
+Rocuronium Bromide Injection  
+Dose (mg/kg) Administered over 5 sec 
+
+Time to Maximum Block (min) 
+
+Time to Reappearance T 3 
+
+(min) 
+
+
+------------------------------------------------------------
+
+Neonates birth to <28 days 
+
+0.45 (n=5) 
+
+0.6 (n=10) 
+
+1 (n=6) 
+
+1.1 (0.6 to 2.2) 
+
+1.0 (0.2 to 2.1) 
+
+0.6 (0.3 to 1.8) 
+
+40.3 (32.5 to 62.6) 
+
+49.7 (16.6 to 119.0) 
+
+114.4 (92.6 to 136.3) 
+
+Infants 28 days to ≤3 mo 
+
+0.45 (n=9) 
+
+0.6 (n=11) 
+
+1 (n=5) 
+
+0.5 (0.4 to 1.3) 
+
+0.4 (0.2 to 0.8) 
+
+0.3 (0.2 to 0.7) 
+
+49.1 (13.5 to 79.9) 
+
+59.8 (32.3 to 87.8) 
+
+103.3 (90.8 to 155.4) 
+
+Toddlers >3 mo to ≤2 yrs 
+
+0.45 (n=17) 
+
+0.6 (n=29) 
+
+1 (n=15) 
+
+0.8 (0.3 to 1.9) 
+
+0.6 (0.2 to 1.6) 
+
+0.5 (0.2 to 1.5) 
+
+39.2 (16.9 to 59.4) 
+
+44.2 (18.9 to 68.8) 
+
+72 (36.2 to 128.2) 
+
+Children >2 yrs to ≤11 yrs 
+
+0.45 (n=14) 
+
+0.6 (n=37) 
+
+1 (n=16) 
+
+0.9 (0.4 to 1.9) 
+
+0.8 (0.3 to 1.7) 
+
+0.7 (0.4 to 1.2) 
+
+21.5 (17.5 to 38.0) 
+
+36.7 (20.1 to 65.9) 
+
+53.1 (31.2 to 89.9) 
+
+Adolescents >11 to ≤17 yrs 
+
+0.45 (n=18) 
+
+0.6 (n=31) 
+
+1 (n=14) 
+
+1.0 (0.5 to 1.7) 
+
+0.9 (0.2 to 2.1) 
+
+0.7 (0.5 to 1.2) 
+
+37.5 (18.3 to 65.7) 
+
+41.4 (16.3 to 91.2) 
+
+67.1 (25.6 to 93.8) 
+
+n=the number of patients with the highest number of observations for time to maximum block or reappearance T 3 .
+
+The time to 80% or greater block and clinical duration as a function of dose are presented in
+
+Figures 1 and
+
+2 .
+
+FIGURE 1: Time to 80% or Greater Block vs. Initial Dose of Rocuronium Bromide Injection by Age Group (Median, 25th and 75th Percentile, and Individual Values) 
+
+[FIGURE OR TABLE SUPPLIED AS AN IMAGE - ITS CONTENT IS NOT IN THE TEXT OF THIS LABEL]
+
+------------------------------------------------------------
+
+[see Dosage and Administration ( 
+
+2.4 
+
+)]. 
+
+FIGURE 3: Duration of Clinical Effect vs. Number of Rocuronium Bromide Injection Maintenance Doses, by Dose  
+
+[FIGURE OR TABLE SUPPLIED AS AN IMAGE - ITS CONTENT IS NOT IN THE TEXT OF THIS LABEL]
+
+------------------------------------------------------------
+
+In clinical trials with halothane, pediatric patients (n=27) who received 0.5 mg/kg edrophonium had increases in the median T 4 /T 1 from 37% at reversal to 93% after 2 minutes.  Pediatric patients (n=58) who received 1 mg/kg edrophonium had increases in the median T 4 /T 1 from 72% at reversal to 100% after 2 minutes.  Infants (n=10) who were reversed with 0.03 mg/kg neostigmine recovered from 25% to 75% T 1 within 4 minutes.
+
+There were no reports of less than satisfactory clinical recovery of neuromuscular function.
+
+The neuromuscular blocking action of Rocuronium Bromide Injection may be enhanced in the presence of potent inhalation anesthetics
+
+[see   
+Drug Interactions (7.3) 
+
+]. 
+
+Hemodynamics: 
+
+
+------------------------------------------------------------
+
+There were no dose-related effects on the incidence of changes from baseline (30% or greater) in mean arterial blood pressure (MAP) or heart rate associated with Rocuronium Bromide Injection administration over the dose range of 0.12 to 1.2 mg/kg (4 x ED 95 ) within 5 minutes after Rocuronium Bromide Injection administration and prior to intubation.  Increases or decreases in MAP were observed in 2% to 5% of geriatric and other adult patients, and in about 1% of pediatric patients. Heart rate changes (30% or greater) occurred in 0% to 2% of geriatric and other adult patients.  Tachycardia (30% or greater) occurred in 12 of 127 pediatric patients.  Most of the pediatric patients developing tachycardia were from a single study where the patients were anesthetized with halothane and who did not receive atropine for induction
+
+[see   
+Clinical Studies (14.3) 
+
+].   In US studies, laryngoscopy and tracheal intubation following Rocuronium Bromide Injection administration were accompanied by transient tachycardia (30% or greater increases) in about one-third of adult patients under opioid/nitrous oxide/oxygen anesthesia.  Animal studies have indicated that the ratio of vagal:neuromuscular block following Rocuronium Bromide Injection administration is less than vecuronium but greater than pancuronium.  The tachycardia observed in some patients may result from this vagal blocking activity.
+
+Histamine Release: 
+
+In studies of histamine release, clinically significant concentrations of plasma histamine occurred in 1 of 88 patients.  Clinical signs of histamine release (flushing, rash, or bronchospasm) associated with the administration of Rocuronium Bromide Injection were assessed in clinical trials and reported in 9 of 1,137 (0.8%) patients.
+
+figure 1 
+
+figure 2 
+
+figure 3 
+
+12.3 Pharmacokinetics
+
+------------------------------------------------------------
+
+pharmacokinetic studies, the data from the studies was used to develop population estimates of the parameters for the subpopulations represented (e.g., geriatric, pediatric, renal, and hepatic impairment).  These population-based estimates and a measure of the estimate variability are contained in the following section.
+
+Following intravenous administration of Rocuronium Bromide Injection, plasma levels of rocuronium follow a three-compartment open model.  The rapid distribution half-life is 1 to 2 minutes and the slower distribution half-life is 14 to 18 minutes.  Rocuronium is approximately 30% bound to human plasma proteins.  In geriatric and other adult surgical patients undergoing either opioid/nitrous oxide/oxygen or inhalational anesthesia, the observed pharmacokinetic profile was essentially unchanged
+
+
+------------------------------------------------------------
+
+[see Dosage and Administration ( 
+
+2.6 
+
+)]. 
+
+TABLE 7:  Mean (SD) Pharmacokinetic Parameters in Adults (n=22; ages 27 to 58 yrs) and Geriatric (n=20; 65 yrs or greater) During Opioid/Nitrous Oxide/Oxygen Anesthesia 
+
+PK Parameters 
+
+Adults 
+
+(Ages 27 to 58 yrs) 
+
+Geriatrics 
+
+(≥65 yrs) 
+
+Clearance (L/kg/hr) 
+
+0.25 (0.08) 
+
+0.21 (0.06) 
+
+Volume of Distribution 
+
+at Steady State (L/kg) 
+
+0.25 (0.04) 
+
+0.22 (0.03) 
+
+t 1/2  ß Elimination (hr) 
+
+1.4 (0.4) 
+
+1.5 (0.4) 
+
+In general, studies with normal adult subjects did not reveal any differences in the pharmacokinetics of rocuronium due to gender.
+
+Studies of distribution, metabolism, and excretion in cats and dogs indicate that rocuronium is eliminated primarily by the liver.  The rocuronium analog 17-desacetyl-rocuronium, a metabolite, has been rarely observed in the plasma or urine of humans administered single doses of 0.5 to 1 mg/kg with or without a subsequent infusion (for up to 12 hr) of rocuronium.  In the cat, 17-desacetyl-rocuronium has approximately one-twentieth the neuromuscular blocking potency of rocuronium.  The effects of renal failure and hepatic disease on the pharmacokinetics and pharmacodynamics of rocuronium in humans are consistent with these findings.
+
+In general, patients undergoing cadaver kidney transplant have a small reduction in clearance which is offset pharmacokinetically by a corresponding increase in volume, such that the net effect is an unchanged plasma half-life.  Patients with demonstrated liver cirrhosis have a marked increase in their volume of distribution resulting in a plasma half-life approximately twice that of patients with normal hepatic function. 
+
+Table 8  shows the pharmacokinetic parameters in subjects with either impaired renal or hepatic function.
+
+TABLE 8:  Mean (SD) Pharmacokinetic Parameters in Adults with Normal Renal and Hepatic Function (n=10, ages 23 to 65), Renal Transplant Patients (n=10, ages 21 to 45), and Hepatic Dysfunction Patients (n=9, ages 31 to 67) During Isoflurane Anesthesia 
+
+PK Parameters 
+
+Normal Renal 
+
+and Hepatic 
+
+Function 
+
+Renal 
+
+Transplant 
+
+Patients 
+
+Hepatic 
+
+Dysfunction 
+
+Patients 
+
+Clearance (L/kg/hr) 
+
+0.16 (0.05)* 
+
+0.13 (0.04) 
+
+0.13 (0.06) 
+
+Volume of Distribution 
+
+at Steady State (L/kg) 
+
+0.26 (0.03) 
+
+0.34 (0.11) 
+
+0.53 (0.14) 
+
+t 1/2  ß Elimination (hr) 
+
+2.4 (0.8)* 
+
+2.4 (1.1) 
+
+4.3 (2.6) 
+
+* Differences in the calculated t 1/2  β
+
+  and Cl between this study and the study in young adults vs. geriatrics (≥65 years) is related to the different sample populations and anesthetic techniques.
+
+The net result of these findings is that subjects with renal failure have clinical durations that are similar to but somewhat more variable than the duration that one would expect in subjects with normal renal function.  Hepatically impaired patients, due to the large increase in volume, may demonstrate clinical durations approaching 1.5 times that of subjects with normal hepatic function.  In both populations the clinician should individualize the dose to the needs of the patient
+
+
+------------------------------------------------------------
+
+[see Dosage and Administration ( 
+
+2.6 
+
+)]. 
+
+Tissue redistribution accounts for most (about 80%) of the initial amount of rocuronium administered.  As tissue compartments fill with continued dosing (4 to 8 hours), less drug is redistributed away from the site of action and, for an infusion-only dose, the rate to maintain neuromuscular blockade falls to about 20% of the initial infusion rate.  The use of a loading dose and a smaller infusion rate reduces the need for adjustment of dose.
+
+
+------------------------------------------------------------
+
+Pediatric Patients: 
+
+
+------------------------------------------------------------
+
+Under halothane anesthesia, the clinical duration of effects of Rocuronium Bromide Injection did not vary with age in patients 4 months to 8 years of age.  The terminal half-life and other pharmacokinetic parameters of rocuronium in these pediatric patients are presented in
+
+Table 9 .
+
+
+------------------------------------------------------------
+
+TABLE 9: Mean (SD) Pharmacokinetic Parameters of Rocuronium in Pediatric Patients (ages 3 to less than 12 mos, n=6; 1 to less than 3 yrs, n=5; 3 to less than 8 yrs, n=7) During Halothane Anesthesia 
+
+PK Parameters 
+
+Patient Age Range 
+
+3 to <12 mos 
+
+1 to <3 yrs 
+
+3 to <8 yrs 
+
+Clearance (L/kg/hr) 
+
+0.35 (0.08) 
+
+0.32 (0.07) 
+
+0.44 (0.16) 
+
+Volume of Distribution at Steady State (L/kg) 
+
+0.30 (0.04) 
+
+0.26 (0.06) 
+
+0.21 (0.03) 
+
+t 1/2 β
+
+  Elimination (hr) 
+
+1.3 (0.5) 
+
+1.1 (0.7) 
+
+0.8 (0.3) 
+
+Pharmacokinetics of Rocuronium Bromide Injection were evaluated using a population analysis of the pooled pharmacokinetic datasets from 2 trials under sevoflurane (induction) and isoflurane/nitrous oxide (maintenance) anesthesia. All pharmacokinetic parameters were found to be linearly proportional to body weight. In patients under the age of 18 years clearance (CL) and volume of distribution (V ss ) increase with bodyweight (kg) and age (years). As a result the terminal half-life of Rocuronium Bromide Injection decreases with increasing age from 1.1 hour to 0.7 to 0.8 hour.
+
+Table 10  presents the pharmacokinetic parameters in the different age groups in the studies with sevoflurane (induction) and isoflurane/nitrous oxide (maintenance) anesthesia.
+
+
+------------------------------------------------------------
+
+TABLE 10: Mean (SD) Pharmacokinetic Parameters of Rocuronium in Pediatric Patients During Sevoflurane (induction) and Isoflurane/Nitrous Oxide (maintenance) Anesthesia 
+
+PK Parameters 
+
+Patient Age Range 
+
+Birth to <28 days 
+
+28 days to ≤3 mos 
+
+3 mos to ≤2 yrs 
+
+2 to ≤11 yrs 
+
+11 to ≤17 yrs 
+
+CL (L/kg/hr) 
+
+0.31 (0.07) 
+
+0.30 (0.08) 
+
+0.33 (0.10) 
+
+0.35 (0.09) 
+
+0.29 (0.14) 
+
+Volume of Distribution (L/kg) 
+
+0.42 (0.06) 
+
+0.31 (0.03) 
+
+0.23 (0.03) 
+
+0.18 (0.02) 
+
+0.18 (0.01) 
+
+t
+
+1/2 β (hr) 
+
+1.1 (0.2) 
+
+0.9 (0.3) 
+
+0.8 (0.2) 
+
+0.7 (0.2) 
+
+0.8 (0.3) 
+
+13 NONCLINICAL TOXICOLOGY
+
+------------------------------------------------------------
+
+In US clinical studies, a total of 1,137 patients received Rocuronium Bromide Injection, including 176 pediatric, 140 geriatric, 55 obstetric, and 766 other adults.  Most patients (90%) were ASA physical status I or II, about 9% were ASA III, and 10 patients (undergoing coronary artery bypass grafting or valvular surgery) were ASA IV.  In European clinical studies, a total of 1,394 patients received Rocuronium Bromide Injection, including 52 pediatric, 128 geriatric (65 years or greater), and 1,214 other adults.
+
+14.1 Adult Patients
+
+Intubation using doses of Rocuronium Bromide Injection 0.6 to 0.85 mg/kg was evaluated in 203 adults in 11 clinical studies.  Excellent to good intubating conditions were generally achieved within 2 minutes and maximum block occurred within 3 minutes in most patients.  Doses within this range provide clinical relaxation for a median (range) time of 33 (14 to 85) minutes under opioid/nitrous oxide/oxygen anesthesia.  Larger doses (0.9 and 1.2 mg/kg) were evaluated in 2 studies with 19 and 16 patients under opioid/nitrous oxide/oxygen anesthesia and provided 58 (27 to 111) and 67 (38 to 160) minutes of clinical relaxation, respectively.
+
+Cardiovascular Disease: 
+
+In 1 clinical study, 10 patients with clinically significant cardiovascular disease undergoing coronary artery bypass graft received an initial dose of 0.6 mg/kg Rocuronium Bromide Injection.  Neuromuscular block was maintained during surgery with bolus maintenance doses of 0.3 mg/kg.  Following induction, continuous 8 mcg/kg/min infusion of Rocuronium Bromide Injection produced relaxation sufficient to support mechanical ventilation for 6 to 12 hours in the surgical intensive care unit (SICU) while the patients were recovering from surgery.
+
+Rapid Sequence Intubation: 
+
+Intubation was assessed in 230 patients in 6 clinical studies where anesthesia was induced with either thiopental (3 to 6 mg/kg) or propofol (1.5 to 2.5 mg/kg) in combination with either fentanyl (2 to 5 mcg/kg) or alfentanil (1 mg).  Most of the patients also received a premedication such as midazolam or temazepam.  Most patients had intubation attempted within 60 to 90 seconds of administration of Rocuronium Bromide Injection 0.6 mg/kg or succinylcholine 1 to 1.5 mg/kg.  Excellent or good intubating conditions were achieved in 119/120 (99% [95% confidence interval: 95% to 99.9%]) patients receiving Rocuronium Bromide Injection and in 108/110 (98% [94% to 99.8%]) patients receiving succinylcholine.  The duration of action of Rocuronium Bromide Injection 0.6 mg/kg is longer than succinylcholine and at this dose is approximately equivalent to the duration of other intermediate-acting neuromuscular blocking drugs.
+
+Obese Patients: 
+
+Rocuronium Bromide Injection was dosed according to actual body weight (ABW) in most clinical studies.  The administration of Rocuronium Bromide Injection in the 47 of 330 (14%) patients who were at least 30% or more above their ideal body weight (IBW) was not associated with clinically significant differences in the onset, duration, recovery, or reversal of Rocuronium Bromide Injection-induced neuromuscular block.
+
+In 1 clinical study in obese patients, Rocuronium Bromide Injection 0.6 mg/kg was dosed according to ABW (n=12) or IBW (n=11).  Obese patients dosed according to IBW had a longer time to maximum block, a shorter median (range) clinical duration of 25 (14 to 29) minutes, and did not achieve intubating conditions comparable to those dosed based on ABW.  These results support the recommendation that obese patients be dosed based on actual body weight [ 
+see  
+
+
+------------------------------------------------------------
+
+Dosage and Administration ( 2.6 ) 
+].
+
+Obstetric Patients: 
+
+
+------------------------------------------------------------
+
+Rocuronium Bromide Injection 0.6 mg/kg was administered with thiopental, 3 to 4 mg/kg (n=13) or 4 to 6 mg/kg (n=42), for rapid sequence induction of anesthesia for Cesarean section.  No neonate had APGAR scores greater than 7 at 5 minutes.  The umbilical venous plasma concentrations were 18% of maternal concentrations at delivery.  Intubating conditions were poor or inadequate in 5 of 13 women receiving 3 to 4 mg/kg thiopental when intubation was attempted 60 seconds after drug injection.  Therefore, Rocuronium Bromide Injection is not recommended for rapid sequence induction in Cesarean section patients.
+
+14.2 Geriatric Patients
+
+Rocuronium Bromide Injection was evaluated in 55 geriatric patients (ages 65 to 80 years) in 6 clinical studies.  Doses of 0.6 mg/kg provided excellent to good intubating conditions in a median (range) time of 2.3 (1 to 8) minutes.  Recovery times from 25% to 75% after these doses were not prolonged in geriatric patients compared to other adult patients
+
+
+------------------------------------------------------------
+
+[see Dosage and Administration ( 
+
+2.6 
+
+) and 
+
+Use in Specific Populations (8.5) 
+
+]. 
+
+
+------------------------------------------------------------
+
+14.3 Pediatric Patients
+
+
+------------------------------------------------------------
+
+Rocuronium Bromide Injection 0.45, 0.6, or 1 mg/kg was evaluated under sevoflurane (induction) and isoflurane/nitrous oxide (maintenance) anesthesia for intubation in 326 patients in 2 studies. In 1 of these studies maintenance bolus and infusion requirements were evaluated in 137 patients. In all age groups, doses of 0.6 mg/kg provided time to maximum block in about 1 minute. Across all age groups, median (range) time to reappearance of T 3 for doses of 0.6 mg/kg was shortest in the children [36.7 (20.1 to 65.9) minutes] and longest in infants [59.8 (32.3 to 87.8) minutes]. For pediatric patients older than 3 months, the time to recovery was shorter after stopping infusion maintenance when compared with bolus maintenance 
+
+------------------------------------------------------------
+
+[see Dosage and Administration ( 2.6 ) and Use in Specific Populations (8.4) ] 
+.
+
+
+------------------------------------------------------------
+
+Rocuronium Bromide Injection 0.6 or 0.8 mg/kg was evaluated for intubation in 75 pediatric patients (n=28; age 3 to 12 months, n=47; age 1 to 12 years) in 3 studies using halothane (1% to 5%) and nitrous oxide (60% to 70%) in oxygen.  Doses of 0.6 mg/kg provided a median (range) time to maximum block of 1 (0.5 to 3.3) minute(s).  This dose provided a median (range) time of clinical relaxation of 41 (24 to 68) minutes in 3-month to 1-year-old infants and 26 (17 to 39) minutes in 1- to 12-year-old pediatric patients
+
+
+------------------------------------------------------------
+
+[see Dosage and Administration ( 
+
+2.6 
+
+) and  
+
+Use in Specific Populations (8.4) 
+
+]. 
+
+16 HOW SUPPLIED/STORAGE AND HANDLING

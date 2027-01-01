@@ -1,0 +1,21 @@
+MODEL: schnider
+DRUG: propofol
+PMID: 9605675
+URL: https://pubmed.ncbi.nlm.nih.gov/9605675/
+DOI: 10.1097/00000542-199805000-00006
+CITATION: PubMed PMID 9605675: Schnider TW, Minto CF, Gambus PL, Andresen C, Goodale DB, Shafer SL et al.. The influence of method of administration and covariates on the pharmacokinetics of propofol in adult volunteers. Anesthesiology 1998;88(5):1170-82.
+RETRIEVED: 2026-12-21
+WHY THIS PAPER: The pharmacokinetic derivation. Its cohort is what bounds the model.
+
+==== ABSTRACT (PubMed, verbatim) ====
+BACKGROUND: Unresolved issues with propofol include whether the pharmacokinetics are linear with dose, are influenced by method of administration (bolus vs. infusion), or are influenced by age. Recently, a new formulation of propofol emulsion, containing disodium edetate (EDTA), was introduced in the United States. Addition of EDTA was found by the manufacturer to significantly reduce bacterial growth. This study investigated the influences of method of administration, infusion rate, patient covariates, and EDTA on the pharmacokinetics of propofol.
+
+METHODS: Twenty-four healthy volunteers aged 26-81 yr were given a bolus dose of propofol, followed 1 h later by a 60-min infusion. Each volunteer was randomly assigned to an infusion rate of 25, 50, 100, or 200 microg x kg(-1) x min(-1). Each volunteer was studied twice under otherwise identical circumstances: once receiving propofol without EDTA and once receiving propofol with EDTA. The influence of the method of administration and of the volunteer covariates was explored by fitting a three-compartment mamillary model to the data. The influence of EDTA was investigated by direct comparison of the measured concentrations in both sessions.
+
+RESULTS: The concentrations of propofol with and without EDTA were not significantly different. The concentration measurements after the bolus dose were significantly underpredicted by the parameters obtained just from the infusion data. The kinetics of propofol were linear within the infusion range of 25-200 microg x kg(-1) x min(-1). Age was a significant covariate for Volume2 and Clearance2, as were weight, height, and lean body mass for the metabolic clearance.
+
+CONCLUSIONS: These results demonstrate that method of administration (bolus vs. infusion), but not EDTA, influences the pharmacokinetics of propofol. Within the clinically relevant range, the kinetics of propofol during infusions are linear regarding infusion rate.
+
+==== COHORT PHRASES FOUND IN THE ABSTRACT ====
+- 26-81 yr
+- aged 26-81 yr

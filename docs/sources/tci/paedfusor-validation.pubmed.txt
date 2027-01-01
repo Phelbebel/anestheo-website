@@ -1,0 +1,25 @@
+MODEL: paedfusor-validation
+DRUG: propofol
+PMID: 14504151
+URL: https://pubmed.ncbi.nlm.nih.gov/14504151/
+DOI: 10.1093/bja/aeg220
+CITATION: PubMed PMID 14504151: Absalom A, Amutike D, Lal A, White M, Kenny GN. Accuracy of the 'Paedfusor' in children undergoing cardiac surgery or catheterization. British journal of anaesthesia 2003;91(4):507-13.
+RETRIEVED: 2026-12-21
+WHY THIS PAPER: The prospective accuracy study, in the population the model is most often used in.
+
+==== ABSTRACT (PubMed, verbatim) ====
+BACKGROUND: A prototype paediatric propofol target-controlled infusion (TCI) system, the 'Paedfusor' has been developed. This system incorporates a paediatric pharmacokinetic data set and algorithm specific for children in a Graseby 3500 anaesthesia syringe driver. In this study we have evaluated the accuracy of the Paedfusor TCI system in children who underwent either cardiac surgery or cardiac catheterization procedures.
+
+METHODS: Twenty-nine children aged 1-15 yr were investigated. General anaesthesia was provided using propofol administered by the Paedfusor system. Accuracy of the system was evaluated by obtaining up to 9 arterial samples for measurement of propofol concentration both during anaesthesia and in the recovery period. Measured arterial propofol concentrations were then compared with values calculated by the Paedfusor.
+
+RESULTS: The predictive indices of median performance error (MDPE), and median absolute performance error (MDAPE) of the Paedfusor system were found to be 4.1% and 9.7%, respectively and the median value for wobble was 8.3%. These values are much better than those found with the adult 'Diprifusor' system.
+
+CONCLUSION: The Paedfusor performance was found to be within the accepted limits for use as a TCI system.
+
+==== COHORT PHRASES FOUND IN THE ABSTRACT ====
+- 1-15 yr
+- aged 1-15 yr
+- children in a Graseby 3500 anaesthesia syringe driver
+- children who underwent either cardiac surgery or cardiac c
+- children aged 1-15 yr were investigated
+- adult 'Diprifusor' system

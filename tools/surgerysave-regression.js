@@ -21,7 +21,7 @@
    ═══════════════════════════════════════════════════════════════════════════ */
 const { chromium } = require('/home/user/anestheo-website/node_modules/playwright');
 const fs = require('fs');
-const MOCK = fs.readFileSync('/tmp/adm/mock.js', 'utf8');
+const MOCK = fs.readFileSync(process.env.NB_MOCK || require('path').join(__dirname, 'fixtures', 'supabase-mock.js'), 'utf8');
 const BASE = 'http://127.0.0.1:8890';
 
 let pass = 0, fail = 0;
@@ -84,7 +84,7 @@ const NEW = { proc:'Orthopedic Surgery', date:'2026-12-24', hospital:'General Ho
               surgeon:'Dr Aroyan', anes:'Spinal' };
 
 (async () => {
-  const b = await chromium.launch({ executablePath:'/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+  const b = await chromium.launch({ executablePath: process.env.PW_CHROME || '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
 
   for (const width of [390, 1440]) {
     console.log('\n══════════ ' + width + 'px ══════════');

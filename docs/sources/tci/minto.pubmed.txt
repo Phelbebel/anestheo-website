@@ -1,0 +1,22 @@
+MODEL: minto
+DRUG: remifentanil
+PMID: 9009935
+URL: https://pubmed.ncbi.nlm.nih.gov/9009935/
+DOI: 10.1097/00000542-199701000-00004
+CITATION: PubMed PMID 9009935: Minto CF, Schnider TW, Egan TD, Youngs E, Lemmens HJ, Gambus PL et al.. Influence of age and gender on the pharmacokinetics and pharmacodynamics of remifentanil. I. Model development. Anesthesiology 1997;86(1):10-23.
+RETRIEVED: 2026-12-21
+WHY THIS PAPER: The remifentanil derivation.
+
+==== ABSTRACT (PubMed, verbatim) ====
+BACKGROUND: Previous studies have reported conflicting results concerning the influence of age and gender on the pharmacokinetics and pharmacodynamics of fentanyl, alfentanil, and sufentanil. The aim of this study was to determine the influence of age and gender on the pharmacokinetics and pharmacodynamics of the new short-acting opioid remifentanil.
+
+METHODS: Sixty-five healthy adults (38 men and 27 women) ages 20 to 85 y received remifentanil by constant-rate infusion of 1 to 8 micrograms.kg-1.min-1 for 4 to 20 min. Frequent arterial blood samples were drawn and assayed for remifentanil concentration. The electroencephalogram was used as a measure of drug effect. Population pharmacokinetic and pharmacodynamic modeling was performed using the software package NONMEM. The influence of volunteer covariates were analyzed using a generalized additive model. The performances of the simple (without covariates) and complex (with covariates) models were evaluated prospectively in an additional 15 healthy participants ages 41 to 84 y.
+
+RESULTS: The parameters for the simple three-compartment pharmacokinetic model were V1 = 4.98 l, V2 = 9.01 l, V3 = 6.54 l, Cl1 = 2.46 l/min, Cl2 = 1.69 l/min, and Cl3 = 0.065 l/min. Age and lean body mass were significant covariates. From the ages of 20 to 85 y, V1 and Cl1 decreased by approximately 25% and 33%, respectively. The parameters for the simple sigmoid Emax pharmacodynamic model were Ke0 = 0.516 min-1, E0 = 20 Hz, Emax = 5.62 Hz, EC50 = 11.2 ng/ml, and gamma = 2.51. Age was a significant covariate of EC50 and Ke0, with both decreasing by approximately 50% for the age range studied. The complex pharmacokinetic-pharmacodynamic model performed better than did the simple model when applied prospectively.
+
+CONCLUSIONS: This study identified (1) an effect of age on the pharmacokinetics and pharmacodynamics of remifentanil; (2) an effect of lean body mass on the pharmacokinetic parameters; and (3) no influence of gender on any pharmacokinetic or pharmacodynamic parameter.
+
+==== COHORT PHRASES FOUND IN THE ABSTRACT ====
+- 20 to 85 y
+- 41 to 84 y
+- adults (38 men and 27 women) ages 20 to 85 y received re

@@ -1,0 +1,160 @@
+DRUG       : lidocaine-iv
+SOURCE     : electronic Medicines Compendium (UK SmPC)
+LABEL      : Lidocaine 10 mg/ml solution for injection in pre-filled syringe
+URL        : https://www.medicines.org.uk/emc/product/12562/smpc
+RETRIEVED  : 2026-12-20
+REJECTED   : Depo-Medrone with Lidocaine Suspension for Injection  [excluded product or form] | Lidocaine 1% with adrenaline (epinephrine) 1:200,000 solution for injection  [excluded product or form] | Lidocaine 10 mg/ml (1% w/v) with Adrenaline (Epinephrine) 1:200 000 solution for injection  [excluded product or form]
+
+================================================================
+
+Contraindications 
+
+Excipients 
+
+Storage precautions 
+
+Print SmPC information 
+
+Expand All 
+
+1. Name of the medicinal product Lidocaine 10 mg/ml (1 % w/v) solution for injection in pre-filled syringe
+
+2. Qualitative and quantitative composition Each ml of solution for injection contains 10 mg of lidocaine hydrochloride (as lidocaine hydrochloride monohydrate).
+Each 5 ml pre-filled syringe contains 50 mg of lidocaine hydrochloride (as lidocaine hydrochloride monohydrate).
+Each 10 ml pre-filled syringe contains 100 mg of lidocaine hydrochloride (as lidocaine hydrochloride monohydrate).
+Excipient with known effect: 
+Each ml of solution for injection contains 2.8 mg equivalent to 0.12 mmol of sodium.
+Each 5 ml pre-filled syringe contains 14 mg equivalent to 0.6 mmol of sodium.
+Each 10 ml pre-filled syringe contains 28 mg equivalent to 1.2 mmol of sodium.
+For the full list of excipients, see section 6.1.
+
+3. Pharmaceutical form Solution for injection (injection).
+Clear and colourless solution
+pH: 5.0 to 6.5
+Osmolality: 270-330 mOsm/Kg
+
+4. Clinical particulars 
+4.1 Therapeutic indications Lidocaine 10 mg/ml (1 % w/v) in indicated for:
+
+------------------------------------------------------------
+
+4.2 Posology and method of administration Lidocaine should only be used by or under the supervision of doctors with experience of anaesthesia and resuscitative skills. Facilities for resuscitation should be available when administering anaesthetics.
+The dose should be adjusted according to the response of the patient, the site of administration, and the expected duration of the surgical procedure.
+The lowest concentration and smallest dose producing the required effect should be given.
+Adults 
+• Local anaesthesia and peripheral nerve block anaesthesia 
+For infiltration anaesthesia and peripheral nerve blocks, the usual total dose of lidocaine is 3–5 mg/kg.
+The generally maximum recommended total dose of lidocaine should not exceed 200 mg, but depending on the procedure and patient factors, higher maximum doses may be required.
+The volume of the solution used plays a role in the size of the area of spread of anaesthesia.
+If used intravenously to prevent pain induced by medicinal products upon injection, Lidocaine should be administered at a dose of 10 to 40 mg via short bolus prior to the painful procedure. In this case, the administered dose represents a volume of less than half of the 10 ml pre-filled syringe. The excess must be emptied from the 10 ml syringe prior to injection. Smaller syringes, which are more appropriate for administration of the recommended dose, should be taken into consideration.
+• Intravenous regional anaesthesia (IVRA) for upper extremities 
+The usual total dose of lidocaine is 3 mg/kg.
+Depending on the procedure and patient factors, 100-200 mg should be used. The maximum single dose should not exceed 200 mg and 3 mg/kg.
+The pharmaceutical form (pre-filled syringe) is not considered suitable for IVRA of the lower extremities.
+Special populations 
+Elderly 
+For elderly patients, the doses are calculated individually according to the patients' age and body weight. Doses may need adaptation as cardiac output and hepatic blood flow decrease with advanced age indicating a decreased clearance of lidocaine (see section 5.2).
+Patients with renal impairment 
+Patients should be monitored as renal impairment may cause toxic effects due to the accumulation of active metabolites (see section 4.4 and 5.2). The dose may need to be adapted due to reduced clearance and increased half-life of lidocaine.
+Patients with hepatic impairment 
+The dose may need to be reduced by up to a half in patients with cardiac or hepatic insufficiency (see section 4.4).
+Patients with cardiac insufficiency 
+The dose may need to be reduced by up to a half in patients with cardiac or hepatic insufficiency (see section 4.4).
+Other special population 
+Doses may need to be reduced in patients with poor general condition or in those with reduced protein binding capacity (resulting e.g. from renal insufficiency, liver insufficiency, cancer, pregnancy).
+
+------------------------------------------------------------
+
+• Paediatric population Local anaesthesia and peripheral nerve block anaesthesia 
+Children and adolescents (2-18 years) 
+For infiltration anaesthesia and peripheral nerve blocks, the doses are calculated individually according to the patients' age, body weight and the nature of the procedure.
+The usual dosage for children (2-11 years) and adolescents (12-18 years) is 3-4 mg/kg body weight. For calculation, the average age weight is to be considered for overweight children.
+The administered dose may represent a volume of less than half 10 ml syringe. The required dose should be calculated and the excess dose must be emptied from the 10 ml syringe prior to injection in the child. For the dose remaining in the syringe, slow incremental injections are recommended.
+The behavior of the child during treatment has to be monitored carefully.
+Children younger aged less than 2 years 
+Lidocaine should not be used in children aged less than 2 years as safety and efficacy have not been established.
+If used intravenously to prevent pain induced by medicinal products upon injection, the posology for adolescents (12-18 years) is the same as for adults.
+Lidocaine should not be used intravenously in children aged less than 12 years because of safety concern of toxic reaction (see sections 4.8 and 4.9).
+• Intravenous regional anaesthesia (IVRA) for upper extremities 
+Lidocaine should not be used in children and adolescents aged less than 18 years because of safety concern of toxic reaction (see sections 4.8 and 4.9).
+Method of administration 
+The method of administration varies according to the procedure.
+Lidocaine may be administered by intravenous injection (intravenous use) or infiltration (intradermal, subcutaneous, or submucosal use) injection into the surroundings of peripheral nerves.
+Lidocaine is a ready to administer pre-filled syringe which is not designed for administration with an electronic syringe pump.
+Intravenous regional anaesthesia (IVRA) 
+Proper tourniquet technique specific to the extremities is essential in the performance of intravenous regional anaesthesia.
+
+
+------------------------------------------------------------
+
+4.3 Contraindications • Hypersensitivity to the active substance, amide-type local anaesthetics or to any of the excipients listed in section 6.1.
+
+4.4 Special warnings and precautions for use Lidocaine should be used with caution in patients with:
+• epilepsy: patients with cerebral seizure disorders must be monitored very closely for manifestation of central nervous symptoms. Also low doses of lidocaine can cause increased convulsive readiness.
+• renal or liver insufficiency;
+• myasthenia gravis;
+• block of the cardiac conduction system due to the fact that local anaesthetics may suppress atrioventricular conduction;
+• patients with reduced cardiovascular function;
+• bradycardia;
+• respiratory depression;
+• the elderly and generally debilitated patients.
+• coagulopathy or treatment with anticoagulants (eg. Heparin), NSAIDs or plasma substitutes as accidental injury of blood vessels may lead to serious bleedings.
+Inadvertent intravascular administration or overdoses may cause high lidocaine blood concentrations responsible for acute central nervous and cardiovascular toxic symptoms.
+Accidental intravascular injections in the head and neck areas may cause cerebral symptoms even at low doses.
+Caution should also be exercised if the local anaesthetic is to be injected into inflamed (infected) tissue because of increased systemic absorption due to higher blood flow and decreased effect due to the lower pH of infected tissue.
+There have been post-marketing reports of chondrolysis in patients receiving post- operative intra-articular continuous infusion of local anaesthetics. The majority of reported cases of chondrolysis have involved the shoulder joint. Due to multiple contributing factors and inconsistency in the scientific literature regarding mechanism of action, causality has not been established.
+Paracervical block can sometimes cause foetal bradycardia or tachycardia and careful monitoring of the foetal heart rate is necessary (see section 4.6).
+After removing the tourniquet after intravenous regional anaesthesia (IVRA) there is an increased risk of adverse effects. The tourniquet should not be loosened within 20 minutes of injection.
+This medicinal product contains sodium
+This medicine contains less than 1 mmol sodium (23 mg) per 5 ml pre-filled syringe, that is to say essentially “sodium-free”.
+This medicine contains 1.2 mmol (28 mg) sodium per 10 ml pre-filled syringe, equivalent to 1.4 % of the WHO recommended maximum daily intake of 2g sodium for an adult.
+
+4.5 Interaction with other medicinal products and other forms of interaction Pharmacodynamic interactions 
+
+------------------------------------------------------------
+
+Paediatric population 
+Frequency, type and severity of adverse reactions in children are expected to be the same as in adults.
+Other special populations 
+In elderly patients the incidence of undesirable effects may be increased.
+Reporting of suspected adverse reactions 
+Reporting suspected adverse reactions after authorisation of the medicinal product is important. It allows continued monitoring of the benefit/risk balance of the medicinal product. Healthcare professionals are asked to report any suspected adverse reactions via Yellow Card Scheme.
+Website: www.mhra.gov.uk/yellowcard or search for MHRA Yellow Card in the Google Play or Apple App Store.
+
+4.9 Overdose Depending on the individual sensitivity, toxic reactions occur from a concentration of approximately 5 - 10 mg lidocaine per litre upward in venous blood.
+The lethal plasma concentration for humans is in the range 6 to 33 mg lidocaine per litre.
+An overdose, or an accidental intravascular injection can produce excessive plasma concentrations of lidocaine; this results in signs of acute toxicity, which can lead to very serious undesirable effects. The toxic effects of lidocaine depend on the level of the plasma concentration; the higher the plasma concentration and the more rapid its rise, the more frequent and more serious are the toxic reactions. Such toxic reactions concern the central nervous system and the cardiovascular system.
+Symptoms 
+Low toxic overdoses of lidocaine result in stimulation of the CNS. Gross overdose, producing high toxic plasma concentrations, causes depression of the central functions.
+Central nervous system toxicity is a graded response with symptoms and sign of escalating severity.
+Initially, symptoms are observed such as: dizziness, vertigo, agitation, hallucination, euphoria, apprehension, yawning, logorrhoea, headaches, nausea, vomiting, labial paraesthesia, numbness of the tongue, tinnitus and dysarthria, impaired hearing and vision.
+Other subjective central nervous system symptoms include: disorientation, occasional feeling of drowsiness. Tachycardia, hypertension and flushing have also been reported.
+These signs of alarm necessitate attentive surveillance: muscular twitching, tremors, shivering, and generalised seizures. Simultaneously administered diazepam raises the threshold for lidocaine to produce convulsions. This must be kept in mind when monitoring patients for signs of toxicity of lidocaine.
+In cases of very high dose administered: generalised depression of central nervous system, respiratory depression, coma and respiratory arrest.
+Cardiovascular toxicity may be seen in severe cases: cardiac rhythm disorders such as ventricular extrasystole, ventricular fibrillation, unpalpable pulse, pallor, major bradycardia, disorders of atrioventricular conduction, decrease in cardiac contractility, hypotension and cardiac arrest.
+Treatment 
+If signs of acute toxicity occur during administration of the local anaesthetic, administration of the anaesthetic should be stopped immediately. Intravenous fluid should be given in order to prevent hypoxia and acidosis, which potentiate local anaesthetic systemic toxicity (LAST) and exacerbate progression to cardiovascular collapse and seizure.
+If convulsions occur, oxygenation should be maintained and circulation should be supported. If required, an anticonvulsant should be administered. Use of intravenous lipid emulsion should be considered.
+If cardiovascular depression is evident (hypotension, bradycardia) treatment with intravascular fluid substitution, vasopressoric, chronotropic and/or inotropic drugs should be taken in consideration.
+In case of circulatory arrest, immediate cardiopulmonary resuscitation should be initiated. For a successful outcome prolonged resuscitative efforts may be required.
+Patients having manifested signs of LAST should be monitored for at least 12 hours, because cardiovascular depression can persist or recur after treatment.
+Centrally acting analeptics are contra-indicated.
+There is no specific antidote.
+Lidocaine cannot be eliminated by haemodialysis.
+
+5. Pharmacological properties 
+5.1 Pharmacodynamic properties Pharmacotherapeutic group Anaesthetics, local, amides: ATC code: N01B B02 
+
+------------------------------------------------------------
+
+Paediatric population 
+In new-born infants, the α1-acid glycoprotein levels are low and protein binding may be reduced. As the free fraction may be higher, the use of lidocaine in new-born infants is not recommended.
+
+5.3 Preclinical safety data In animal studies, the toxicity reported after the administration of high doses of lidocaine consisted of effects on the central nervous system and the cardiovascular system.
+Lidocaine showed no genotoxic potential in in vitro and in vivo genotoxicity tests. However, 2,6-xylidine, a metabolite of lidocaine, showed evidence of genotoxic activity.
+Cancer studies have not been performed with lidocaine. 2,6- xylidine has been shown to have carcinogenic potential in preclinical toxicological studies evaluating chronic exposure. The clinical relevance of these findings is unknown.
+In studies on reproduction toxicity, embryotoxic or foetotoxic effects of lidocaine were detected at doses of 25 mg/kg s.c. in the rabbit. At doses below the maternal toxic range in the rat, lidocaine has no effect on the postnatal development of the offspring. An impairment of the fertility of male or female rats by lidocaine was not observed.
+Lidocaine crosses the placental barrier by means of simple diffusion (see Section 5.2).
+
+6. Pharmaceutical particulars 
+6.1 List of excipients Sodium chloride,

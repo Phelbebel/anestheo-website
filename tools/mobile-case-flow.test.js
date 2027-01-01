@@ -22,7 +22,7 @@
 const { chromium } = require('playwright');
 const fs = require('fs');
 
-const MOCK = fs.readFileSync('/tmp/adm/mock.js', 'utf8');
+const MOCK = fs.readFileSync(process.env.NB_MOCK || require('path').join(__dirname, 'fixtures', 'supabase-mock.js'), 'utf8');
 const BASE = process.env.LT_BASE || 'http://127.0.0.1:8890';
 const VIEWS = [[390, 844], [393, 852], [430, 932]];
 
@@ -541,8 +541,14 @@ async function type(pg, sel, text) {
         count(/_pw\.ettDepth/g) >= 5, count(/_pw\.ettDepth/g));
       t('src: the dead depthW variable is gone', count(/depthW/g) === 0);
       t('src: readiness is decided in one place',
-        count(/function caseReadyFrom/g) === 1 &&
-        count(/caseReadyFrom\(/g) >= 4, count(/caseReadyFrom\(/g));
+        count(/function caseReadyFrom/g) === 1 && count(/function patientValidity/g) === 1 &&
+        count(/patientValidity\(\)/g) >= 7, count(/patientValidity\(\)/g));
+      /* WAS: caseReadyFrom called from at least four places. Those callers now
+         ask patientValidity(), which also refuses an impossible weight. The
+         only direct call left passes the VALIDATED weight. */
+      t('src: ...and nothing asks the weaker predicate about an unvalidated weight',
+        count(/caseReadyFrom\(/g) === 2 && count(/caseReadyFrom\(y, wUse\)/g) === 1,
+        count(/caseReadyFrom\(/g));
       t('src: no readiness test on input-string presence',
         !/v\('i-age'\)\s*&&\s*v\('i-weight'\)/.test(src));
       /* WAS: asserted the airway plan still computed (age/2)+12 for itself,

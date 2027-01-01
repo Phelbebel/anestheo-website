@@ -1,0 +1,257 @@
+[
+  {
+    "drug": "midazolam",
+    "group": "premedication",
+    "source": "dailymed",
+    "file": "docs/sources/midazolam.dailymed.txt",
+    "bytes": 69236,
+    "ok": true
+  },
+  {
+    "drug": "midazolam",
+    "group": "premedication",
+    "source": "emc",
+    "file": "docs/sources/midazolam.emc.txt",
+    "bytes": 25702,
+    "ok": true
+  },
+  {
+    "drug": "lidocaine-iv",
+    "group": "premedication",
+    "source": "dailymed",
+    "file": "docs/sources/lidocaine-iv.dailymed.txt",
+    "bytes": 21641,
+    "ok": true
+  },
+  {
+    "drug": "lidocaine-iv",
+    "group": "premedication",
+    "source": "emc",
+    "file": "docs/sources/lidocaine-iv.emc.txt",
+    "bytes": 14621,
+    "ok": true
+  },
+  {
+    "drug": "atropine",
+    "group": "premedication",
+    "source": "dailymed",
+    "file": "docs/sources/atropine.dailymed.txt",
+    "bytes": 4138,
+    "ok": true
+  },
+  {
+    "drug": "atropine",
+    "group": "premedication",
+    "source": "emc",
+    "file": "docs/sources/atropine.emc.txt",
+    "bytes": 11009,
+    "ok": true
+  },
+  {
+    "drug": "glycopyrrolate",
+    "group": "premedication",
+    "source": "dailymed",
+    "file": "docs/sources/glycopyrrolate.dailymed.txt",
+    "bytes": 15881,
+    "ok": true
+  },
+  {
+    "drug": "glycopyrrolate",
+    "group": "premedication",
+    "source": "emc",
+    "file": "docs/sources/glycopyrrolate.emc.txt",
+    "bytes": 7470,
+    "ok": true
+  },
+  {
+    "drug": "fentanyl",
+    "group": "analgesia",
+    "source": "dailymed",
+    "file": "docs/sources/fentanyl.dailymed.txt",
+    "bytes": 26892,
+    "ok": true
+  },
+  {
+    "drug": "fentanyl",
+    "group": "analgesia",
+    "source": "emc",
+    "file": "docs/sources/fentanyl.emc.txt",
+    "bytes": 24987,
+    "ok": true
+  },
+  {
+    "drug": "remifentanil",
+    "group": "analgesia",
+    "source": "dailymed",
+    "file": "docs/sources/remifentanil.dailymed.txt",
+    "bytes": 59322,
+    "ok": true
+  },
+  {
+    "drug": "remifentanil",
+    "group": "analgesia",
+    "source": "emc",
+    "file": "docs/sources/remifentanil.emc.txt",
+    "bytes": 59499,
+    "ok": true
+  },
+  {
+    "drug": "alfentanil",
+    "group": "analgesia",
+    "source": "dailymed",
+    "file": "docs/sources/alfentanil.dailymed.txt",
+    "bytes": 1654,
+    "ok": true
+  },
+  {
+    "drug": "alfentanil",
+    "group": "analgesia",
+    "source": "emc",
+    "file": "docs/sources/alfentanil.emc.txt",
+    "bytes": 20679,
+    "ok": true
+  },
+  {
+    "drug": "morphine",
+    "group": "analgesia",
+    "source": "dailymed",
+    "file": "docs/sources/morphine.dailymed.txt",
+    "bytes": 40733,
+    "ok": true
+  },
+  {
+    "drug": "morphine",
+    "group": "analgesia",
+    "source": "emc",
+    "file": "docs/sources/morphine.emc.txt",
+    "bytes": 20976,
+    "ok": true
+  },
+  {
+    "drug": "propofol",
+    "group": "hypnosis",
+    "source": "dailymed",
+    "file": "docs/sources/propofol.dailymed.txt",
+    "bytes": 58775,
+    "ok": true
+  },
+  {
+    "drug": "propofol",
+    "group": "hypnosis",
+    "source": "emc",
+    "file": "docs/sources/propofol.emc.txt",
+    "bytes": 28578,
+    "ok": true
+  },
+  {
+    "drug": "etomidate",
+    "group": "hypnosis",
+    "source": "dailymed",
+    "file": "docs/sources/etomidate.dailymed.txt",
+    "bytes": 11002,
+    "ok": true
+  },
+  {
+    "drug": "etomidate",
+    "group": "hypnosis",
+    "source": "emc",
+    "file": "docs/sources/etomidate.emc.txt",
+    "bytes": 13159,
+    "ok": true
+  },
+  {
+    "drug": "ketamine",
+    "group": "hypnosis",
+    "source": "dailymed",
+    "file": "docs/sources/ketamine.dailymed.txt",
+    "bytes": 17495,
+    "ok": true
+  },
+  {
+    "drug": "ketamine",
+    "group": "hypnosis",
+    "source": "emc",
+    "file": "docs/sources/ketamine.emc.txt",
+    "bytes": 18543,
+    "ok": true
+  },
+  {
+    "drug": "dexmedetomidine",
+    "group": "hypnosis",
+    "source": "dailymed",
+    "file": "docs/sources/dexmedetomidine.dailymed.txt",
+    "bytes": 22431,
+    "ok": true
+  },
+  {
+    "drug": "dexmedetomidine",
+    "group": "hypnosis",
+    "source": "emc",
+    "file": "docs/sources/dexmedetomidine.emc.txt",
+    "bytes": 16151,
+    "ok": true
+  },
+  {
+    "drug": "rocuronium",
+    "group": "nmb",
+    "source": "dailymed",
+    "file": "docs/sources/rocuronium.dailymed.txt",
+    "bytes": 39906,
+    "ok": true
+  },
+  {
+    "drug": "rocuronium",
+    "group": "nmb",
+    "source": "emc",
+    "file": "docs/sources/rocuronium.emc.txt",
+    "bytes": 32441,
+    "ok": true
+  },
+  {
+    "drug": "atracurium",
+    "group": "nmb",
+    "source": "dailymed",
+    "file": "docs/sources/atracurium.dailymed.txt",
+    "bytes": 23037,
+    "ok": true
+  },
+  {
+    "drug": "atracurium",
+    "group": "nmb",
+    "source": "emc",
+    "file": "docs/sources/atracurium.emc.txt",
+    "bytes": 13348,
+    "ok": true
+  },
+  {
+    "drug": "mivacurium",
+    "group": "nmb",
+    "source": "dailymed",
+    "ok": false,
+    "error": "no SPL exists on DailyMed under any searched name"
+  },
+  {
+    "drug": "mivacurium",
+    "group": "nmb",
+    "source": "emc",
+    "file": "docs/sources/mivacurium.emc.txt",
+    "bytes": 20161,
+    "ok": true
+  },
+  {
+    "drug": "suxamethonium",
+    "group": "nmb",
+    "source": "dailymed",
+    "file": "docs/sources/suxamethonium.dailymed.txt",
+    "bytes": 26862,
+    "ok": true
+  },
+  {
+    "drug": "suxamethonium",
+    "group": "nmb",
+    "source": "emc",
+    "file": "docs/sources/suxamethonium.emc.txt",
+    "bytes": 19696,
+    "ok": true
+  }
+]
