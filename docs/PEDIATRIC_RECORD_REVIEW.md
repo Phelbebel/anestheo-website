@@ -668,7 +668,7 @@ material that would close it.
 | **Medication** | Alfentanil |
 | **Clinical indication** | Bolus analgesia for induction of anaesthesia, supplementing propofol or an inhalational agent |
 | **Administration route** | IV |
-| **Eligible age range** | no age bound: the record applies at any pediatric age |
+| **Eligible age range** | WITHHELD at every age: source states no lowest age |
 | **Weight-based dose range** | 10 to 20 mcg/kg |
 | **Maximum single dose** | no maximum single dose is given by the source |
 | **Administration rate** | Intravenous bolus. |
@@ -688,7 +688,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | alfentanil.induction.bolus |
-| **Fingerprint** | 7f726035 |
+| **Fingerprint** | 33e358df |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -699,7 +699,7 @@ material that would close it.
 | **Medication** | Alfentanil |
 | **Clinical indication** | Infusion to maintain analgesia during surgery in children |
 | **Administration route** | IV infusion |
-| **Eligible age range** | no age bound: the record applies at any pediatric age |
+| **Eligible age range** | WITHHELD at every age: source states no lowest age |
 | **Weight-based dose range** | the source gives no bolus dose |
 | **Maximum single dose** | no maximum single dose is given by the source |
 | **Administration rate** | Titrate up or down to the individual patient. |
@@ -719,7 +719,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | alfentanil.maintenance.infusion |
-| **Fingerprint** | 73836fbc |
+| **Fingerprint** | 1a97e10a |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1073,7 +1073,7 @@ material that would close it.
 | **Medication** | Ketamine |
 | **Clinical indication** | Induction of anaesthesia by intermittent intravenous injection |
 | **Administration route** | IV |
-| **Eligible age range** | no age bound: the record applies at any pediatric age |
+| **Eligible age range** | WITHHELD at every age: source states no lowest age |
 | **Weight-based dose range** | 1 to 4.5 mg/kg |
 | **Maximum single dose** | no maximum single dose is given by the source |
 | **Administration rate** | Administer slowly, over a period of 60 seconds. More rapid administration may cause respiratory depression and an enhanced pressor response. The US label also allows 1 to 2 mg/kg at 0.5 mg/kg/min. |
@@ -1093,7 +1093,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | ketamine.induction.iv |
-| **Fingerprint** | bed3edf8 |
+| **Fingerprint** | 9463abca |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1104,7 +1104,7 @@ material that would close it.
 | **Medication** | Ketamine |
 | **Clinical indication** | Induction of anaesthesia by intramuscular injection |
 | **Administration route** | IM |
-| **Eligible age range** | no age bound: the record applies at any pediatric age |
+| **Eligible age range** | WITHHELD at every age: source states no lowest age |
 | **Weight-based dose range** | 6.5 to 13 mg/kg |
 | **Maximum single dose** | no maximum single dose is given by the source |
 | **Administration rate** | Single intramuscular injection. |
@@ -1124,7 +1124,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | ketamine.induction.im |
-| **Fingerprint** | faf6f218 |
+| **Fingerprint** | 8be2c83e |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 
@@ -1135,7 +1135,7 @@ material that would close it.
 | **Medication** | Ketamine |
 | **Clinical indication** | Maintenance of anaesthesia by continuous infusion |
 | **Administration route** | IV infusion |
-| **Eligible age range** | no age bound: the record applies at any pediatric age |
+| **Eligible age range** | WITHHELD at every age: source states no lowest age |
 | **Weight-based dose range** | 0.5 to 2 mg/kg |
 | **Maximum single dose** | no maximum single dose is given by the source |
 | **Administration rate** | Microdrip infusion, titrated to reaction and response. The requirement may be reduced when a long-acting neuromuscular blocking agent is used. |
@@ -1155,7 +1155,7 @@ material that would close it.
 | **Evidence verification** | Evidence verified |
 | **Clinical approval status** | NOT APPROVED. No clinician has reviewed this record. |
 | **Record id** | ketamine.maintenance.infusion |
-| **Fingerprint** | 9a52b124 |
+| **Fingerprint** | 90770b0e |
 
 - [ ] approve  - [ ] reject  - [ ] correct
 

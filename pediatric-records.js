@@ -136,6 +136,8 @@ function validateRecord(rec){
     else if (['covered','excluded','not-stated'].indexOf(elig.neonates) < 0)
       out.push('eligibility.neonates must be covered, excluded or not-stated, ' +
                'not ' + elig.neonates);
+    if (elig.minAgeUndocumented && elig.minAge)
+      out.push('eligibility.minAgeUndocumented cannot accompany a minAge');
   }
 
   /* A record must give a number somewhere. Which field it is in depends on the
@@ -379,6 +381,18 @@ function neonatalEligibility(el, patient, PE){
                   'is not extended downwards here.' };
 }
 
+/* ── A RECORD WHOSE SOURCE STATES NO LOWER AGE IS WITHHELD ─────────────────
+   Without a bound such a record would apply from 28 days, which no source
+   says. It is withheld at EVERY age, approved or not, until the clinical
+   owner sets `minAge` and the flag is removed. Setting a bound changes the
+   fingerprint, so the corrected record needs its own approval.             */
+function undocumentedFloor(el){
+  if (!el.minAgeUndocumented) return { eligible:true };
+  return { eligible:false, code:'min-age-undocumented',
+           reason:'The source states no lowest age for this dose. The record is ' +
+                  'withheld until the clinical owner sets one.' };
+}
+
 /* ── A PEDIATRIC RECORD IS NOT AN ADULT RECORD ────────────────────────────
    A record with no stated upper age would otherwise apply to an 80-year-old,
    which made the coverage report show twenty-one "pediatric" records
@@ -415,7 +429,8 @@ function recordEligibility(rec, patient){
                ageEligibility(el, patient, PE),
                weightEligibility(el, patient),
                maturityEligibility(el, patient, PE),
-               pediatricCeiling(el, patient, PE)];
+               pediatricCeiling(el, patient, PE),
+               undocumentedFloor(el)];
   for (var i = 0; i < chain.length; i++){
     if (!chain[i].eligible)
       return { eligible:false, actionable:false, code:chain[i].code,

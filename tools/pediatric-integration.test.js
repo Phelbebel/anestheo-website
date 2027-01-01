@@ -257,6 +257,21 @@ const GROUPS = [
     t('dexmedetomidine at exactly 2 years takes the 2-to-18 record',
       !!dex && dex.pedRecord === 'dexmedetomidine.procedural.2-18y',
       { rec: dex && dex.pedRecord, rule: dex && dex.doseRule });
+    /* Ketamine and alfentanil quote sources with no lowest age, so they are
+       withheld at every age, and the card says why. */
+    [['drug.ketamine', ['induction']], ['drug.alfentanil', ['induction', 'peri-induction']]]
+      .forEach(([id, ph]) => [[1,'mo'],[2,'y'],[8,'y'],[15,'y']].forEach(([v,u]) => {
+        const r = ask(id, { value:v, unit:u }, ph);
+        t(id + ' at ' + v + u + ' is withheld for want of a lowest age',
+          !!r && r.withheld === true && !r.val && /lowest age not set/i.test(r.coverage || ''),
+          { cov: r && r.coverage, val: r && r.val });
+      }));
+    /* The IV/IM rule is still tested, on this sandbox's own copies given the
+       lowest age the clinical owner has yet to choose. */
+    g.PediatricRecords.RECORDS.filter(r => r.drug === 'ketamine').forEach(r => {
+      delete r.eligibility.minAgeUndocumented;
+      r.eligibility.minAge = { value:1, unit:'months' };
+    });
     const ket = ask('drug.ketamine', { value:1, unit:'mo' }, ['induction']);
     t('an IV and an IM record is not an overlap: IV answers',
       !!ket && !ket.withheld && ket.pedRecord === 'ketamine.induction.iv',
@@ -399,7 +414,6 @@ const GROUPS = [
       ['neonate',    'Atropine',      'atropine.premed.iv',                 '0.034\u20130.068'],
       ['infant',     'Propofol',      'propofol.induction.1mo-3y',          '21\u201334'],
       ['infant',     'Midazolam',     'midazolam.sedation.iv.6mo-5y',       '0.43\u20130.85'],
-      ['toddler',    'Ketamine',      'ketamine.induction.iv',              '12\u201354'],
       ['child',      'Atracurium',    'atracurium.intubation',              '6\u201312'],
       ['child',      'Dexmedetomidine','dexmedetomidine.procedural.2-18y',  '40'],
       ['schoolage',  'Mivacurium',    'mivacurium.intubation.7mo-12y',      '6.4'],
@@ -410,6 +424,13 @@ const GROUPS = [
       t(grp + ' · ' + drug + ' = ' + amount + ' from ' + rec,
         !!c && c.record === rec && c.amount.replace(/[a-zA-Z\u00b7\s]/g, '') === amount,
         { record: c && c.record, amount: c && c.amount });
+    });
+
+    ['infant', 'toddler', 'child', 'schoolage', 'adolescent'].forEach(k => {
+      const c = cardFor(seen[k], 'Ketamine');
+      t(k + ' \u00b7 Ketamine prints no amount and says the lowest age is not set',
+        !!c && !c.amount.trim() && /lowest age not set/i.test(c.cov),
+        { amount: c && c.amount, cov: c && c.cov });
     });
 
     /* ── J · a documented gap arrives as its own reason ─────────────── */

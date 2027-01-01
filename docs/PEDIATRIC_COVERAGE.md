@@ -11,7 +11,7 @@ built exactly as `engine.html` builds it.
 
 **After is conditional.** It is what coverage *would* become if every
 proposed record were approved by the clinical owner and then published.
-Right now **42 records are proposed, 0 are approved and 0 are live**, so the after column describes a
+Right now **49 records are proposed, 0 are approved and 0 are live**, so the after column describes a
 proposal and not a property of the software.
 
 Nothing here says a drug is appropriate for a child. Every number is a
@@ -21,20 +21,20 @@ fact about the contents of this repository.
 
 | Patient | Before: eligible doses | Before: drugs | After: eligible records | After: drugs |
 | --- | ---: | ---: | ---: | ---: |
-| Preterm neonate, 28 weeks gestation, 2 days old | 4 | 3 | 6 | 3 |
-| Preterm neonate, 32 weeks gestation, 5 days old | 4 | 3 | 6 | 3 |
-| Term neonate, day 1 | 4 | 3 | 13 | 6 |
-| Term neonate, day 10 | 4 | 3 | 13 | 6 |
-| Term neonate, 3 weeks | 4 | 3 | 13 | 6 |
+| Preterm neonate, 28 weeks gestation, 2 days old | 4 | 3 | 7 | 3 |
+| Preterm neonate, 32 weeks gestation, 5 days old | 4 | 3 | 7 | 3 |
+| Term neonate, day 1 | 4 | 3 | 14 | 6 |
+| Term neonate, day 10 | 4 | 3 | 14 | 6 |
+| Term neonate, 3 weeks | 4 | 3 | 14 | 6 |
 | Infant, 2 months, 3 kg  (the reported case) | 4 | 3 | 20 | 9 |
 | Infant, 6 months, 7 kg | 4 | 3 | 24 | 11 |
-| Infant, 1 year, 10 kg | 4 | 3 | 26 | 12 |
-| Child, 3 years, 14 kg | 6 | 5 | 27 | 13 |
-| Child, 6 years, 20 kg | 6 | 5 | 27 | 13 |
-| Child, 10 years, 32 kg | 6 | 5 | 28 | 13 |
-| Adolescent, 14 years, 50 kg | 6 | 5 | 26 | 12 |
-| Adolescent, 16 years, 60 kg | 56 | 37 | 26 | 12 |
-| Adolescent, 17 years, 65 kg | 56 | 37 | 23 | 12 |
+| Infant, 1 year, 10 kg | 4 | 3 | 27 | 12 |
+| Child, 3 years, 14 kg | 6 | 5 | 29 | 13 |
+| Child, 6 years, 20 kg | 6 | 5 | 30 | 13 |
+| Child, 10 years, 32 kg | 6 | 5 | 31 | 13 |
+| Adolescent, 14 years, 50 kg | 6 | 5 | 28 | 12 |
+| Adolescent, 16 years, 60 kg | 56 | 37 | 28 | 12 |
+| Adolescent, 17 years, 65 kg | 56 | 37 | 25 | 12 |
 | Adult, 35 years, 75 kg | 56 | 37 | 0 | 0 |
 | Adult, 80 years, 68 kg | 56 | 37 | 0 | 0 |
 
@@ -63,7 +63,7 @@ intuition and all three are neonatal:
 
 ### Preterm neonate, 28 weeks gestation, 2 days old
 
-Today: **4 eligible doses across 3 drugs.** Proposed: **6 eligible records across 3 drugs**, none of them live.
+Today: **4 eligible doses across 3 drugs.** Proposed: **7 eligible records across 3 drugs**, none of them live.
 
 | Medication | State | Applies | Withheld, and why |
 | --- | --- | ---: | --- |
@@ -74,7 +74,7 @@ Today: **4 eligible doses across 3 drugs.** Proposed: **6 eligible records acros
 | **Fentanyl** | records exist, none applies at this age | 0 of 2 | neonate-excluded ×2 |
 | **Remifentanil** | records exist, none applies at this age | 0 of 2 | neonate-excluded ×1, below-min-weight ×1 |
 | **Alfentanil** | records exist, none applies at this age | 0 of 2 | neonate-not-stated ×2 |
-| **Morphine** | no record at all | 0 of 0 | no record exists for this drug at any age |
+| **Morphine** | records exist, none applies at this age | 0 of 5 | neonate-excluded ×5 |
 | **Propofol** | records exist, none applies at this age | 0 of 4 | neonate-excluded ×4 |
 | **Etomidate** | records exist, none applies at this age | 0 of 2 | neonate-excluded ×2 |
 | **Ketamine** | records exist, none applies at this age | 0 of 3 | neonate-not-stated ×3 |
@@ -82,11 +82,11 @@ Today: **4 eligible doses across 3 drugs.** Proposed: **6 eligible records acros
 | **Rocuronium** | records exist, none applies at this age | 0 of 3 | preterm-excluded ×3 |
 | **Atracurium** | records exist, none applies at this age | 0 of 2 | neonate-excluded ×2 |
 | **Mivacurium** | records exist, none applies at this age | 0 of 3 | neonate-excluded ×3 |
-| **Suxamethonium** | covered by 2 records | 2 of 3 | neonate-excluded ×1 |
+| **Suxamethonium** | covered by 3 records | 3 of 5 | neonate-excluded ×2 |
 
 ### Preterm neonate, 32 weeks gestation, 5 days old
 
-Today: **4 eligible doses across 3 drugs.** Proposed: **6 eligible records across 3 drugs**, none of them live.
+Today: **4 eligible doses across 3 drugs.** Proposed: **7 eligible records across 3 drugs**, none of them live.
 
 | Medication | State | Applies | Withheld, and why |
 | --- | --- | ---: | --- |
@@ -97,7 +97,7 @@ Today: **4 eligible doses across 3 drugs.** Proposed: **6 eligible records acros
 | **Fentanyl** | records exist, none applies at this age | 0 of 2 | neonate-excluded ×2 |
 | **Remifentanil** | records exist, none applies at this age | 0 of 2 | neonate-excluded ×1, below-min-weight ×1 |
 | **Alfentanil** | records exist, none applies at this age | 0 of 2 | neonate-not-stated ×2 |
-| **Morphine** | no record at all | 0 of 0 | no record exists for this drug at any age |
+| **Morphine** | records exist, none applies at this age | 0 of 5 | neonate-excluded ×5 |
 | **Propofol** | records exist, none applies at this age | 0 of 4 | neonate-excluded ×4 |
 | **Etomidate** | records exist, none applies at this age | 0 of 2 | neonate-excluded ×2 |
 | **Ketamine** | records exist, none applies at this age | 0 of 3 | neonate-not-stated ×3 |
@@ -105,11 +105,11 @@ Today: **4 eligible doses across 3 drugs.** Proposed: **6 eligible records acros
 | **Rocuronium** | records exist, none applies at this age | 0 of 3 | preterm-excluded ×3 |
 | **Atracurium** | records exist, none applies at this age | 0 of 2 | neonate-excluded ×2 |
 | **Mivacurium** | records exist, none applies at this age | 0 of 3 | neonate-excluded ×3 |
-| **Suxamethonium** | covered by 2 records | 2 of 3 | neonate-excluded ×1 |
+| **Suxamethonium** | covered by 3 records | 3 of 5 | neonate-excluded ×2 |
 
 ### Term neonate, day 1
 
-Today: **4 eligible doses across 3 drugs.** Proposed: **13 eligible records across 6 drugs**, none of them live.
+Today: **4 eligible doses across 3 drugs.** Proposed: **14 eligible records across 6 drugs**, none of them live.
 
 | Medication | State | Applies | Withheld, and why |
 | --- | --- | ---: | --- |
@@ -120,7 +120,7 @@ Today: **4 eligible doses across 3 drugs.** Proposed: **13 eligible records acro
 | **Fentanyl** | records exist, none applies at this age | 0 of 2 | neonate-excluded ×2 |
 | **Remifentanil** | covered by 1 record | 1 of 2 | neonate-excluded ×1 |
 | **Alfentanil** | records exist, none applies at this age | 0 of 2 | neonate-not-stated ×2 |
-| **Morphine** | no record at all | 0 of 0 | no record exists for this drug at any age |
+| **Morphine** | records exist, none applies at this age | 0 of 5 | neonate-excluded ×5 |
 | **Propofol** | records exist, none applies at this age | 0 of 4 | neonate-excluded ×4 |
 | **Etomidate** | records exist, none applies at this age | 0 of 2 | neonate-excluded ×2 |
 | **Ketamine** | records exist, none applies at this age | 0 of 3 | neonate-not-stated ×3 |
@@ -128,11 +128,11 @@ Today: **4 eligible doses across 3 drugs.** Proposed: **13 eligible records acro
 | **Rocuronium** | covered by 3 records | 3 of 3 | none |
 | **Atracurium** | records exist, none applies at this age | 0 of 2 | neonate-excluded ×2 |
 | **Mivacurium** | records exist, none applies at this age | 0 of 3 | neonate-excluded ×3 |
-| **Suxamethonium** | covered by 2 records | 2 of 3 | neonate-excluded ×1 |
+| **Suxamethonium** | covered by 3 records | 3 of 5 | neonate-excluded ×2 |
 
 ### Term neonate, day 10
 
-Today: **4 eligible doses across 3 drugs.** Proposed: **13 eligible records across 6 drugs**, none of them live.
+Today: **4 eligible doses across 3 drugs.** Proposed: **14 eligible records across 6 drugs**, none of them live.
 
 | Medication | State | Applies | Withheld, and why |
 | --- | --- | ---: | --- |
@@ -143,7 +143,7 @@ Today: **4 eligible doses across 3 drugs.** Proposed: **13 eligible records acro
 | **Fentanyl** | records exist, none applies at this age | 0 of 2 | neonate-excluded ×2 |
 | **Remifentanil** | covered by 1 record | 1 of 2 | neonate-excluded ×1 |
 | **Alfentanil** | records exist, none applies at this age | 0 of 2 | neonate-not-stated ×2 |
-| **Morphine** | no record at all | 0 of 0 | no record exists for this drug at any age |
+| **Morphine** | records exist, none applies at this age | 0 of 5 | neonate-excluded ×5 |
 | **Propofol** | records exist, none applies at this age | 0 of 4 | neonate-excluded ×4 |
 | **Etomidate** | records exist, none applies at this age | 0 of 2 | neonate-excluded ×2 |
 | **Ketamine** | records exist, none applies at this age | 0 of 3 | neonate-not-stated ×3 |
@@ -151,11 +151,11 @@ Today: **4 eligible doses across 3 drugs.** Proposed: **13 eligible records acro
 | **Rocuronium** | covered by 3 records | 3 of 3 | none |
 | **Atracurium** | records exist, none applies at this age | 0 of 2 | neonate-excluded ×2 |
 | **Mivacurium** | records exist, none applies at this age | 0 of 3 | neonate-excluded ×3 |
-| **Suxamethonium** | covered by 2 records | 2 of 3 | neonate-excluded ×1 |
+| **Suxamethonium** | covered by 3 records | 3 of 5 | neonate-excluded ×2 |
 
 ### Term neonate, 3 weeks
 
-Today: **4 eligible doses across 3 drugs.** Proposed: **13 eligible records across 6 drugs**, none of them live.
+Today: **4 eligible doses across 3 drugs.** Proposed: **14 eligible records across 6 drugs**, none of them live.
 
 | Medication | State | Applies | Withheld, and why |
 | --- | --- | ---: | --- |
@@ -166,7 +166,7 @@ Today: **4 eligible doses across 3 drugs.** Proposed: **13 eligible records acro
 | **Fentanyl** | records exist, none applies at this age | 0 of 2 | neonate-excluded ×2 |
 | **Remifentanil** | covered by 1 record | 1 of 2 | neonate-excluded ×1 |
 | **Alfentanil** | records exist, none applies at this age | 0 of 2 | neonate-not-stated ×2 |
-| **Morphine** | no record at all | 0 of 0 | no record exists for this drug at any age |
+| **Morphine** | records exist, none applies at this age | 0 of 5 | neonate-excluded ×5 |
 | **Propofol** | records exist, none applies at this age | 0 of 4 | neonate-excluded ×4 |
 | **Etomidate** | records exist, none applies at this age | 0 of 2 | neonate-excluded ×2 |
 | **Ketamine** | records exist, none applies at this age | 0 of 3 | neonate-not-stated ×3 |
@@ -174,13 +174,14 @@ Today: **4 eligible doses across 3 drugs.** Proposed: **13 eligible records acro
 | **Rocuronium** | covered by 3 records | 3 of 3 | none |
 | **Atracurium** | records exist, none applies at this age | 0 of 2 | neonate-excluded ×2 |
 | **Mivacurium** | records exist, none applies at this age | 0 of 3 | neonate-excluded ×3 |
-| **Suxamethonium** | covered by 2 records | 2 of 3 | neonate-excluded ×1 |
+| **Suxamethonium** | covered by 3 records | 3 of 5 | neonate-excluded ×2 |
 
 ### What the withholding codes mean
 
 | Code | Meaning |
 | --- | --- |
 | `below-min-age` | The record states a lower age bound and this patient is under it. |
+| `min-age-undocumented` | The source states no lowest age. Withheld at every age until the clinical owner sets one. |
 | `above-max-age` | The record states an upper age bound and this patient is over it. |
 | `below-min-weight` | The record states a weight floor, usually a syringe-volume limit. |
 | `gestation-required` | The record splits on gestational age and none was given. Refusing is the point: guessing it would pick a dose. |
@@ -198,16 +199,16 @@ Today: **4 eligible doses across 3 drugs.** Proposed: **13 eligible records acro
 | **Glycopyrrolate** | premedication | 3 | 0 | Preterm neonate, 28 weeks gestation, 2 days old |
 | **Fentanyl** | analgesia | 2 | 1 | Child, 3 years, 14 kg |
 | **Remifentanil** | analgesia | 2 | 0 | Term neonate, day 1 |
-| **Alfentanil** | analgesia | 2 | 0 | Infant, 2 months, 3 kg  (the reported case) |
-| **Morphine** | — | 0 | 1 | none |
+| **Alfentanil** | analgesia | 2 | 0 | none |
+| **Morphine** | analgesia | 5 | 1 | Infant, 6 months, 7 kg |
 | **Propofol** | hypnosis | 4 | 1 | Infant, 2 months, 3 kg  (the reported case) |
 | **Etomidate** | hypnosis | 2 | 1 | Infant, 6 months, 7 kg |
-| **Ketamine** | hypnosis | 3 | 0 | Infant, 2 months, 3 kg  (the reported case) |
+| **Ketamine** | hypnosis | 3 | 0 | none |
 | **Dexmedetomidine** | hypnosis | 2 | 1 | Infant, 2 months, 3 kg  (the reported case) |
 | **Rocuronium** | nmb | 3 | 0 | Term neonate, day 1 |
 | **Atracurium** | nmb | 2 | 0 | Infant, 2 months, 3 kg  (the reported case) |
 | **Mivacurium** | nmb | 3 | 0 | Infant, 2 months, 3 kg  (the reported case) |
-| **Suxamethonium** | nmb | 3 | 1 | Preterm neonate, 28 weeks gestation, 2 days old |
+| **Suxamethonium** | nmb | 5 | 1 | Preterm neonate, 28 weeks gestation, 2 days old |
 
 Morphine has no record by design: neither retrieved label gives a
 pediatric intravenous dose, and the gap says what source would close

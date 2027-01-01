@@ -12,14 +12,14 @@ Licence describes the medicines regulators only. Source conflict means two refer
 
 - Record: `alfentanil.induction.bolus`
 - Use: Bolus analgesia for induction of anaesthesia, supplementing propofol or an inhalational agent
-- Age: no age stated (shows from 28 d)
+- Age: no lowest age stated: WITHHELD at every age
 - Dose: 10-20 mcg/kg
 - Maximum: none stated
 - Source: UK Summary of Product Characteristics: Rapifen, https://www.medicines.org.uk/emc/product/9776/smpc (read 2026-12-20)
 - Second source: DailyMed (FDA Structured Product Label): ALFENTA (ALFENTANIL HYDROCHLORIDE) INJECTION [TAYLOR PHARMACEUTICALS], https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb56df52-5abf-47dc-ab8d-902cfe19ccb2
 - Licence: UK; off-label US
 - Flag: CONFLICT + GAP
-- Concern: The UK label gives this dose for "older children" and says dosing for younger children is difficult to recommend. The US label has no adequate data under 12. The record has no age floor, so it would show from 28 days.
+- Concern: The UK label gives this dose for "older children" and says dosing for younger children is difficult to recommend. The US label has no adequate data under 12. The record states no lowest age, so it is now WITHHELD at every age until you set one.
 - Decision needed: Lowest age?
 - Suggestion: CORRECT: from 12 years, unless you have a source for younger
 - YOUR DECISION: ______________________________
@@ -28,14 +28,14 @@ Licence describes the medicines regulators only. Source conflict means two refer
 
 - Record: `alfentanil.maintenance.infusion`
 - Use: Infusion to maintain analgesia during surgery in children
-- Age: no age stated (shows from 28 d)
+- Age: no lowest age stated: WITHHELD at every age
 - Dose: 0.5-2 mcg/kg/min
 - Maximum: none stated
 - Source: UK Summary of Product Characteristics: Rapifen, https://www.medicines.org.uk/emc/product/9776/smpc (read 2026-12-20)
 - Second source: none
 - Licence: UK; off-label US
 - Flag: CONFLICT + GAP
-- Concern: Same missing age floor. UK only.
+- Concern: Same missing lowest age, so WITHHELD at every age. UK only.
 - Decision needed: Lowest age?
 - Suggestion: CORRECT: same floor as #1
 - YOUR DECISION: ______________________________
@@ -282,48 +282,48 @@ Licence describes the medicines regulators only. Source conflict means two refer
 
 - Record: `ketamine.induction.iv`
 - Use: Induction of anaesthesia by intermittent intravenous injection
-- Age: no age stated (shows from 28 d)
+- Age: no lowest age stated: WITHHELD at every age
 - Dose: 1-4.5 mg/kg
 - Maximum: none stated
 - Source: UK Summary of Product Characteristics: Ketalar 10 mg/ml Injection, https://www.medicines.org.uk/emc/product/2231/smpc (read 2026-12-20)
 - Second source: DailyMed (FDA Structured Product Label): KETAMINE HYDROCHLORIDE INJECTION, SOLUTION, CONCENTRATE [HOSPIRA, INC.], https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb912318-2e22-4469-b0a2-774803ee1bb8
 - Licence: UK; off-label US
 - Flag: CONFLICT + GAP
-- Concern: US: not established under 16. No lower age in either label, so it would show from 28 days. The range is wide; 2 mg/kg is the stated average.
+- Concern: US: not established under 16. No lower age in either label, so it is now WITHHELD at every age. The range is wide; 2 mg/kg is the stated average. Perth Children's Hospital critical care monograph: 3 months to 18 years, 1 to 2 mg/kg.
 - Decision needed: Lowest age? Narrow the range?
-- Suggestion: CORRECT: state an age floor
+- Suggestion: CORRECT: from 3 months, 1 to 2 mg/kg
 - YOUR DECISION: ______________________________
 
 ## 18. Ketamine, IM
 
 - Record: `ketamine.induction.im`
 - Use: Induction of anaesthesia by intramuscular injection
-- Age: no age stated (shows from 28 d)
+- Age: no lowest age stated: WITHHELD at every age
 - Dose: 6.5-13 mg/kg
 - Maximum: none stated
 - Source: UK Summary of Product Characteristics: Ketalar 10 mg/ml Injection, https://www.medicines.org.uk/emc/product/2231/smpc (read 2026-12-20)
 - Second source: DailyMed (FDA Structured Product Label): KETAMINE HYDROCHLORIDE INJECTION, SOLUTION, CONCENTRATE [HOSPIRA, INC.], https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb912318-2e22-4469-b0a2-774803ee1bb8
 - Licence: UK; off-label US
 - Flag: CONFLICT + GAP
-- Concern: As above. Concentration not stated; at 10 mg/ml, 15 kg needs 15 ml.
-- Decision needed: Lowest age? Which concentration?
-- Suggestion: CORRECT: age floor and concentration
+- Concern: WITHHELD as above. Concentration not stated; at 10 mg/ml, 15 kg needs 15 ml. Perth: 3 months to 18 years, 4 to 6 mg/kg, up to 10 has been used, 100 mg/ml vial.
+- Decision needed: Lowest age? Dose? Which concentration?
+- Suggestion: CORRECT: from 3 months, 4 to 6 mg/kg, and name your concentration; or reject if unused
 - YOUR DECISION: ______________________________
 
 ## 19. Ketamine, IV infusion
 
 - Record: `ketamine.maintenance.infusion`
 - Use: Maintenance of anaesthesia by continuous infusion
-- Age: no age stated (shows from 28 d)
+- Age: no lowest age stated: WITHHELD at every age
 - Dose: load 0.5-2 mg/kg, then 10-45 mcg/kg/min
 - Maximum: none stated
 - Source: UK Summary of Product Characteristics: Ketalar 10 mg/ml Injection, https://www.medicines.org.uk/emc/product/2231/smpc (read 2026-12-20)
 - Second source: none
 - Licence: UK; off-label US
 - Flag: CONFLICT + GAP
-- Concern: As above, UK only.
-- Decision needed: Lowest age?
-- Suggestion: CORRECT: state an age floor
+- Concern: WITHHELD as above. UK only. Perth uses 1 to 6 mcg/kg/min and keeps rates up to 45 for refractory seizures, so this label range is far higher.
+- Decision needed: Lowest age? Dose range?
+- Suggestion: REJECT or hold
 - YOUR DECISION: ______________________________
 
 # Lidocaine-iv

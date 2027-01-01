@@ -43,6 +43,7 @@ function age(a){
 function ageRange(el){
   if (!el) return 'not stated';
   const bits = [];
+  if (el.minAgeUndocumented) bits.push('WITHHELD at every age: source states no lowest age');
   if (el.minAge) bits.push('from ' + age(el.minAge) +
     (el.minAge.inclusive === false ? ' exclusive' : ''));
   if (el.maxAge) bits.push('to ' + age(el.maxAge) +

@@ -465,6 +465,7 @@
       case 'neonate-excluded':      return 'Not for neonates (source excludes)';
       case 'neonate-not-stated':    return 'No neonatal dose stated';
       case 'below-min-age':         return 'Below the reviewed age range';
+      case 'min-age-undocumented':  return 'Lowest age not set for this dose';
       case 'above-max-age':         return 'Above the reviewed age range';
       case 'below-min-weight':      return 'Below the reviewed weight';
       case 'above-max-weight':      return 'Above the reviewed weight';

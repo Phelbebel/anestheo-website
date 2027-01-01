@@ -185,6 +185,10 @@ are `covered`, and these five are `not-stated`:
 | `alfentanil.induction.bolus` | "older children", undefined |
 | `alfentanil.maintenance.infusion` | same |
 
+**Updated 2027-01-01: all five are now withheld at every age, even if approved,**
+because their sources also state no lowest age. They stay withheld until the
+clinical owner sets one.
+
 These five need either a source that states the neonatal position, or your
 decision to mark them `excluded` for neonates on clinical grounds. Leaving
 them `not-stated` is safe — nothing is offered — but it is a gap, not an

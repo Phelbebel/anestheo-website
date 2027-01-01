@@ -215,8 +215,10 @@ function code(id, patient){ return elig(id, patient).code; }
      'alfentanil withholds from a neonate: "older children" names no boundary');
   eq(code('propofol.induction.1mo-3y', neonate), 'neonate-excluded',
      'propofol says neonates are excluded, which is a different statement');
-  eq(code('ketamine.induction.iv', infant), null,
+  eq(code('propofol.induction.1mo-3y', infant), null,
      'the neonatal rule does not touch a 6-month-old');
+  eq(code('ketamine.induction.iv', infant), 'min-age-undocumented',
+     'ketamine refuses a 6-month-old for want of a lowest age, not as a neonate');
   eq(code('ketamine.induction.iv', exPreterm), 'neonate-not-stated',
      'a 28-week baby at 6 weeks of life is still inside the neonatal rule');
 
@@ -249,6 +251,42 @@ function code(id, patient){ return elig(id, patient).code; }
      'records still apply at 17 years');
   eq(code('ketamine.induction.iv', adult), 'above-pediatric-ceiling',
      'an unbounded record is refused above the pediatric ceiling');
+})();
+
+/* ── NO DOCUMENTED LOWEST AGE MEANS NO DOSE AT ANY AGE ──────────────────
+   Five records quote a source that gives no lower bound. They must stay
+   withheld even if approved and published, and no other record may reach a
+   child without either a bound, a weight floor or an explicit neonatal
+   answer. */
+(function(){
+  const FIVE = ['alfentanil.induction.bolus', 'alfentanil.maintenance.infusion',
+                'ketamine.induction.im', 'ketamine.induction.iv',
+                'ketamine.maintenance.infusion'];
+  eq(R.RECORDS.filter(r => r.eligibility.minAgeUndocumented).map(r => r.id).sort().join(),
+     FIVE.join(), 'exactly five records are withheld for want of a lowest age');
+  FIVE.forEach(function(id){
+    const rec = R.RECORDS.find(r => r.id === id);
+    [[29,'days',4],[6,'months',7],[2,'years',12],[11,'years',35],
+     [12,'years',40],[17,'years',65]].forEach(function(a){
+      const p = { age:{ value:a[0], unit:a[1] }, weightKg:a[2] };
+      eq(code(id, p), 'min-age-undocumented', id + ' is withheld at ' + a[0] + ' ' + a[1]);
+      const live = Object.assign({}, rec, { status:'published',
+        approval:{ by:'Dr X', date:'2027-01-01' }, published:{ by:'Dr X', date:'2027-01-01' } });
+      const e = R.recordEligibility(live, p);
+      ok(!e.eligible && !e.actionable,
+         id + ' stays withheld at ' + a[0] + ' ' + a[1] + ' even if published');
+    });
+  });
+  R.RECORDS.filter(r => !r.eligibility.minAgeUndocumented).forEach(function(r){
+    const el = r.eligibility;
+    ok(!!el.minAge || el.neonates === 'covered',
+       r.id + ' states a lowest age or covers neonates');
+  });
+  const both = Object.assign({}, R.RECORDS.find(r => r.id === FIVE[0]), {
+    eligibility:{ neonates:'not-stated', minAgeUndocumented:true,
+                  minAge:{ value:12, unit:'years' } } });
+  ok(R.validateRecord(both).some(m => /minAgeUndocumented/.test(m)),
+     'a record cannot state a lowest age and say it has none');
 })();
 
 /* Age bounds, at the boundary and either side of it. */

@@ -297,6 +297,7 @@ function markdown(){
   out.push('| Code | Meaning |');
   out.push('| --- | --- |');
   out.push('| `below-min-age` | The record states a lower age bound and this patient is under it. |');
+  out.push('| `min-age-undocumented` | The source states no lowest age. Withheld at every age until the clinical owner sets one. |');
   out.push('| `above-max-age` | The record states an upper age bound and this patient is over it. |');
   out.push('| `below-min-weight` | The record states a weight floor, usually a syringe-volume limit. |');
   out.push('| `gestation-required` | The record splits on gestational age and none was given. Refusing is the point: guessing it would pick a dose. |');

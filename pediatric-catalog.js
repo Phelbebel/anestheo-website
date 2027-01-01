@@ -943,7 +943,8 @@ rec({
   indication:'Bolus analgesia for induction of anaesthesia, supplementing propofol or ' +
              'an inhalational agent',
   route:'IV',
-  eligibility:{ neonates:'not-stated', note:'The SmPC gives this dose for "older children" and does not say ' +
+  eligibility:{ neonates:'not-stated', minAgeUndocumented:true,
+                note:'The SmPC gives this dose for "older children" and does not say ' +
                      'where that band begins. No lower bound is asserted here. It also ' +
                      'states the wide variability in response makes dosing ' +
                      'recommendations difficult for younger children.' },
@@ -987,7 +988,8 @@ rec({
   drugLabel:'Alfentanil',
   indication:'Infusion to maintain analgesia during surgery in children',
   route:'IV infusion',
-  eligibility:{ neonates:'not-stated', note:'Stated for children, with no age bound given. Clearance differs ' +
+  eligibility:{ neonates:'not-stated', minAgeUndocumented:true,
+                note:'Stated for children, with no age bound given. Clearance differs ' +
                      'by band: possibly higher in infants and toddlers 28 days to 23 ' +
                      'months, slightly higher in children 2 to 11 years, adult-like in ' +
                      'adolescents.' },
@@ -1308,7 +1310,8 @@ rec({
   drugLabel:'Ketamine',
   indication:'Induction of anaesthesia by intermittent intravenous injection',
   route:'IV',
-  eligibility:{ neonates:'not-stated', note:'The Ketalar SmPC gives one dose range for adults, the elderly and ' +
+  eligibility:{ neonates:'not-stated', minAgeUndocumented:true,
+                note:'The Ketalar SmPC gives one dose range for adults, the elderly and ' +
                      'children, with no lower age bound stated. No age bound is asserted ' +
                      'here. The US label considers safety and effectiveness below ' +
                      '16 years unestablished.' },
@@ -1363,7 +1366,8 @@ rec({
   drugLabel:'Ketamine',
   indication:'Induction of anaesthesia by intramuscular injection',
   route:'IM',
-  eligibility:{ neonates:'not-stated', note:'Same single dose range for adults, the elderly and children. No ' +
+  eligibility:{ neonates:'not-stated', minAgeUndocumented:true,
+                note:'Same single dose range for adults, the elderly and children. No ' +
                      'lower age bound stated.' },
   dose:{ min:6.5, max:13, unit:'mg/kg', basis:'per-kg',
          note:'10 mg/kg usually gives 12 to 25 minutes of surgical anaesthesia, with ' +
@@ -1401,7 +1405,8 @@ rec({
   drugLabel:'Ketamine',
   indication:'Maintenance of anaesthesia by continuous infusion',
   route:'IV infusion',
-  eligibility:{ neonates:'not-stated', note:'Same single dose range for adults, the elderly and children.' },
+  eligibility:{ neonates:'not-stated', minAgeUndocumented:true,
+                note:'Same single dose range for adults, the elderly and children.' },
   dose:{ min:0.5, max:2, unit:'mg/kg', basis:'per-kg',
          note:'Total induction dose given as an infusion.' },
   cumulative:null, maxSingle:null,
