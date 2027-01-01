@@ -1,346 +1,111 @@
-# Paediatric dosing records — what needs your clinical decision
+# Pediatric dosing: decisions needed from the clinical owner
 
-Branch `claude/pediatric-dosing-engine`. Generated as part of the pre-merge
-safety audit. This is the **decision sheet**, not the evidence file: the full
-per-record evidence, with every source excerpt quoted verbatim, is in
-`docs/PEDIATRIC_RECORD_REVIEW.md` (157 KB) and the interactive version with
-approve / reject / correct controls is `docs/pediatric-review.html`.
+Updated 2027-01-01. Replaces the earlier version of this page, which described 42 records and is in the git history.
 
-Nothing here is live. Verified against the loaded store on
-2026-12-21:
+Suggestions are the preparer's. They are not approvals.
 
 | | |
 |---|---|
-| Records in the store | **54** (42 drug records + 12 TIVA/TCI records) |
-| Status `evidence-verified` | 54 |
-| Status `clinician-approved` | **0** |
-| Status `published` | **0** |
-| **Actionable in the application** | **0** |
-| Decisions in the approval ledger | 0 |
-| TCI models | 7, of which **0 verified** and **0 usable for any patient** |
+| Dosing records | **49**, covering 16 drugs |
+| Awaiting individual review | 44, in five groups below |
+| Withheld at every age, no documented lowest age | 5 |
+| Clinician approved | **0** |
+| Published | **0** |
+| TIVA and TCI records | 12, kept separately. None approved, no target concentration, not part of this review |
 
-### What changed since the last version of this sheet
+Full evidence with quoted source text: `PEDIATRIC_RECORD_REVIEW.md`. One page per record with a space for your decision: `PEDIATRIC_APPROVAL_TABLE.md`.
 
-**The records are now connected to Live Tools.** Until this revision,
-`engine.html` loaded `pediatric-engine.js` and nothing else, so every
-paediatric drug card read *"Pediatric dose not reviewed"* while these 42
-records sat in a file the application never fetched. That was the substance
-of your report that you saw no paediatric doses, and it was correct. The
-bridge is `pediatric-resolve.js`; how it works is in
-`docs/PEDIATRIC_INTEGRATION.md`.
+## 1. Five safety decisions on doses already in the app
 
-So one of the three guards described here previously — *"no production page
-loads the record store"* — is **deliberately gone**, because it was the thing
-preventing the application from ever working. The remaining guards are
-tighter than it was, and they are what now stand between a draft record and a
-clinician:
+These are calculations already in the app, not records. They are not controlled by the approval ledger.
 
-1. `isActionable()` returns true only for `published`, and no record is even
-   `clinician-approved`, let alone published. **Every dose on this branch is
-   gated on your signature in `pediatric-approvals.js` and on nothing else.**
-   On production today, zero records are actionable, so zero paediatric doses
-   are rendered and the only visible change is that a withheld card now says
-   *which* reason applies instead of one flat sentence.
-2. The draft preview — the mode in which an evidence-verified record renders
-   as a number — is gated on the **hostname**, not on a flag, a cookie or a
-   query parameter: `localhost`, `127.0.0.1`, `::1`, `0.0.0.0` and `file:`
-   only. There is no input that turns it on at anestheo.com, because the
-   check never reads one. `tools/pediatric-integration.test.js` asserts this
-   against five simulated public hostnames **with the flag set**, including
-   two lookalikes (`evil-localhost.example.com`, `127.0.0.1.nip.io`).
-3. Where the preview does run, every drafted number carries
-   `DRAFT · NOT APPROVED` in text on the card, in the row's accessible name,
-   and in a `data-ped-draft` attribute, and a non-dismissible banner sits
-   across the top of the page. The banner is raised by the same predicate
-   that releases the doses, so a page showing draft numbers cannot fail to be
-   showing the banner.
-4. `pediatric-engine.js` still **contains no dose for any drug at any age**,
-   and `tools/pediatric-engine.test.js` still asserts it structurally.
-5. A reviewed dose from the existing formulary is **never displaced by a
-   draft**. Where `clinical-index.js` already answers with a number — which
-   is what every adult patient and every 16- and 17-year-old gets, and what a
-   3–16-year-old gets for propofol, rocuronium, fentanyl and glycopyrrolate —
-   that answer stands untouched. A paediatric record overrides it only once
-   you have published it.
+| | In the app on this branch | What the sources say | Proposal | Decision |
+|---|---|---|---|---|
+| **S1 Bupivacaine** | 2 mg/kg, or 3 mg/kg with adrenaline; maximum 150 mg | [UK label](https://www.medicines.org.uk/emc/product/5763/smpc): single dose up to 150 mg. US label: up to 175 mg, not recommended under 12 years. UK limit in children: 2 mg/kg | Keep 150 mg. Limit children to 2 mg/kg with or without adrenaline | 150 or 175 mg? Children 2 mg/kg only? |
+| **S2 Calcium chloride**, haemorrhage panel | 10 mg/kg, maximum 1 g, when ionised calcium is below 1.1 | [Children's blast-injury guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC12831528/): 10 mg/kg below 1.0, or per 20 mL/kg of blood products. [Burns review](https://pmc.ncbi.nlm.nih.gov/articles/PMC5557478/): 5-10 mg/kg. US label: 2.7-5 mg/kg for hypocalcaemia | Keep the dose. Add "give slowly, large or central vein" | Keep, or 2.7-5? Trigger 1.1 or 1.0? |
+| **S3 Suxamethonium**, emergency panel | 2 mg/kg at every age under 16 | [UK label](https://www.medicines.org.uk/emc/product/5189/smpc): 2 mg/kg in neonates and infants, 1 mg/kg in older children. US label: 2 mg/kg in infants and small children, 1 mg/kg in older children. Neither states an exact age | 2 mg/kg under 2 years, 1 mg/kg from 2 years, with the US cardiac arrest warning | Which age changes the dose? |
+| **S4 Atropine**, emergency panel | 20 mcg/kg, maximum 500 mcg (600 from 12 years). Prints "minimum 100 mcg" without applying it | [Resuscitation Council UK 2026](https://www.resus.org.uk/sites/default/files/2026-01/RCUK%20Paediatric%20emergency%20algorithms%20and%20resources%20Jan%2026%20V5.pdf): no minimum stated. [AHA 2026](https://professional.heart.org/-/media/PHD-Files/Guidelines-and-Statements/Correspondence/Writing-Group-response-to-PALS-2025-Letter-to-Editor-Atropine.pdf?sc_lang=en): keeps 100 mcg for bradycardia, none for intubation | Remove the minimum; the panel already uses UK maximums | UK or AHA? |
+| **S5 Rocuronium**, neonates | 0.6 mg/kg for every neonate; the form does not ask gestation | UK label: term neonates only. [Australian newborn formulary](https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Neomed/Rocuronium_ANMFv2.2_20260618.pdf): 0.6 mg/kg, no preterm adjustment given | Withhold under 28 days while gestation is unknown | Withhold, or show with a term-only warning? |
 
----
+## 2. Five records withheld
 
-## 1 · One deployment decision, before anything clinical
+Alfentanil bolus (#1) and infusion (#2), and ketamine IV (#17), IM (#18) and infusion (#19). Their sources state no lowest age. The app refuses them at every age, even if approved, until the clinical owner sets one.
 
-**`docs/pediatric-review.html` would be reachable at a public URL after merge.**
+## 3. The 44 records for individual review
 
-The site deploys from the repository root with no build step and no
-`netlify.toml`, so `/docs/` is served as-is. It has always been served, but
-until this branch it held only Markdown, which a browser offers as a download
-rather than rendering. This is the first page under it that renders — and what
-it renders is 54 draft paediatric dosing records.
+Record numbers match `PEDIATRIC_APPROVAL_TABLE.md`.
 
-It is unlinked from every page on the site, it carries
-`<meta name="robots" content="noindex, nofollow">`, and this branch adds
-`Disallow: /docs/` to `robots.txt`. **None of that is access control.** Anyone
-with the URL can open it.
+### Group 1: Induction (10)
 
-**This is now measured, not inferred, and the first attempt at a fix was
-wrong.** An earlier revision of this branch shipped a `netlify.toml` that
-forced a 404 for `/docs/*`. On 2026-12-22 the live site was probed directly
-and it is not on Netlify:
+| # | Record and use | Route | Age | Dose | Maximum | Source | Concern | Suggestion |
+|---|---|---|---|---|---|---|---|---|
+| 33 | **Propofol** `propofol.induction.over-3y`: Induction of general anaesthesia | IV | 3 y to 16 y | 2.5-3.5 mg/kg | none stated | [US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=76ae0147-53ad-4192-a400-c5d1760123d0), [UK label](https://www.medicines.org.uk/emc/product/15152/smpc). Licence: US + UK | None. UK adds about 2.5 mg/kg over 8 years. | APPROVE |
+| 32 | **Propofol** `propofol.induction.1mo-3y`: Induction of general anaesthesia | IV | 1 mo to under 3 y | 2.5-4 mg/kg | none stated | [UK label](https://www.medicines.org.uk/emc/product/15152/smpc), [US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=76ae0147-53ad-4192-a400-c5d1760123d0). Licence: UK; off-label US | UK licensed from 1 month. US not recommended under 3 years. | Your choice |
+| 34 | **Propofol** `propofol.maintenance.infusion`: Maintenance of general anaesthesia by infusion or repeated bolus | IV infusion | 2 mo to 16 y | load 1-4 mg/kg, then 7.5-18 mg/kg/h | none stated | [US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=76ae0147-53ad-4192-a400-c5d1760123d0), [UK label](https://www.medicines.org.uk/emc/product/15152/smpc). Licence: US + UK | US 7.5-18, UK 9-15 mg/kg/h. UK starts at 1 month, US at 2 months. | Your choice; 9-15 is narrower |
+| 35 | **Propofol** `propofol.procedural-sedation`: Sedation for a diagnostic or surgical procedure | IV | from 1 mo | load 1-2 mg/kg, then 1.5-9 mg/kg/h | none stated | [UK label](https://www.medicines.org.uk/emc/product/15152/smpc), [US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=76ae0147-53ad-4192-a400-c5d1760123d0). Licence: UK; off-label US | US does not recommend this in children. | DEFER, or approve under the UK label |
+| 10 | **Etomidate** `etomidate.induction.uk`: Induction of general anaesthesia | IV | from 6 mo | 0.3 mg/kg | 60 mg | [UK label](https://www.medicines.org.uk/emc/product/15214/smpc). Licence: UK; off-label US | UK licenses from 6 months. US does not recommend under 10 years. Overlaps #11 from 10 years. | CORRECT: 6 months to under 10 years, if you accept UK use |
+| 11 | **Etomidate** `etomidate.induction.us`: Induction of general anaesthesia | IV | from 10 y | 0.2-0.6 mg/kg | 60 mg | [US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=53522fae-90a1-4e72-b73e-3186aa23e95c). Licence: US + UK | Overlaps #10, so the card at exactly 10 years is blank. | APPROVE if #10 stops at 10 |
+| 21 | **Midazolam** `midazolam.sedation.iv.6mo-5y`: Sedation, anxiolysis and amnesia before or during a procedure | IV | 6 mo to 5 y | 0.05-0.1 mg/kg | 6 mg; total 0.6 mg/kg | [US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e22611dd-1830-40af-9139-7cdb07f5a426), [UK label](https://www.medicines.org.uk/emc/product/13192/smpc). Licence: US + UK | None. UK and US agree. | APPROVE |
+| 22 | **Midazolam** `midazolam.sedation.iv.6-12y`: Sedation, anxiolysis and amnesia before or during a procedure | IV | 6 y to 12 y | 0.025-0.05 mg/kg | 10 mg; total 0.4 mg/kg | [US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e22611dd-1830-40af-9139-7cdb07f5a426), [UK label](https://www.medicines.org.uk/emc/product/13192/smpc). Licence: US + UK | Overlaps #23 at exactly 12, so that card would be blank. | CORRECT: 6 to under 12 |
+| 23 | **Midazolam** `midazolam.sedation.iv.12-16y`: Sedation, anxiolysis and amnesia before or during a procedure | IV | 12 y to 16 y | 1-2.5 mg | 10 mg | [US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e22611dd-1830-40af-9139-7cdb07f5a426), [UK label](https://www.medicines.org.uk/emc/product/13192/smpc). Licence: US + UK | Figures agree. Overlaps #22 at exactly 12. | APPROVE |
+| 24 | **Midazolam** `midazolam.premed.im`: Premedication by intramuscular injection before anaesthesia | IM | from 6 mo | 0.1-0.15 mg/kg | 10 mg; total 0.5 mg/kg | [US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e22611dd-1830-40af-9139-7cdb07f5a426), [UK label](https://www.medicines.org.uk/emc/product/13192/smpc). Licence: US + UK | UK 0.08-0.2, US 0.1-0.15 mg/kg. UK says IM is painful and for exceptional cases only. | REJECT if you do not |
 
-| Request to `https://anestheo.com` | Response |
-|---|---|
-| `/` response header | `server: LiteSpeed` |
-| `/.htaccess` | **403** — an `.htaccess` is already active there |
-| `/docs/` | 403 — directory listing is off |
-| `/docs/ADMIN_API_INTERFACE.md` | **200 — served in full to an anonymous request** |
-| `/netlify.toml` | 404 |
-| `/docs/PEDIATRIC_APPROVAL_REQUEST.md` | 404 — only because this branch is unmerged |
+### Group 2: Sedation and analgesia (10)
 
-So `netlify.toml` protected nothing. It has been **deleted**, because an inert
-file that looks like a control is worse than no file at all.
+| # | Record and use | Route | Age | Dose | Maximum | Source | Concern | Suggestion |
+|---|---|---|---|---|---|---|---|---|
+| 8 | **Dexmedetomidine** `dexmedetomidine.procedural.1mo-2y`: Sedation of a non-intubated patient before and during a non-invasive procedure | IV infusion | 1 mo to under 2 y | load 1.5 mcg/kg, then 0.5-1.5 mcg/kg/h (start 1.5) | none stated | [US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ebdfe2e8-30ca-4f18-935a-41bcbbce4937), [UK label](https://www.medicines.org.uk/emc/product/4783/smpc). Licence: US; off-label UK | US licensed. UK/EU label says no pediatric dose can be recommended. Sedation of a non-intubated child, not induction. | Your choice |
+| 9 | **Dexmedetomidine** `dexmedetomidine.procedural.2-18y`: Sedation of a non-intubated patient before and during a non-invasive procedure | IV infusion | 2 y to under 18 y | load 2 mcg/kg, then 0.5-1.5 mcg/kg/h (start 1.5) | none stated | [US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ebdfe2e8-30ca-4f18-935a-41bcbbce4937), [UK label](https://www.medicines.org.uk/emc/product/4783/smpc). Licence: US; off-label UK | US licensed. UK/EU label says no pediatric dose can be recommended. Sedation of a non-intubated child, not induction. | Your choice |
+| 12 | **Fentanyl** `fentanyl.intraop.2-11y`: Analgesia during anaesthesia, with spontaneous respiration or assisted ventilation | IV | 2 y to 11 y | 1-3 mcg/kg | none stated | [UK label](https://www.medicines.org.uk/emc/product/2852/smpc), [US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=58dcd3f7-e3d8-4929-a186-8f680a51ff11). Licence: US + UK | UK 1-3, US 2-3 mcg/kg. The card shows 2-3 today; approval lowers the starting figure. | APPROVE 1-3 |
+| 13 | **Fentanyl** `fentanyl.intraop.12-17y`: Analgesia during anaesthesia | IV | 12 y to 17 y | load 50-200 mcg, then 0.05-0.1 mcg/kg/min | none stated | [UK label](https://www.medicines.org.uk/emc/product/2852/smpc). Licence: US + UK | A fixed adult dose, 50-200 mcg, whatever the weight. Both citations are the same UK document. Replaces weight-based doses at 12 and at 16-17. | REJECT or CORRECT to a per-kg dose |
+| 36 | **Remifentanil** `remifentanil.maintenance.1-12y`: Analgesic component for maintenance of general anaesthesia, with a volatile agent and nitrous oxide | IV infusion | 1 y to 12 y | load 1 mcg/kg, then 0.05-1.3 mcg/kg/min (start 0.25) | none stated | [UK label](https://www.medicines.org.uk/emc/product/3331/smpc), [US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=39284dec-b9bc-4fc8-b2d3-f1ef1323e5d4). Licence: US + UK | UK stops at 0.9 with sevoflurane or isoflurane; US allows 1.3. UK says not recommended for induction at 1-12, yet the induction board would show it. | CORRECT: maximum 0.9; maintenance only |
+| 37 | **Remifentanil** `remifentanil.maintenance.birth-2mo`: Analgesic component for maintenance of general anaesthesia with nitrous oxide 70%, from birth to 2 months | IV infusion | birth to 2 mo, 2.5 kg+, term | load 1 mcg/kg, then 0.4-1 mcg/kg/min (start 0.4) | none stated | [US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=39284dec-b9bc-4fc8-b2d3-f1ef1323e5d4), [UK label](https://www.medicines.org.uk/emc/product/3331/smpc). Licence: US; off-label UK | US only; UK says not under 1 year. No dilution stated. Needs gestational age in the first 28 days. | DEFER |
+| 46 | **Morphine** `morphine.intraop.iv.from-1y`: Intraoperative and immediate perioperative analgesia, titrated intravenously | IV | from 1 y | 0.05-0.1 mg/kg | none stated | [New Zealand Data Sheet (Medsafe)](https://www.medsafe.govt.nz/profs/Datasheet/m/Morphinesulphateinjbiomed.pdf), [Society consensus guidance, not a licence](https://eprints.gla.ac.uk/160668/1/160668.pdf). Licence: Off-label US and UK; NZ licensed | Licensed in New Zealand, not UK or US. ESPA starts lower, at 25 mcg/kg. I set the 1-year floor; the label says only "children". | APPROVE at 50-100 in increments, or CORRECT the start to 25 |
+| 47 | **Morphine** `morphine.recovery.iv.3-12mo`: Postoperative intravenous bolus for moderate to severe pain, infant under 12 months | IV | 3 mo to under 12 mo | 0.01-0.02 mg/kg | none stated | [Hospital guideline, Royal Children’s Hospital Melbourne](https://www.rch.org.au/anaes/pain_management/Intermittent_IV_Morphine_Bolus/). Licence: Off-label US and UK; NZ licensed | One hospital guideline, not a licence. Not for ex-premature babies, which the app cannot check. | Your choice |
+| 48 | **Morphine** `morphine.recovery.iv.from-12mo`: Postoperative intravenous bolus for moderate to severe pain, child from 12 months | IV | from 12 mo | 0.04 mg/kg | 2 mg | [Hospital guideline, Royal Children’s Hospital Melbourne](https://www.rch.org.au/anaes/pain_management/Intermittent_IV_Morphine_Bolus/), [Society consensus guidance, not a licence](https://eprints.gla.ac.uk/160668/1/160668.pdf). Licence: Off-label US and UK; NZ licensed | Hospital guideline, inside the ESPA range. | APPROVE if it matches your unit |
+| 28 | **Morphine** `morphine.severe-pain.6-12y.uk`: Symptomatic relief of severe pain, or pre-operative use, in a child of 6 to 12 years | SC or IM | 6 y to 12 y | 5-10 mg | 10 mg | [UK label](https://www.medicines.org.uk/emc/product/3573/smpc). Licence: UK; off-label US | UK only. Fixed 5-10 mg, SC or IM: at 20 kg that is 0.25-0.5 mg/kg, five times the IV range. | REJECT if #46-49 meet your need |
 
-**What is true today:** every Markdown document under `/docs/` on the live
-site is readable by anyone who knows or guesses its filename. The paediatric
-review documents are not readable yet *only* because this branch has not
-merged. On the day it merges they become readable, along with
-`docs/pediatric-screenshots/`.
+### Group 3: Analgesia and neuromuscular blockade (10)
 
-**The replacement is `docs/.htaccess`**, which denies every request for
-anything under `/docs/` regardless of extension, in both the Apache 2.4 and
-2.2 forms, with `Options -Indexes` and `noindex` / `no-store` headers behind
-it. LiteSpeed reads nested `.htaccess` per request, so it applies on upload
-with no restart. Note that `deploy/htaccess-root-cutover` already denies
-`.md`, `.sql` and dotfiles — but its own header says it is **not active**, and
-the live server proves that, because `.md` files serve. It would also not have
-covered `docs/pediatric-review.html` or the `.png` screenshots.
+| # | Record and use | Route | Age | Dose | Maximum | Source | Concern | Suggestion |
+|---|---|---|---|---|---|---|---|---|
+| 49 | **Morphine** `morphine.infusion.iv.from-1y`: Continuous intravenous infusion for acute postoperative pain | IV infusion | from 1 y | 0.01-0.05 mg/kg/h | 4 mg/h | [New Zealand Data Sheet (Medsafe)](https://www.medsafe.govt.nz/profs/Datasheet/m/Morphinesulphateinjbiomed.pdf), [Hospital guideline, Royal Children’s Hospital Melbourne](https://www.rch.org.au/anaes/pain_management/Opioid_Infusion/). Licence: Off-label US and UK; NZ licensed | Upper limit 50 (NZ label) or 40 (Melbourne) mcg/kg/h. I set the 1-year floor. | CORRECT to 10-40 for the cautious choice |
+| 38 | **Rocuronium** `rocuronium.intubation.routine`: Tracheal intubation during routine sequence induction of anaesthesia | IV | birth to 17 y, term | 0.6 mg/kg | none stated | [UK label](https://www.medicines.org.uk/emc/product/1345/smpc). Licence: US + UK | Only UK text is attached. Term babies only; the app cannot tell term from preterm, so the older record keeps showing 0.6 mg/kg to every neonate, preterm included. | APPROVE; withhold for neonates of unknown gestation |
+| 39 | **Rocuronium** `rocuronium.maintenance.bolus`: Maintenance of neuromuscular block by intermittent bolus | IV | birth to 17 y, term | 0.15 mg/kg | none stated | [UK label](https://www.medicines.org.uk/emc/product/1345/smpc). Licence: US + UK | Only UK text is attached. Reduce to 0.075-0.1 under long volatile anesthesia. | APPROVE |
+| 40 | **Rocuronium** `rocuronium.maintenance.infusion`: Maintenance of neuromuscular block by continuous infusion | IV infusion | birth to 17 y, term | load 0.6 mg/kg, then 0.3-0.6 mg/kg/h | none stated | [UK label](https://www.medicines.org.uk/emc/product/1345/smpc). Licence: US + UK | Only UK text is attached. 0.3-0.4 under volatile anesthesia. | APPROVE |
+| 41 | **Suxamethonium** `suxamethonium.intubation.iv.infant`: Tracheal intubation, in a neonate or infant | IV | birth to under 6 mo | 2 mg/kg | none stated | [UK label](https://www.medicines.org.uk/emc/product/5189/smpc), [US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=30f58922-3c74-4813-ace0-fcd2024acd09). Licence: US (emergency only in children) + UK | Both labels recommend 2 mg/kg. US also calls 2-3 mg/kg equivalent to the adult dose, and limits use in children to emergencies. | APPROVE 2 mg/kg with the emergency warning |
+| 42 | **Suxamethonium** `suxamethonium.intubation.iv.6mo-2y`: Tracheal intubation, in an infant of 6 months to under 2 years | IV | 6 mo to under 2 y | 1-2 mg/kg | none stated | [US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=30f58922-3c74-4813-ace0-fcd2024acd09). Licence: US; UK gives no figure | US only, and an equivalence statement rather than a recommendation. UK gives no figure for this age. | Your choice |
+| 43 | **Suxamethonium** `suxamethonium.intubation.iv.child`: Tracheal intubation, in an older child or adolescent | IV | from 2 y | 1 mg/kg | none stated | [UK label](https://www.medicines.org.uk/emc/product/5189/smpc), [US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=30f58922-3c74-4813-ace0-fcd2024acd09). Licence: US (emergency only in children) + UK | Both labels agree. US limits use in children to emergencies. | APPROVE with the emergency warning |
+| 44 | **Suxamethonium** `suxamethonium.intubation.im.uk`: Tracheal intubation where no suitable vein is accessible (UK SmPC) | IM | from birth | up to 4 mg/kg | 150 mg | [UK label](https://www.medicines.org.uk/emc/product/5189/smpc). Licence: UK (US has its own record) | UK: up to 4 mg/kg (up to 5 in infants, age undefined). | Pick one of #44 and #45 |
+| 45 | **Suxamethonium** `suxamethonium.intubation.im.us`: Tracheal intubation where no suitable vein is accessible (US label) | IM | from birth | 3-4 mg/kg | 150 mg | [US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=30f58922-3c74-4813-ace0-fcd2024acd09). Licence: US, emergency only (UK has its own record) | US: 3-4 mg/kg. | Pick one of #44 and #45 |
+| 3 | **Atracurium** `atracurium.intubation`: Tracheal intubation and skeletal muscle relaxation during surgery | IV | from 1 mo | 0.3-0.6 mg/kg | none stated | [UK label](https://www.medicines.org.uk/emc/product/12628/smpc), [US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=efe90ee2-fe9e-421f-9e54-2961085d3b12). Licence: US + UK | US limits 1 month to 2 years to 0.3-0.4 mg/kg under halothane. UK allows 0.3-0.6 from 1 month. | Your choice; 0.3-0.4 under 2 is the cautious one |
 
-**One thing still only you can do.** An `.htaccess` is a rule applied to files
-that are present. The decisive control is for the draft clinical records and
-review documents not to be in the uploaded tree at all — exclude `docs/` from
-whatever copies the repository to `public_html`. I cannot change your deploy,
-and I cannot verify this `.htaccess` on the live server until it is uploaded.
+### Group 4: Neuromuscular blockade and anticholinergics (10)
 
-**Separately, and worth stating plainly:** `pediatric-catalog.js` itself is now
-served publicly, because the application loads it. Anyone can fetch that file
-and read the 42 records. They are inert — nothing renders them without your
-approval, and every one carries `status: 'evidence-verified'` in its own data
-— but the *text* of the draft records is readable by anyone who looks for it.
-That is unavoidable for a static application that has to ship the data it
-uses, and you should know it rather than discover it.
+| # | Record and use | Route | Age | Dose | Maximum | Source | Concern | Suggestion |
+|---|---|---|---|---|---|---|---|---|
+| 4 | **Atracurium** `atracurium.maintenance.infusion`: Maintenance of neuromuscular block by continuous infusion during long surgery | IV infusion | from 2 y | load 0.3-0.6 mg/kg, then 0.3-0.6 mg/kg/h | none stated | [UK label](https://www.medicines.org.uk/emc/product/12628/smpc), [US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=efe90ee2-fe9e-421f-9e54-2961085d3b12). Licence: US + UK | The loading dose tops out at 0.6 (UK) or 0.5 (US). No infusion concentration is stated. | APPROVE with your dilution |
+| 29 | **Mivacurium** `mivacurium.intubation.2-6mo`: Tracheal intubation and skeletal muscle relaxation | IV | 2 mo to 6 mo | 0.15 mg/kg | none stated | [UK label](https://www.medicines.org.uk/emc/product/948/smpc). Licence: UK only (no US label found) | UK only; no US label found. | APPROVE if you stock it |
+| 30 | **Mivacurium** `mivacurium.intubation.7mo-12y`: Tracheal intubation and skeletal muscle relaxation | IV | 7 mo to 12 y | 0.2 mg/kg | none stated | [UK label](https://www.medicines.org.uk/emc/product/948/smpc). Licence: UK only (no US label found) | UK only; no US label found. | APPROVE if you stock it |
+| 31 | **Mivacurium** `mivacurium.maintenance`: Maintenance of neuromuscular block by bolus or infusion | IV or IV infusion | 2 mo to 12 y | load 0.1 mg/kg, then 11-14 mcg/kg/min | none stated | [UK label](https://www.medicines.org.uk/emc/product/948/smpc). Licence: UK only (no US label found) | UK only. Sevoflurane cuts the requirement by up to 70%; the label gives no reduced rate. | APPROVE the bolus; decide on the rate |
+| 5 | **Atropine** `atropine.premed.iv`: Premedication to prevent vagal reactions at intubation and during surgical manipulation | IV | from birth, 3 kg+ | 0.01-0.02 mg/kg | 0.6 mg; total 0.6 mg | [UK label](https://www.medicines.org.uk/emc/product/5000/smpc), [US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b753894e-81f8-4e81-b07a-c338311ded5b). Licence: US + UK | UK 0.01-0.02, US 0.01-0.03 mg/kg. The syringe cannot dose under 3 kg. | APPROVE |
+| 6 | **Atropine** `atropine.reversal.iv`: Limiting the muscarinic effects of neostigmine when reversing non-depolarising neuromuscular blockade | IV | from birth, 3 kg+ | 0.02 mg/kg | 0.6 mg | [UK label](https://www.medicines.org.uk/emc/product/5000/smpc). Licence: US + UK | UK only. | APPROVE |
+| 7 | **Atropine** `atropine.bradycardia.iv`: Haemodynamically compromising bradycardia, atrioventricular block, or cardiopulmonary resuscitation | IV | from birth, 3 kg+ | 0.02 mg/kg | 0.6 mg | [UK label](https://www.medicines.org.uk/emc/product/5000/smpc). Licence: US + UK | UK only. A drug label, not a resuscitation guideline. | Check the 0.6 mg maximum against your protocol |
+| 14 | **Glycopyrrolate** `glycopyrrolate.premed`: Premedication to reduce secretions and block vagal reflexes before induction | IV or IM | from birth | 4-8 mcg/kg | 200 mcg | [UK label](https://www.medicines.org.uk/emc/product/2786/smpc), [US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=516cc4f8-3583-4405-ab66-29d4fcc56d05). Licence: US + UK | UK 4-8, US 4 mcg/kg (up to 9 under 2 years, IM). Approval replaces the intraoperative dose on the board. | Your choice |
+| 15 | **Glycopyrrolate** `glycopyrrolate.intraop`: Intraoperative treatment of a vagal reaction or excessive secretions | IV | from birth | 4-8 mcg/kg | 200 mcg | [UK label](https://www.medicines.org.uk/emc/product/2786/smpc), [US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=516cc4f8-3583-4405-ab66-29d4fcc56d05). Licence: US + UK | Maximum 200 mcg (UK) or 100 mcg (US). | CORRECT: 4 mcg/kg, maximum 100 mcg |
+| 16 | **Glycopyrrolate** `glycopyrrolate.reversal`: Reversal of non-depolarising neuromuscular blockade, given with neostigmine | IV | from birth | 10 mcg/kg | none stated | [UK label](https://www.medicines.org.uk/emc/product/2786/smpc). Licence: US + UK | UK only. Given with neostigmine, which has no pediatric record. | APPROVE together with a neostigmine record |
 
----
+### Group 5: Remaining adjuncts and intensive care infusions (4)
 
-## 2 · Where the two regulators disagree with each other
+| # | Record and use | Route | Age | Dose | Maximum | Source | Concern | Suggestion |
+|---|---|---|---|---|---|---|---|---|
+| 20 | **Lidocaine IV** `lidocaine.injection-pain.iv`: Prevention of pain on injection of another medicine | IV | from 12 y | 10-40 mg | 40 mg | [UK label](https://www.medicines.org.uk/emc/product/12562/smpc). Licence: UK; off-label US | UK only. The US label has no IV use. At 16-17 it would replace the 1.5 mg/kg airway dose with a different indication. | CORRECT: 12 to 15 years |
+| 25 | **Midazolam** `midazolam.sedation.infusion.preterm`: Continuous sedation of an intubated and ventilated neonate born before 32 weeks gestation | IV infusion | birth to 6 mo, born <32 wk | 0.03 mg/kg/h | none stated | [UK label](https://www.medicines.org.uk/emc/product/13192/smpc). Licence: UK; off-label US | UK only. Intensive-care sedation. Needs gestational age, which the form does not collect, so it cannot display. | DEFER |
+| 26 | **Midazolam** `midazolam.sedation.infusion.term-to-6mo`: Continuous sedation of an intubated and ventilated neonate born at or after 32 weeks gestation, or an infant up to 6 months | IV infusion | birth to 6 mo, born 32 wk+ | 0.06 mg/kg/h | none stated | [UK label](https://www.medicines.org.uk/emc/product/13192/smpc). Licence: UK; off-label US | UK only. Intensive care infusion; the app cannot check gestation at birth. | DEFER |
+| 27 | **Midazolam** `midazolam.sedation.infusion.over-6mo`: Continuous sedation of an intubated and ventilated child over 6 months | IV infusion | from 6 mo | load 0.05-0.2 mg/kg, then 0.06-0.12 mg/kg/h | none stated | [UK label](https://www.medicines.org.uk/emc/product/13192/smpc). Licence: UK; off-label US | UK only. Intensive-care sedation, not anesthesia. | DEFER |
 
-These are not gaps in the evidence. They are cases where the UK SmPC and the
-US prescribing information, both read in full, say materially different
-things about the same drug in children. A record cannot resolve this; a
-clinician has to choose which position this application takes, or whether it
-presents both.
+## 4. How a decision is recorded
 
-Each record below currently carries **both** figures with the disagreement
-stated in its own note. None of them is approved.
+Approval is recorded in `pediatric-approvals.js`, signed, dated and tied to the record's fingerprint. An edited record needs a new approval. Publishing is a separate step: an approved record is not shown until it is also published. `node tools/pediatric-review-table.js --apply` shows what the ledger would do.
 
-| Drug | UK (emc / SmPC) | US (DailyMed) | What has to be decided |
-|---|---|---|---|
-| **Remifentanil** | **Not recommended below 1 year.** TCI not recommended in children at any age. | **Approved from birth.** 1–12 y: 0.25 mcg/kg/min start, 0.05–1.3 range, 1 mcg/kg bolus. Birth–2 months with 70% N₂O: 0.4 start, 0.4–1.0 range. | The sharpest conflict in the set. The US neonatal data comes from a single studied population — ASA 1–2 full-term infants ≥ 2500 g having pyloromyotomy, with atropine pretreatment. Does the application offer a neonatal remifentanil dose at all? |
-| **Ketamine** | Ketalar prints **one** range for "adults, elderly and children": IV 1–4.5 mg/kg over 60 s, IM 6.5–13 mg/kg, infusion 10–45 mcg/kg/min. | **Safety and effectiveness below 16 years not established** — while printing the identical numbers. Plus a neurotoxicity warning for exposure over 3 hours in children ≤ 3 years. | Is a dose that a label prints but declines to establish an approvable paediatric dose? Three ketamine records are affected. |
-| **Dexmedetomidine** | Dexdor: **"no recommendation on a posology can be made"** for 0–18 years. | **Procedural sedation licensed 1 month to < 18 years**, with explicit loading and maintenance doses. Paediatric ICU sedation *not* established. | The US licence is the broader one here, which is the reverse of the usual direction. Both paediatric records rest entirely on the US label. |
-| **Propofol (procedural sedation)** | Permitted over 1 month: 1–2 mg/kg then 1.5–9 mg/kg/h. | **Not recommended at any age** for procedural sedation. | One record, `propofol.procedural-sedation`, exists only because the UK label allows it. |
-| **Etomidate** | **From 6 months.** 0.3 mg/kg, plus up to 30% more under 15 years. | **From 10 years.** 0.2–0.6 mg/kg, usual 0.3. | Two records, deliberately kept separate rather than merged, because merging them would invent a consensus that does not exist. The 6-month floor and the 10-year floor cannot both be the application's answer. |
-| **Alfentanil** | "Older children": bolus 10–20 mcg/kg, supplemental 5–10, infusion 0.5–2 mcg/kg/min. **"Older children" is never defined in the label.** | **Not established below 12 years.** | Both alfentanil records have no lower age bound, because the label gives none. An undefined band is not a safe band. |
-| **Glycopyrrolate** | Single intraoperative dose capped at **200 mcg**. | Single dose **not to exceed 0.1 mg** — half the UK figure. | Three records affected. The per-kg figures agree (4–8 mcg/kg); only the ceiling differs, by a factor of two. |
-| **Suxamethonium** | IV: **neonates and infants 2 mg/kg, older children 1 mg/kg.** IM infants 4–5 mg/kg, total IM ≤ 150 mg. | IM 3–4 mg/kg. Paediatric use reserved for emergency intubation. | The dose is *higher* in the youngest patients, which inverts the usual intuition and is worth your explicit sign-off for that reason alone. See also §4. |
-
----
-
-## 3 · Where the evidence is insufficient rather than contradictory
-
-### 3a · Morphine has no paediatric record at all
-
-Neither source gives a paediatric dose. **No record was created.** This is
-deliberate and it is the single most important thing in this document: the
-alternative was to extrapolate from the adult dose, which is the specific
-failure mode this whole branch exists to prevent.
-
-Morphine is therefore the one drug of the sixteen with zero paediatric
-coverage before and after. If you want paediatric morphine in the
-application, it needs a source neither the emc nor DailyMed provides —
-most likely the BNF for Children, which is subscription-gated and which I
-could not retrieve (`bnfc.nice.org.uk` returns 403 to this session even with
-the host allowed). **If you can supply the BNFc monograph for intravenous
-morphine in children, I can build the record from it.**
-
-### 3b · Five records where the label is silent on neonates
-
-Every record now has to declare its neonatal coverage explicitly —
-`covered`, `excluded` or `not-stated` — and a record whose state is
-`not-stated` is **withheld from neonates and premature infants** rather than
-being silently applied to them. Twenty-three records are `excluded`, fourteen
-are `covered`, and these five are `not-stated`:
-
-| Record | Why |
-|---|---|
-| `ketamine.induction.iv` | Ketalar's single range names "children" without a floor |
-| `ketamine.induction.im` | same |
-| `ketamine.maintenance.infusion` | same |
-| `alfentanil.induction.bolus` | "older children", undefined |
-| `alfentanil.maintenance.infusion` | same |
-
-**Updated 2027-01-01: all five are now withheld at every age, even if approved,**
-because their sources also state no lowest age. They stay withheld until the
-clinical owner sets one.
-
-These five need either a source that states the neonatal position, or your
-decision to mark them `excluded` for neonates on clinical grounds. Leaving
-them `not-stated` is safe — nothing is offered — but it is a gap, not an
-answer.
-
-### 3c · Eight documented coverage gaps
-
-`PediatricRecords.GAPS` carries eight entries and `TCI_GAPS` three more, each
-naming the drug, the band and the reason no record exists. They are listed in
-full in `docs/PEDIATRIC_RECORD_REVIEW.md`. None of them is a dose I withheld
-for convenience; each is a band the sources do not cover.
-
----
-
-## 3d · Four band boundaries that only became visible once the records were on the cards
-
-Connecting the records to a drug card asks a question a review table never
-asks: **for this exact patient, which single record is the answer?** Sweeping
-every whole age from birth to eighteen through the resolver found four places
-where two records both claim the same patient, and file order was deciding
-between them. None of these is a dose error in a record; each is a boundary
-the sources leave open.
-
-**The application now refuses to choose.** Where two records of the same route
-both cover a patient with different doses, the card withholds and says
-*"Overlapping pediatric records — your decision needed"*, and the drug
-reference lists every overlapping record with its own number so you can
-settle it. **Publishing one record of a pair makes the overlap disappear by
-itself**, because only published records are candidates in production — so
-these resolve through the ledger, not through code.
-
-| Where | The two records | What each gives | Your decision |
-|---|---|---|---|
-| **Suxamethonium at exactly 12 months** | `…iv.infant` (birth–1 y inclusive) and `…iv.child` (from 1 y) | **2 mg/kg** vs **1 mg/kg** | The most consequential of the four: catalogue order was handing a one-year-old *twice* the older-child dose. Neither label gives a boundary — the infant record's own note says so. Where does the infant dose stop? |
-| **Midazolam at exactly 12 years** | `…iv.6-12y` and `…iv.12-16y` | 0.025–0.05 mg/kg vs 1–2.5 mg total | Both labels name 12 in both bands. For a 40 kg twelve-year-old the two come out within 0.5 mg of each other, so the clinical cost is small, but the ambiguity is real. |
-| **Etomidate from 10 years up** | `…induction.uk` and `…induction.us` | 0.3–0.39 mg/kg vs 0.2–0.6 mg/kg | This is §2's UK/US conflict reaching a card. From 10 years both records apply. Approving exactly one of them resolves it; approving both leaves every patient ≥ 10 y withheld. |
-| **Dexmedetomidine at exactly 2 years** | `…procedural.1mo-2y` and `…procedural.2-18y` | 1.5 mcg/kg vs 2 mcg/kg | **Already corrected** — see §4, change 4. The younger record's note said "to under 2 years" while its bound was written inclusive. |
-
-### Three more bounds whose note and whose code disagree
-
-These are the same class of defect as the dexmedetomidine one, but correcting
-them would **widen** who gets a dose, which is a clinical act and not mine to
-take. They are listed for your decision and left as they are:
-
-| Record | Note says | Bound says | Consequence today |
-|---|---|---|---|
-| `midazolam.sedation.iv.6mo-5y` | "to under 6 years" | max 5 years, inclusive | A 5½-year-old matches neither this record nor the 6–12 y one |
-| `fentanyl.intraop.2-11y` | "to under 12 years" | max 11 years, inclusive | An 11½-year-old matches neither this nor the 12–17 y record |
-| `remifentanil.maintenance.birth-2mo` | "to under 2 months" | max 2 months, inclusive | Minor: the next record starts at 1 year, so there is a deliberate gap there anyway |
-
-Whole-year and whole-month ages are unaffected; only the fractional ages in
-between fall through. Say the word and each is a one-line bound change.
-
----
-
-## 4 · Clinical assertions I changed, and why
-
-Four. All documented here because the standing instruction is not to change an
-established clinical assertion without stating the reason and the evidence.
-
-**1. Suxamethonium: the 150 mg maximum single dose was removed from both
-intravenous records.** Both labels state the 150 mg ceiling for the
-**intramuscular** route only. The draft records had asserted it for IV as
-well, which is a limit no source gives. It is now `null` on both IV records,
-each carries a warning saying that the labels give no IV single-dose maximum,
-and the **intramuscular** record keeps `maxSingle: 150 mg`, which is correct.
-*Evidence: the route-specific wording in both the emc SmPC and the DailyMed
-label, quoted in the record's own evidence block.*
-
-**2. Etomidate UK upper bound is marked as derived arithmetic, not a printed
-figure.** `etomidate.induction.uk` gives 0.3–0.39 mg/kg. The SmPC prints 0.3
-mg/kg and separately says that under 15 years a supplement of up to 30% of
-the normal dose is sometimes needed. 0.39 is that arithmetic. The record
-carries `derived: ['max']` so the table shows it as a calculation rather than
-as a quotation, and the note states it in those words.
-
-**3. Rocuronium's `termOnly` gate now applies only while the patient is a
-neonate.** The gate was asked unconditionally, so it demanded a gestational
-age at birth for *every* patient up to seventeen — and since the patient form
-does not collect one, the answer was always *"Enter the gestational age at
-birth"*. The only reviewed paediatric intubating dose in the set for a
-school-age child was unreachable, for a question nobody was being asked. The
-record's own licence reads *"term neonates (0 to 27 days), infants (28 days
-to 2 months), toddlers, children and adolescents"*: the word **term**
-qualifies the neonatal band and the bands above it carry no such qualifier.
-A 28-week preterm neonate is still excluded by name, and a neonate with no
-gestational age stated is still refused rather than assumed to be term.
-*No dose, age bound or source changed. This is an eligibility gate
-correction, in `pediatric-records.js`.*
-
-**4. Dexmedetomidine `…procedural.1mo-2y` upper bound made exclusive.** Its
-own note read *"From 1 month to under 2 years, per the US label"* while the
-bound was written inclusive, so a patient aged exactly 2 matched both this
-record and `…procedural.2-18y`, and the younger band won on file order. A
-two-year-old was being offered **1.5 mcg/kg** where the US label gives
-**2 mcg/kg** from 2 years. The bound is now what the note and the label
-already said. *This change only ever narrows the record.*
-
-Nothing else in the 42 records asserts a figure that is not quoted verbatim
-from its own source. `tools/pediatric-catalog.test.js` traces **118 asserted
-figures** back into **98 source excerpts** and fails if any figure appears
-that its own excerpt does not contain; a mutation probe (changing
-suxamethonium's dose from 2 to 2.5 mg/kg) confirmed the check fires.
-
----
-
-## 5 · The seven TCI models
-
-None is verified, none is usable, and none carries a target concentration.
-`tci()` throws at load if a record is given a `target` or `targetRange`, and
-`tools/pediatric-catalog.test.js` additionally scans the prose for a
-concentration within 80 characters of a target-ish word. Both were probed with
-a planted target and both caught it.
-
-What each model's own publication actually validated:
-
-| Model | Population in its own abstract | Verdict stored |
-|---|---|---|
-| Marsh (propofol) | 20 then 10 **children**, no age range given in the abstract | `unverified` |
-| Schnider PK (propofol) | 24 healthy volunteers **26–81 y** | `outside-validation` |
-| Schnider PD (propofol) | healthy volunteers **25–81 y** | `outside-validation` |
-| Kataria (propofol) | 53 healthy **children 3–11 y** | `validated` |
-| Paedfusor (propofol) | 29 children **1–15 y**; MDPE 4.1%, MDAPE 9.7% | `validated` |
-| Eleveld (propofol) | 1033 individuals, **27 weeks PMA to 88 y, 0.68–160 kg** | `validated` |
-| Minto (remifentanil) | 65 healthy adults **20–85 y** | `outside-validation` |
-| Eleveld (remifentanil) | 131 individuals, **5 days to 85 y, 2.5–106 kg**; PD data from **adults only** | `validated` |
-
-"Validated" here means the model's own publication studied the population —
-it is **not** clinical approval and it does not make the model usable.
-`tciEligibility()` returns `usable: false` for all seven regardless, because
-`verified` is false on every one of them and only you can set it.
-
-**Decision needed:** which, if any, of Kataria, Paedfusor and Eleveld you are
-willing to mark `verified` for paediatric use, and in which age and weight
-bands. Marsh is the one I would flag hardest: the pump set that ships it is
-the adult Diprifusor set, and its abstract gives no paediatric age range at
-all.
-
----
-
-## 6 · How to record a decision
-
-Either open `docs/pediatric-review.html` in a browser and use the per-record
-controls, or append entries to `DECISIONS` in `pediatric-approvals.js` by
-hand. A decision is refused unless it is signed, dated, and carries the
-record's content fingerprint — so a record that has been edited since you
-reviewed it cannot be approved by a stale decision. `approve` must precede
-`publish`; `publish` alone is refused.
-
-Run `node tools/pediatric-review-table.js --apply` to see what the ledger
-would do before committing it.
-
-**Evidence verification is not clinical approval.** Every record in this set
-has had its figures traced to a source document and quoted verbatim. Not one
-of them has been read by a clinician.
+Checking a figure against its source is not clinical approval.

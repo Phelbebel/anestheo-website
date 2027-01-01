@@ -34,7 +34,7 @@ One new file, `pediatric-resolve.js`, and four script tags in `engine.html`.
 engine.html
   ├─ pediatric-engine.js        classification, validation, unit arithmetic (no doses)
   ├─ pediatric-records.js       the eligibility chain, the status model, the ledger
-  ├─ pediatric-catalog.js       the 42 records
+  ├─ pediatric-catalog.js       the 49 records
   ├─ pediatric-tci.js           the 12 TIVA/TCI records
   ├─ pediatric-approvals.js     YOUR signed decisions — currently empty
   ├─ clinical-index.js          the legacy formulary (byte-identical to main)
@@ -70,7 +70,7 @@ reasons: the clinical records stay untouched, so every approval fingerprint
 in the ledger stays valid; a reviewer can read the whole routing on one
 screen; and a record nobody routed fails the suite rather than being silently
 invisible. `tools/pediatric-integration.test.js` asserts that the table and
-the catalogue hold exactly the same 42 ids.
+the catalogue hold exactly the same 49 ids.
 
 Nothing is routed to `rsi`. Both labels write the paediatric suxamethonium
 and rocuronium doses for tracheal intubation, the UK rocuronium SmPC says
@@ -116,7 +116,7 @@ rows are intravenous questions and the IV record answers them.
 **These resolve themselves through your ledger.** Only records that may be
 shown are candidates, and in production that means published records only, so
 publishing one record of an overlapping pair makes the overlap stop existing.
-The four cases are listed in `docs/PEDIATRIC_APPROVAL_REQUEST.md` §3d.
+The remaining cases are noted per record in `docs/PEDIATRIC_APPROVAL_REQUEST.md`.
 
 ---
 
@@ -259,7 +259,7 @@ what would close it. None is a dose withheld for convenience.
 
 ### And 24 drugs that have no paediatric record and no documented gap either
 
-The 42 records cover the 16 drugs of the induction cockpit. The drug
+The 49 records cover the 16 drugs of the induction cockpit. The drug
 reference holds 40 drugs in all, and for these 24 the paediatric store has
 nothing to say at all — so the card falls through to the legacy formulary and
 reads *"Pediatric dose not reviewed"*, exactly as it did before this branch.
@@ -307,10 +307,9 @@ addressed, so none of this was started.
   one, the arithmetic is capped and the supporting line says *"at the stated
   maximum"*. Where both ends of a range clamp to the same figure, the row
   prints the single figure rather than a range of one value to itself.
-- **Three records' notes and bounds disagree** about whether an upper age is
-  inclusive. Correcting them would widen coverage, which is a clinical act;
-  they are listed in `docs/PEDIATRIC_APPROVAL_REQUEST.md` §3d for your
-  decision and left as they are.
+- **Ages count in completed years or months.** A 5½-year-old therefore still
+  matches a record that runs to 5 years. An earlier version of this page said
+  such patients matched no record; that is not the current behaviour.
 
 ---
 
@@ -322,7 +321,7 @@ same files in a sandbox against simulated public hosts.
 
 | Group | What it asserts |
 |---|---|
-| A | the store reaches the page; the routing table and the catalogue hold the same 42 ids; every record maps onto a real drug; nothing is actionable |
+| A | the store reaches the page; the routing table and the catalogue hold the same 49 ids; every record maps onto a real drug; nothing is actionable |
 | C | the preview is refused on five public hostnames **with the flag set**, and no dose is produced from any of them |
 | I | overlapping bands withhold and name the conflict; neither of the two suxamethonium figures is printed at twelve months; IV answers where IM also matches |
 | E/F | for every age group, the amount equals the record's own figure times the weight, capped where the record states a maximum — read out of the catalogue, so editing a record makes this fail rather than quietly re-render; no paediatric dose is ever printed without naming its record |
